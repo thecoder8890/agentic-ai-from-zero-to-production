@@ -19,7 +19,7 @@ jobs:
       - name: Run rate-limited link health check
         run: python3 scripts/check_links.py --output link-health-report.json
       - name: Upload link health report
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         if: always()
         with:
           name: link-health-report
