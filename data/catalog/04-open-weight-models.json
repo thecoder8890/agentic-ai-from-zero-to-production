@@ -1,0 +1,1081 @@
+{
+  "category_id": "04-open-weight-models",
+  "category_name": "Open Weight Models",
+  "description": "Downloadable open-weight model families for general reasoning, coding, embeddings, reranking, and regional/multilingual tasks.",
+  "items": [
+    {
+      "id": "llama-family",
+      "name": "Llama family",
+      "category": "04-open-weight-models",
+      "subcategories": [
+        "General"
+      ],
+      "summary": "Open-weight model family (general) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
+      "best_for": "Teams evaluating general open-weight models for self-hosted or hybrid agent deployments.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": null,
+      "project_url": "https://huggingface.co/meta-llama",
+      "repository_url": null,
+      "documentation_url": null,
+      "license": "Custom Llama license",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_weight",
+      "difficulty": "unknown",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "general",
+        "open-weight-models"
+      ],
+      "model_details": {
+        "organization": "meta-llama",
+        "family": "Llama family",
+        "weights_available": true,
+        "model_card_url": "https://huggingface.co/meta-llama",
+        "modalities": [
+          "text"
+        ],
+        "hardware_notes": "Varies by parameter count and quantization; verify exact checkpoint requirements on the model card."
+      }
+    },
+    {
+      "id": "qwen3",
+      "name": "Qwen3",
+      "category": "04-open-weight-models",
+      "subcategories": [
+        "General"
+      ],
+      "summary": "Open-weight model family (general) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
+      "best_for": "Teams evaluating general open-weight models for self-hosted or hybrid agent deployments.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": null,
+      "project_url": "https://huggingface.co/Qwen",
+      "repository_url": null,
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_weight",
+      "difficulty": "unknown",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "general",
+        "open-weight-models"
+      ],
+      "model_details": {
+        "organization": "Qwen",
+        "family": "Qwen3",
+        "weights_available": true,
+        "model_card_url": "https://huggingface.co/Qwen",
+        "modalities": [
+          "text"
+        ],
+        "hardware_notes": "Varies by parameter count and quantization; verify exact checkpoint requirements on the model card."
+      }
+    },
+    {
+      "id": "qwen3-coder",
+      "name": "Qwen3-Coder",
+      "category": "04-open-weight-models",
+      "subcategories": [
+        "Coding"
+      ],
+      "summary": "Open-weight model family (coding) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
+      "best_for": "Teams evaluating coding open-weight models for self-hosted or hybrid agent deployments.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": null,
+      "project_url": "https://huggingface.co/Qwen",
+      "repository_url": null,
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_weight",
+      "difficulty": "unknown",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "coding",
+        "open-weight-models"
+      ],
+      "model_details": {
+        "organization": "Qwen",
+        "family": "Qwen3-Coder",
+        "weights_available": true,
+        "model_card_url": "https://huggingface.co/Qwen",
+        "modalities": [
+          "text"
+        ],
+        "hardware_notes": "Varies by parameter count and quantization; verify exact checkpoint requirements on the model card."
+      }
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "category": "04-open-weight-models",
+      "subcategories": [
+        "Reasoning"
+      ],
+      "summary": "Open-weight reasoning and MoE model family from DeepSeek covering general language and test-time reasoning workloads.",
+      "best_for": "Cost-efficient reasoning tasks, self-hosted inference, and synthetic data or distillation workflows where model terms permit.",
+      "tradeoffs": "Licenses vary by checkpoint (e.g., MIT on some reasoning releases vs. custom DeepSeek Model License with use restrictions on V3-Base/V2.5); verify each model card individually.",
+      "languages": null,
+      "project_url": "https://huggingface.co/deepseek-ai",
+      "repository_url": null,
+      "documentation_url": null,
+      "license": "Varies by release (MIT / DeepSeek Model License)",
+      "license_url": "https://huggingface.co/deepseek-ai/DeepSeek-V3-Base/blob/main/LICENSE-MODEL",
+      "license_status": "restricted",
+      "openness": "open_weight",
+      "difficulty": "unknown",
+      "adoption_signal": null,
+      "local_support": "partial",
+      "hosting": "hybrid",
+      "requirements": null,
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3-Base/blob/main/LICENSE-MODEL",
+          "claim_type": "license",
+          "checked_at": "2026-12-21"
+        }
+      ],
+      "related_ids": [
+        "vllm",
+        "ollama"
+      ],
+      "verification_notes": null,
+      "tags": [
+        "open-weight-models",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "gpt-oss",
+      "name": "gpt-oss",
+      "category": "04-open-weight-models",
+      "subcategories": [
+        "General"
+      ],
+      "summary": "Open-weight model family (general) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
+      "best_for": "Teams evaluating general open-weight models for self-hosted or hybrid agent deployments.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": null,
+      "project_url": "https://huggingface.co/openai",
+      "repository_url": null,
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_weight",
+      "difficulty": "unknown",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "general",
+        "open-weight-models"
+      ],
+      "model_details": {
+        "organization": "openai",
+        "family": "gpt-oss",
+        "weights_available": true,
+        "model_card_url": "https://huggingface.co/openai",
+        "modalities": [
+          "text"
+        ],
+        "hardware_notes": "Varies by parameter count and quantization; verify exact checkpoint requirements on the model card."
+      }
+    },
+    {
+      "id": "mistral-and-magistral",
+      "name": "Mistral and Magistral",
+      "category": "04-open-weight-models",
+      "subcategories": [
+        "General"
+      ],
+      "summary": "Open-weight model family (general) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
+      "best_for": "Teams evaluating general open-weight models for self-hosted or hybrid agent deployments.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": null,
+      "project_url": "https://huggingface.co/mistralai",
+      "repository_url": null,
+      "documentation_url": null,
+      "license": "Apache-2.0 and custom",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_weight",
+      "difficulty": "unknown",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "general",
+        "open-weight-models"
+      ],
+      "model_details": {
+        "organization": "mistralai",
+        "family": "Mistral and Magistral",
+        "weights_available": true,
+        "model_card_url": "https://huggingface.co/mistralai",
+        "modalities": [
+          "text"
+        ],
+        "hardware_notes": "Varies by parameter count and quantization; verify exact checkpoint requirements on the model card."
+      }
+    },
+    {
+      "id": "devstral",
+      "name": "Devstral",
+      "category": "04-open-weight-models",
+      "subcategories": [
+        "Coding"
+      ],
+      "summary": "Open-weight model family (coding) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
+      "best_for": "Teams evaluating coding open-weight models for self-hosted or hybrid agent deployments.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": null,
+      "project_url": "https://huggingface.co/mistralai",
+      "repository_url": null,
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_weight",
+      "difficulty": "unknown",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "coding",
+        "open-weight-models"
+      ],
+      "model_details": {
+        "organization": "mistralai",
+        "family": "Devstral",
+        "weights_available": true,
+        "model_card_url": "https://huggingface.co/mistralai",
+        "modalities": [
+          "text"
+        ],
+        "hardware_notes": "Varies by parameter count and quantization; verify exact checkpoint requirements on the model card."
+      }
+    },
+    {
+      "id": "gemma",
+      "name": "Gemma",
+      "category": "04-open-weight-models",
+      "subcategories": [
+        "Small models"
+      ],
+      "summary": "Open-weight model family (small models) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
+      "best_for": "Teams evaluating small models open-weight models for self-hosted or hybrid agent deployments.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": null,
+      "project_url": "https://huggingface.co/google",
+      "repository_url": null,
+      "documentation_url": null,
+      "license": "Gemma terms",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_weight",
+      "difficulty": "unknown",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "open-weight-models",
+        "small-models"
+      ],
+      "model_details": {
+        "organization": "google",
+        "family": "Gemma",
+        "weights_available": true,
+        "model_card_url": "https://huggingface.co/google",
+        "modalities": [
+          "text"
+        ],
+        "hardware_notes": "Varies by parameter count and quantization; verify exact checkpoint requirements on the model card."
+      }
+    },
+    {
+      "id": "phi",
+      "name": "Phi",
+      "category": "04-open-weight-models",
+      "subcategories": [
+        "Small models"
+      ],
+      "summary": "Open-weight model family (small models) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
+      "best_for": "Teams evaluating small models open-weight models for self-hosted or hybrid agent deployments.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": null,
+      "project_url": "https://huggingface.co/microsoft",
+      "repository_url": null,
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_weight",
+      "difficulty": "unknown",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "open-weight-models",
+        "small-models"
+      ],
+      "model_details": {
+        "organization": "microsoft",
+        "family": "Phi",
+        "weights_available": true,
+        "model_card_url": "https://huggingface.co/microsoft",
+        "modalities": [
+          "text"
+        ],
+        "hardware_notes": "Varies by parameter count and quantization; verify exact checkpoint requirements on the model card."
+      }
+    },
+    {
+      "id": "kimi-k2",
+      "name": "Kimi K2",
+      "category": "04-open-weight-models",
+      "subcategories": [
+        "Agentic"
+      ],
+      "summary": "Open-weight model family (agentic) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
+      "best_for": "Teams evaluating agentic open-weight models for self-hosted or hybrid agent deployments.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": null,
+      "project_url": "https://huggingface.co/moonshotai",
+      "repository_url": null,
+      "documentation_url": null,
+      "license": "Modified MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_weight",
+      "difficulty": "unknown",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "agentic",
+        "open-weight-models"
+      ],
+      "model_details": {
+        "organization": "moonshotai",
+        "family": "Kimi K2",
+        "weights_available": true,
+        "model_card_url": "https://huggingface.co/moonshotai",
+        "modalities": [
+          "text"
+        ],
+        "hardware_notes": "Varies by parameter count and quantization; verify exact checkpoint requirements on the model card."
+      }
+    },
+    {
+      "id": "glm",
+      "name": "GLM",
+      "category": "04-open-weight-models",
+      "subcategories": [
+        "General"
+      ],
+      "summary": "Open-weight model family (general) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
+      "best_for": "Teams evaluating general open-weight models for self-hosted or hybrid agent deployments.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": null,
+      "project_url": "https://huggingface.co/zai-org",
+      "repository_url": null,
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_weight",
+      "difficulty": "unknown",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "general",
+        "open-weight-models"
+      ],
+      "model_details": {
+        "organization": "zai-org",
+        "family": "GLM",
+        "weights_available": true,
+        "model_card_url": "https://huggingface.co/zai-org",
+        "modalities": [
+          "text"
+        ],
+        "hardware_notes": "Varies by parameter count and quantization; verify exact checkpoint requirements on the model card."
+      }
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "category": "04-open-weight-models",
+      "subcategories": [
+        "Long context"
+      ],
+      "summary": "Open-weight model family (long context) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
+      "best_for": "Teams evaluating long context open-weight models for self-hosted or hybrid agent deployments.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": null,
+      "project_url": "https://huggingface.co/MiniMaxAI",
+      "repository_url": null,
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_weight",
+      "difficulty": "unknown",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "long-context",
+        "open-weight-models"
+      ],
+      "model_details": {
+        "organization": "MiniMaxAI",
+        "family": "MiniMax",
+        "weights_available": true,
+        "model_card_url": "https://huggingface.co/MiniMaxAI",
+        "modalities": [
+          "text"
+        ],
+        "hardware_notes": "Varies by parameter count and quantization; verify exact checkpoint requirements on the model card."
+      }
+    },
+    {
+      "id": "nemotron",
+      "name": "Nemotron",
+      "category": "04-open-weight-models",
+      "subcategories": [
+        "Enterprise"
+      ],
+      "summary": "Open-weight model family (enterprise) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
+      "best_for": "Teams evaluating enterprise open-weight models for self-hosted or hybrid agent deployments.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": null,
+      "project_url": "https://huggingface.co/nvidia",
+      "repository_url": null,
+      "documentation_url": null,
+      "license": "NVIDIA open license",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_weight",
+      "difficulty": "unknown",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "enterprise",
+        "open-weight-models"
+      ],
+      "model_details": {
+        "organization": "nvidia",
+        "family": "Nemotron",
+        "weights_available": true,
+        "model_card_url": "https://huggingface.co/nvidia",
+        "modalities": [
+          "text"
+        ],
+        "hardware_notes": "Varies by parameter count and quantization; verify exact checkpoint requirements on the model card."
+      }
+    },
+    {
+      "id": "olmo",
+      "name": "OLMo",
+      "category": "04-open-weight-models",
+      "subcategories": [
+        "Fully open"
+      ],
+      "summary": "Open-weight model family (fully open) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
+      "best_for": "Teams evaluating fully open open-weight models for self-hosted or hybrid agent deployments.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": null,
+      "project_url": "https://huggingface.co/allenai",
+      "repository_url": null,
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_weight",
+      "difficulty": "unknown",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "fully-open",
+        "open-weight-models"
+      ],
+      "model_details": {
+        "organization": "allenai",
+        "family": "OLMo",
+        "weights_available": true,
+        "model_card_url": "https://huggingface.co/allenai",
+        "modalities": [
+          "text"
+        ],
+        "hardware_notes": "Varies by parameter count and quantization; verify exact checkpoint requirements on the model card."
+      }
+    },
+    {
+      "id": "smollm",
+      "name": "SmolLM",
+      "category": "04-open-weight-models",
+      "subcategories": [
+        "Tiny models"
+      ],
+      "summary": "Open-weight model family (tiny models) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
+      "best_for": "Teams evaluating tiny models open-weight models for self-hosted or hybrid agent deployments.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": null,
+      "project_url": "https://huggingface.co/HuggingFaceTB",
+      "repository_url": null,
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_weight",
+      "difficulty": "unknown",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "open-weight-models",
+        "tiny-models"
+      ],
+      "model_details": {
+        "organization": "HuggingFaceTB",
+        "family": "SmolLM",
+        "weights_available": true,
+        "model_card_url": "https://huggingface.co/HuggingFaceTB",
+        "modalities": [
+          "text"
+        ],
+        "hardware_notes": "Varies by parameter count and quantization; verify exact checkpoint requirements on the model card."
+      }
+    },
+    {
+      "id": "granite",
+      "name": "Granite",
+      "category": "04-open-weight-models",
+      "subcategories": [
+        "Enterprise"
+      ],
+      "summary": "Open-weight model family (enterprise) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
+      "best_for": "Teams evaluating enterprise open-weight models for self-hosted or hybrid agent deployments.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": null,
+      "project_url": "https://huggingface.co/ibm-granite",
+      "repository_url": null,
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_weight",
+      "difficulty": "unknown",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "enterprise",
+        "open-weight-models"
+      ],
+      "model_details": {
+        "organization": "ibm-granite",
+        "family": "Granite",
+        "weights_available": true,
+        "model_card_url": "https://huggingface.co/ibm-granite",
+        "modalities": [
+          "text"
+        ],
+        "hardware_notes": "Varies by parameter count and quantization; verify exact checkpoint requirements on the model card."
+      }
+    },
+    {
+      "id": "command",
+      "name": "Command",
+      "category": "04-open-weight-models",
+      "subcategories": [
+        "RAG tuned"
+      ],
+      "summary": "Open-weight model family (rag tuned) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
+      "best_for": "Teams evaluating rag tuned open-weight models for self-hosted or hybrid agent deployments.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": null,
+      "project_url": "https://huggingface.co/CohereLabs",
+      "repository_url": null,
+      "documentation_url": null,
+      "license": "CC-BY-NC for weights",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_weight",
+      "difficulty": "unknown",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "open-weight-models",
+        "rag-tuned"
+      ],
+      "model_details": {
+        "organization": "CohereLabs",
+        "family": "Command",
+        "weights_available": true,
+        "model_card_url": "https://huggingface.co/CohereLabs",
+        "modalities": [
+          "text"
+        ],
+        "hardware_notes": "Varies by parameter count and quantization; verify exact checkpoint requirements on the model card."
+      }
+    },
+    {
+      "id": "falcon",
+      "name": "Falcon",
+      "category": "04-open-weight-models",
+      "subcategories": [
+        "General"
+      ],
+      "summary": "Open-weight model family (general) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
+      "best_for": "Teams evaluating general open-weight models for self-hosted or hybrid agent deployments.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": null,
+      "project_url": "https://huggingface.co/tiiuae",
+      "repository_url": null,
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_weight",
+      "difficulty": "unknown",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "general",
+        "open-weight-models"
+      ],
+      "model_details": {
+        "organization": "tiiuae",
+        "family": "Falcon",
+        "weights_available": true,
+        "model_card_url": "https://huggingface.co/tiiuae",
+        "modalities": [
+          "text"
+        ],
+        "hardware_notes": "Varies by parameter count and quantization; verify exact checkpoint requirements on the model card."
+      }
+    },
+    {
+      "id": "sarvam-ai",
+      "name": "Sarvam AI",
+      "category": "04-open-weight-models",
+      "subcategories": [
+        "India"
+      ],
+      "summary": "Open-weight model family (india) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
+      "best_for": "Teams evaluating india open-weight models for self-hosted or hybrid agent deployments.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": null,
+      "project_url": "https://huggingface.co/sarvamai",
+      "repository_url": null,
+      "documentation_url": null,
+      "license": "Custom and Apache",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_weight",
+      "difficulty": "unknown",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "india",
+        "open-weight-models"
+      ],
+      "model_details": {
+        "organization": "sarvamai",
+        "family": "Sarvam AI",
+        "weights_available": true,
+        "model_card_url": "https://huggingface.co/sarvamai",
+        "modalities": [
+          "text"
+        ],
+        "hardware_notes": "Varies by parameter count and quantization; verify exact checkpoint requirements on the model card."
+      }
+    },
+    {
+      "id": "ai4bharat-indictrans",
+      "name": "AI4Bharat IndicTrans",
+      "category": "04-open-weight-models",
+      "subcategories": [
+        "India"
+      ],
+      "summary": "Open-weight model family (india) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
+      "best_for": "Teams evaluating india open-weight models for self-hosted or hybrid agent deployments.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": null,
+      "project_url": "https://huggingface.co/ai4bharat",
+      "repository_url": null,
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_weight",
+      "difficulty": "unknown",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "india",
+        "open-weight-models"
+      ],
+      "model_details": {
+        "organization": "ai4bharat",
+        "family": "AI4Bharat IndicTrans",
+        "weights_available": true,
+        "model_card_url": "https://huggingface.co/ai4bharat",
+        "modalities": [
+          "text"
+        ],
+        "hardware_notes": "Varies by parameter count and quantization; verify exact checkpoint requirements on the model card."
+      }
+    },
+    {
+      "id": "krutrim",
+      "name": "Krutrim",
+      "category": "04-open-weight-models",
+      "subcategories": [
+        "India"
+      ],
+      "summary": "Open-weight model family (india) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
+      "best_for": "Teams evaluating india open-weight models for self-hosted or hybrid agent deployments.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": null,
+      "project_url": "https://huggingface.co/krutrim-ai-labs",
+      "repository_url": null,
+      "documentation_url": null,
+      "license": "Custom",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_weight",
+      "difficulty": "unknown",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "india",
+        "open-weight-models"
+      ],
+      "model_details": {
+        "organization": "krutrim-ai-labs",
+        "family": "Krutrim",
+        "weights_available": true,
+        "model_card_url": "https://huggingface.co/krutrim-ai-labs",
+        "modalities": [
+          "text"
+        ],
+        "hardware_notes": "Varies by parameter count and quantization; verify exact checkpoint requirements on the model card."
+      }
+    },
+    {
+      "id": "bge-and-bge-m3",
+      "name": "BGE and BGE-M3",
+      "category": "04-open-weight-models",
+      "subcategories": [
+        "Embeddings"
+      ],
+      "summary": "Open-weight model family (embeddings) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
+      "best_for": "Teams evaluating embeddings open-weight models for self-hosted or hybrid agent deployments.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": null,
+      "project_url": "https://huggingface.co/BAAI",
+      "repository_url": null,
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_weight",
+      "difficulty": "unknown",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "embeddings",
+        "open-weight-models"
+      ],
+      "model_details": {
+        "organization": "BAAI",
+        "family": "BGE and BGE-M3",
+        "weights_available": true,
+        "model_card_url": "https://huggingface.co/BAAI",
+        "modalities": [
+          "text"
+        ],
+        "hardware_notes": "Varies by parameter count and quantization; verify exact checkpoint requirements on the model card."
+      }
+    },
+    {
+      "id": "nomic-embed",
+      "name": "Nomic Embed",
+      "category": "04-open-weight-models",
+      "subcategories": [
+        "Embeddings"
+      ],
+      "summary": "Open-weight model family (embeddings) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
+      "best_for": "Teams evaluating embeddings open-weight models for self-hosted or hybrid agent deployments.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": null,
+      "project_url": "https://huggingface.co/nomic-ai",
+      "repository_url": null,
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_weight",
+      "difficulty": "unknown",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "embeddings",
+        "open-weight-models"
+      ],
+      "model_details": {
+        "organization": "nomic-ai",
+        "family": "Nomic Embed",
+        "weights_available": true,
+        "model_card_url": "https://huggingface.co/nomic-ai",
+        "modalities": [
+          "text"
+        ],
+        "hardware_notes": "Varies by parameter count and quantization; verify exact checkpoint requirements on the model card."
+      }
+    },
+    {
+      "id": "jina-embeddings",
+      "name": "Jina Embeddings",
+      "category": "04-open-weight-models",
+      "subcategories": [
+        "Embeddings"
+      ],
+      "summary": "Open-weight model family (embeddings) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
+      "best_for": "Teams evaluating embeddings open-weight models for self-hosted or hybrid agent deployments.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": null,
+      "project_url": "https://huggingface.co/jinaai",
+      "repository_url": null,
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_weight",
+      "difficulty": "unknown",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "embeddings",
+        "open-weight-models"
+      ],
+      "model_details": {
+        "organization": "jinaai",
+        "family": "Jina Embeddings",
+        "weights_available": true,
+        "model_card_url": "https://huggingface.co/jinaai",
+        "modalities": [
+          "text"
+        ],
+        "hardware_notes": "Varies by parameter count and quantization; verify exact checkpoint requirements on the model card."
+      }
+    },
+    {
+      "id": "qwen3-embedding-and-reranker",
+      "name": "Qwen3 Embedding and Reranker",
+      "category": "04-open-weight-models",
+      "subcategories": [
+        "Embeddings"
+      ],
+      "summary": "Open-weight model family (embeddings) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
+      "best_for": "Teams evaluating embeddings open-weight models for self-hosted or hybrid agent deployments.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": null,
+      "project_url": "https://huggingface.co/Qwen",
+      "repository_url": null,
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_weight",
+      "difficulty": "unknown",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "embeddings",
+        "open-weight-models"
+      ],
+      "model_details": {
+        "organization": "Qwen",
+        "family": "Qwen3 Embedding and Reranker",
+        "weights_available": true,
+        "model_card_url": "https://huggingface.co/Qwen",
+        "modalities": [
+          "text"
+        ],
+        "hardware_notes": "Varies by parameter count and quantization; verify exact checkpoint requirements on the model card."
+      }
+    }
+  ]
+}

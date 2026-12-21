@@ -1,0 +1,429 @@
+{
+  "category_id": "07-memory-and-context",
+  "category_name": "Memory and Context",
+  "description": "Short-term state checkpointing, long-term semantic memory layers, temporal knowledge graphs, and context compaction patterns.",
+  "items": [
+    {
+      "id": "mem0",
+      "name": "Mem0",
+      "category": "07-memory-and-context",
+      "subcategories": [
+        "Memory layer"
+      ],
+      "summary": "Memory layer component in the memory and context layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating memory layer capabilities within the memory and context layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "project_url": "https://github.com/mem0ai/mem0",
+      "repository_url": "https://github.com/mem0ai/mem0",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "memory-and-context",
+        "memory-layer"
+      ]
+    },
+    {
+      "id": "graphiti",
+      "name": "Graphiti",
+      "category": "07-memory-and-context",
+      "subcategories": [
+        "Temporal graph"
+      ],
+      "summary": "Temporal graph component in the memory and context layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating temporal graph capabilities within the memory and context layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/getzep/graphiti",
+      "repository_url": "https://github.com/getzep/graphiti",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "advanced",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "memory-and-context",
+        "temporal-graph"
+      ]
+    },
+    {
+      "id": "letta",
+      "name": "Letta",
+      "category": "07-memory-and-context",
+      "subcategories": [
+        "Agent memory OS"
+      ],
+      "summary": "Agent memory OS component in the memory and context layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating agent memory os capabilities within the memory and context layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/letta-ai/letta",
+      "repository_url": "https://github.com/letta-ai/letta",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "agent-memory-os",
+        "memory-and-context"
+      ]
+    },
+    {
+      "id": "cognee",
+      "name": "Cognee",
+      "category": "07-memory-and-context",
+      "subcategories": [
+        "Memory engine"
+      ],
+      "summary": "Memory engine component in the memory and context layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating memory engine capabilities within the memory and context layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/topoteretes/cognee",
+      "repository_url": "https://github.com/topoteretes/cognee",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "memory-and-context",
+        "memory-engine"
+      ]
+    },
+    {
+      "id": "memobase",
+      "name": "Memobase",
+      "category": "07-memory-and-context",
+      "subcategories": [
+        "User profiles"
+      ],
+      "summary": "User profiles component in the memory and context layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating user profiles capabilities within the memory and context layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/memodb-io/memobase",
+      "repository_url": "https://github.com/memodb-io/memobase",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "memory-and-context",
+        "user-profiles"
+      ]
+    },
+    {
+      "id": "supermemory",
+      "name": "Supermemory",
+      "category": "07-memory-and-context",
+      "subcategories": [
+        "Memory API"
+      ],
+      "summary": "Memory API component in the memory and context layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating memory api capabilities within the memory and context layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "TypeScript"
+      ],
+      "project_url": "https://github.com/supermemoryai/supermemory",
+      "repository_url": "https://github.com/supermemoryai/supermemory",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "memory-and-context",
+        "memory-api"
+      ]
+    },
+    {
+      "id": "langgraph-checkpointers",
+      "name": "LangGraph checkpointers",
+      "category": "07-memory-and-context",
+      "subcategories": [
+        "State persistence"
+      ],
+      "summary": "State persistence component in the memory and context layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating state persistence capabilities within the memory and context layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python",
+        "JavaScript"
+      ],
+      "project_url": "https://github.com/langchain-ai/langgraph",
+      "repository_url": "https://github.com/langchain-ai/langgraph",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "memory-and-context",
+        "state-persistence"
+      ]
+    },
+    {
+      "id": "redis",
+      "name": "Redis",
+      "category": "07-memory-and-context",
+      "subcategories": [
+        "Working memory"
+      ],
+      "summary": "Working memory component in the memory and context layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating working memory capabilities within the memory and context layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "C"
+      ],
+      "project_url": "https://github.com/redis/redis",
+      "repository_url": "https://github.com/redis/redis",
+      "documentation_url": null,
+      "license": "RSAL and AGPL",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "memory-and-context",
+        "working-memory"
+      ]
+    },
+    {
+      "id": "postgres",
+      "name": "Postgres",
+      "category": "07-memory-and-context",
+      "subcategories": [
+        "Durable state"
+      ],
+      "summary": "Durable state component in the memory and context layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating durable state capabilities within the memory and context layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "C"
+      ],
+      "project_url": "https://github.com/postgres/postgres",
+      "repository_url": "https://github.com/postgres/postgres",
+      "documentation_url": null,
+      "license": "PostgreSQL",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "durable-state",
+        "memory-and-context"
+      ]
+    },
+    {
+      "id": "prompt-caching",
+      "name": "Prompt caching",
+      "category": "07-memory-and-context",
+      "subcategories": [
+        "Technique"
+      ],
+      "summary": "Technique component in the memory and context layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating technique capabilities within the memory and context layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Concept"
+      ],
+      "project_url": "https://docs.claude.com/en/docs/build-with-claude/prompt-caching",
+      "repository_url": null,
+      "documentation_url": null,
+      "license": "N/A",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "unclear",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "memory-and-context",
+        "technique"
+      ]
+    },
+    {
+      "id": "context-compaction",
+      "name": "Context compaction",
+      "category": "07-memory-and-context",
+      "subcategories": [
+        "Technique"
+      ],
+      "summary": "Technique component in the memory and context layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating technique capabilities within the memory and context layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Concept"
+      ],
+      "project_url": "https://github.com/langchain-ai/langgraph",
+      "repository_url": "https://github.com/langchain-ai/langgraph",
+      "documentation_url": null,
+      "license": "N/A",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "unclear",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "memory-and-context",
+        "technique"
+      ]
+    },
+    {
+      "id": "file-system-as-memory",
+      "name": "File system as memory",
+      "category": "07-memory-and-context",
+      "subcategories": [
+        "Technique"
+      ],
+      "summary": "Technique component in the memory and context layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating technique capabilities within the memory and context layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Concept"
+      ],
+      "project_url": "https://github.com/openclaw/openclaw",
+      "repository_url": "https://github.com/openclaw/openclaw",
+      "documentation_url": null,
+      "license": "N/A",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "unclear",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "memory-and-context",
+        "technique"
+      ]
+    }
+  ]
+}

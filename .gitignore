@@ -1,0 +1,39 @@
+# Private working files and third-party source workbooks (NEVER track)
+.private/
+*.xlsx
+*.xls
+*.xlsm
+raw_extraction*.json
+coverage_ledger*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+dist/
+build/
+
+# Docs & Site builds
+site/
+
+# Java / Maven
+target/
+*.class
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,719 @@
+{
+  "category_id": "09-observability-and-evaluation",
+  "category_name": "Observability and Evaluation",
+  "description": "LLM tracing platforms, OpenTelemetry instrumentation, automated evaluation harnesses, and public agent benchmarks.",
+  "items": [
+    {
+      "id": "langfuse",
+      "name": "Langfuse",
+      "category": "09-observability-and-evaluation",
+      "subcategories": [
+        "Tracing"
+      ],
+      "summary": "Open-core LLM observability and engineering platform offering trace visualization, prompt management, datasets, and evaluation scoring.",
+      "best_for": "Self-hosted production tracing, token cost accounting, and regression debugging for multi-step agents.",
+      "tradeoffs": "Core is MIT-licensed, while features in ee/ are governed by the commercial Langfuse Enterprise License; self-hosting requires Postgres/ClickHouse infrastructure.",
+      "languages": [
+        "TypeScript",
+        "Python"
+      ],
+      "project_url": "https://github.com/langfuse/langfuse",
+      "repository_url": "https://github.com/langfuse/langfuse",
+      "documentation_url": null,
+      "license": "MIT (core) / Langfuse Enterprise License (ee/)",
+      "license_url": "https://github.com/langfuse/langfuse/blob/main/ee/LICENSE",
+      "license_status": "verified",
+      "openness": "open_core",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "yes",
+      "hosting": "hybrid",
+      "requirements": null,
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/langfuse/langfuse/blob/main/ee/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-21"
+        }
+      ],
+      "related_ids": [
+        "langgraph",
+        "litellm"
+      ],
+      "verification_notes": null,
+      "tags": [
+        "observability-and-evaluation",
+        "tracing"
+      ]
+    },
+    {
+      "id": "arize-phoenix",
+      "name": "Arize Phoenix",
+      "category": "09-observability-and-evaluation",
+      "subcategories": [
+        "Tracing"
+      ],
+      "summary": "Tracing component in the observability and evaluation layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating tracing capabilities within the observability and evaluation layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/Arize-ai/phoenix",
+      "repository_url": "https://github.com/Arize-ai/phoenix",
+      "documentation_url": null,
+      "license": "Elastic v2",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "source_available",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "observability-and-evaluation",
+        "tracing"
+      ]
+    },
+    {
+      "id": "openllmetry",
+      "name": "OpenLLMetry",
+      "category": "09-observability-and-evaluation",
+      "subcategories": [
+        "Instrumentation"
+      ],
+      "summary": "Instrumentation component in the observability and evaluation layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating instrumentation capabilities within the observability and evaluation layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "project_url": "https://github.com/traceloop/openllmetry",
+      "repository_url": "https://github.com/traceloop/openllmetry",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "instrumentation",
+        "observability-and-evaluation"
+      ]
+    },
+    {
+      "id": "opik",
+      "name": "Opik",
+      "category": "09-observability-and-evaluation",
+      "subcategories": [
+        "Tracing and evals"
+      ],
+      "summary": "Tracing and evals component in the observability and evaluation layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating tracing and evals capabilities within the observability and evaluation layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "project_url": "https://github.com/comet-ml/opik",
+      "repository_url": "https://github.com/comet-ml/opik",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "observability-and-evaluation",
+        "tracing-and-evals"
+      ]
+    },
+    {
+      "id": "langtrace",
+      "name": "Langtrace",
+      "category": "09-observability-and-evaluation",
+      "subcategories": [
+        "Tracing"
+      ],
+      "summary": "Tracing component in the observability and evaluation layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating tracing capabilities within the observability and evaluation layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "project_url": "https://github.com/Scale3-Labs/langtrace",
+      "repository_url": "https://github.com/Scale3-Labs/langtrace",
+      "documentation_url": null,
+      "license": "AGPL-3.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "observability-and-evaluation",
+        "tracing"
+      ]
+    },
+    {
+      "id": "helicone",
+      "name": "Helicone",
+      "category": "09-observability-and-evaluation",
+      "subcategories": [
+        "Gateway and logs"
+      ],
+      "summary": "Gateway and logs component in the observability and evaluation layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating gateway and logs capabilities within the observability and evaluation layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "TypeScript"
+      ],
+      "project_url": "https://github.com/Helicone/helicone",
+      "repository_url": "https://github.com/Helicone/helicone",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "gateway-and-logs",
+        "observability-and-evaluation"
+      ]
+    },
+    {
+      "id": "mlflow",
+      "name": "MLflow",
+      "category": "09-observability-and-evaluation",
+      "subcategories": [
+        "Lifecycle"
+      ],
+      "summary": "Lifecycle component in the observability and evaluation layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating lifecycle capabilities within the observability and evaluation layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/mlflow/mlflow",
+      "repository_url": "https://github.com/mlflow/mlflow",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "lifecycle",
+        "observability-and-evaluation"
+      ]
+    },
+    {
+      "id": "weave",
+      "name": "Weave",
+      "category": "09-observability-and-evaluation",
+      "subcategories": [
+        "Tracing and evals"
+      ],
+      "summary": "Tracing and evals component in the observability and evaluation layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating tracing and evals capabilities within the observability and evaluation layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "project_url": "https://github.com/wandb/weave",
+      "repository_url": "https://github.com/wandb/weave",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "observability-and-evaluation",
+        "tracing-and-evals"
+      ]
+    },
+    {
+      "id": "deepeval",
+      "name": "DeepEval",
+      "category": "09-observability-and-evaluation",
+      "subcategories": [
+        "Evaluation"
+      ],
+      "summary": "Evaluation component in the observability and evaluation layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating evaluation capabilities within the observability and evaluation layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/confident-ai/deepeval",
+      "repository_url": "https://github.com/confident-ai/deepeval",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "evaluation",
+        "observability-and-evaluation"
+      ]
+    },
+    {
+      "id": "ragas",
+      "name": "Ragas",
+      "category": "09-observability-and-evaluation",
+      "subcategories": [
+        "Evaluation"
+      ],
+      "summary": "Evaluation component in the observability and evaluation layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating evaluation capabilities within the observability and evaluation layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/explodinggradients/ragas",
+      "repository_url": "https://github.com/explodinggradients/ragas",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "evaluation",
+        "observability-and-evaluation"
+      ]
+    },
+    {
+      "id": "promptfoo",
+      "name": "Promptfoo",
+      "category": "09-observability-and-evaluation",
+      "subcategories": [
+        "Evaluation"
+      ],
+      "summary": "Evaluation component in the observability and evaluation layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating evaluation capabilities within the observability and evaluation layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "TypeScript"
+      ],
+      "project_url": "https://github.com/promptfoo/promptfoo",
+      "repository_url": "https://github.com/promptfoo/promptfoo",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "evaluation",
+        "observability-and-evaluation"
+      ]
+    },
+    {
+      "id": "inspect-ai",
+      "name": "Inspect AI",
+      "category": "09-observability-and-evaluation",
+      "subcategories": [
+        "Evaluation"
+      ],
+      "summary": "Evaluation component in the observability and evaluation layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating evaluation capabilities within the observability and evaluation layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/UKGovernmentBEIS/inspect_ai",
+      "repository_url": "https://github.com/UKGovernmentBEIS/inspect_ai",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "advanced",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "evaluation",
+        "observability-and-evaluation"
+      ]
+    },
+    {
+      "id": "lm-evaluation-harness",
+      "name": "lm-evaluation-harness",
+      "category": "09-observability-and-evaluation",
+      "subcategories": [
+        "Benchmarking"
+      ],
+      "summary": "Benchmarking component in the observability and evaluation layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating benchmarking capabilities within the observability and evaluation layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/EleutherAI/lm-evaluation-harness",
+      "repository_url": "https://github.com/EleutherAI/lm-evaluation-harness",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "benchmarking",
+        "observability-and-evaluation"
+      ]
+    },
+    {
+      "id": "swe-bench",
+      "name": "SWE-bench",
+      "category": "09-observability-and-evaluation",
+      "subcategories": [
+        "Benchmark"
+      ],
+      "summary": "Benchmark component in the observability and evaluation layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating benchmark capabilities within the observability and evaluation layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/SWE-bench/SWE-bench",
+      "repository_url": "https://github.com/SWE-bench/SWE-bench",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "advanced",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "benchmark",
+        "observability-and-evaluation"
+      ]
+    },
+    {
+      "id": "terminal-bench",
+      "name": "Terminal-Bench",
+      "category": "09-observability-and-evaluation",
+      "subcategories": [
+        "Benchmark"
+      ],
+      "summary": "Benchmark component in the observability and evaluation layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating benchmark capabilities within the observability and evaluation layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/laude-institute/terminal-bench",
+      "repository_url": "https://github.com/laude-institute/terminal-bench",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "advanced",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "benchmark",
+        "observability-and-evaluation"
+      ]
+    },
+    {
+      "id": "tau-bench",
+      "name": "tau-bench",
+      "category": "09-observability-and-evaluation",
+      "subcategories": [
+        "Benchmark"
+      ],
+      "summary": "Benchmark component in the observability and evaluation layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating benchmark capabilities within the observability and evaluation layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/sierra-research/tau-bench",
+      "repository_url": "https://github.com/sierra-research/tau-bench",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "advanced",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "benchmark",
+        "observability-and-evaluation"
+      ]
+    },
+    {
+      "id": "agentbench",
+      "name": "AgentBench",
+      "category": "09-observability-and-evaluation",
+      "subcategories": [
+        "Benchmark"
+      ],
+      "summary": "Benchmark component in the observability and evaluation layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating benchmark capabilities within the observability and evaluation layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/THUDM/AgentBench",
+      "repository_url": "https://github.com/THUDM/AgentBench",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "advanced",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "benchmark",
+        "observability-and-evaluation"
+      ]
+    },
+    {
+      "id": "evidently",
+      "name": "Evidently",
+      "category": "09-observability-and-evaluation",
+      "subcategories": [
+        "Monitoring"
+      ],
+      "summary": "Monitoring component in the observability and evaluation layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating monitoring capabilities within the observability and evaluation layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/evidentlyai/evidently",
+      "repository_url": "https://github.com/evidentlyai/evidently",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "monitoring",
+        "observability-and-evaluation"
+      ]
+    },
+    {
+      "id": "giskard",
+      "name": "Giskard",
+      "category": "09-observability-and-evaluation",
+      "subcategories": [
+        "Testing"
+      ],
+      "summary": "Testing component in the observability and evaluation layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating testing capabilities within the observability and evaluation layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/Giskard-AI/giskard",
+      "repository_url": "https://github.com/Giskard-AI/giskard",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "observability-and-evaluation",
+        "testing"
+      ]
+    },
+    {
+      "id": "opentelemetry-genai",
+      "name": "OpenTelemetry GenAI",
+      "category": "09-observability-and-evaluation",
+      "subcategories": [
+        "Standard"
+      ],
+      "summary": "Standard component in the observability and evaluation layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating standard capabilities within the observability and evaluation layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": null,
+      "project_url": "https://github.com/open-telemetry/semantic-conventions",
+      "repository_url": "https://github.com/open-telemetry/semantic-conventions",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "observability-and-evaluation",
+        "standard"
+      ]
+    }
+  ]
+}

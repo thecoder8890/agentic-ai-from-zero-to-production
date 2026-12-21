@@ -1,0 +1,1128 @@
+{
+  "category_id": "01-agent-frameworks",
+  "category_name": "Agent Frameworks",
+  "description": "Libraries and runtimes for orchestrating tool-using LLM loops, state graphs, structured outputs, and multi-agent coordination.",
+  "items": [
+    {
+      "id": "langgraph",
+      "name": "LangGraph",
+      "category": "01-agent-frameworks",
+      "subcategories": [
+        "Orchestration"
+      ],
+      "summary": "Low-level graph orchestration runtime for stateful, long-running AI agents with explicit nodes, conditional edges, checkpointing, and human-in-the-loop interrupts.",
+      "best_for": "Production workflows requiring deterministic control flow, persistent checkpoints, retries, and approval gates.",
+      "tradeoffs": "Higher initial boilerplate than single-call wrappers; managed platform features are separate from the MIT open-source library.",
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "project_url": "https://github.com/langchain-ai/langgraph",
+      "repository_url": "https://github.com/langchain-ai/langgraph",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": "https://github.com/langchain-ai/langgraph/blob/main/LICENSE",
+      "license_status": "verified",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "yes",
+      "hosting": "hybrid",
+      "requirements": null,
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/langchain-ai/langgraph",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/langchain-ai/langgraph/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-21"
+        }
+      ],
+      "related_ids": [
+        "langfuse",
+        "qdrant",
+        "ollama"
+      ],
+      "verification_notes": null,
+      "tags": [
+        "agent-frameworks",
+        "orchestration"
+      ]
+    },
+    {
+      "id": "langchain",
+      "name": "LangChain",
+      "category": "01-agent-frameworks",
+      "subcategories": [
+        "Framework"
+      ],
+      "summary": "Framework component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating framework capabilities within the agent frameworks layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python",
+        "JavaScript"
+      ],
+      "project_url": "https://github.com/langchain-ai/langchain",
+      "repository_url": "https://github.com/langchain-ai/langchain",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "agent-frameworks",
+        "framework"
+      ]
+    },
+    {
+      "id": "crewai",
+      "name": "CrewAI",
+      "category": "01-agent-frameworks",
+      "subcategories": [
+        "Multi-agent"
+      ],
+      "summary": "Multi-agent component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating multi-agent capabilities within the agent frameworks layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/crewAIInc/crewAI",
+      "repository_url": "https://github.com/crewAIInc/crewAI",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "agent-frameworks",
+        "multi-agent"
+      ]
+    },
+    {
+      "id": "microsoft-agent-framework",
+      "name": "Microsoft Agent Framework",
+      "category": "01-agent-frameworks",
+      "subcategories": [
+        "Multi-agent"
+      ],
+      "summary": "Microsoft's unified agent orchestration framework supporting Python and C#/.NET with graph workflows, sequential/concurrent/handoff patterns, checkpointing, and human-in-the-loop support.",
+      "best_for": "Enterprise engineering teams standardizing agent orchestration across Python and .NET services.",
+      "tradeoffs": "Broad surface area; teams migrating from older AutoGen or Semantic Kernel codebases must follow migration guides.",
+      "languages": [
+        "Python",
+        "C#"
+      ],
+      "project_url": "https://github.com/microsoft/agent-framework",
+      "repository_url": "https://github.com/microsoft/agent-framework",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": "https://github.com/microsoft/agent-framework",
+      "license_status": "verified",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "yes",
+      "hosting": "hybrid",
+      "requirements": null,
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/microsoft/agent-framework",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-21"
+        }
+      ],
+      "related_ids": [
+        "autogen",
+        "langfuse"
+      ],
+      "verification_notes": null,
+      "tags": [
+        "agent-frameworks",
+        "multi-agent"
+      ]
+    },
+    {
+      "id": "autogen",
+      "name": "AutoGen",
+      "category": "01-agent-frameworks",
+      "subcategories": [
+        "Multi-agent"
+      ],
+      "summary": "Multi-agent component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating multi-agent capabilities within the agent frameworks layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python",
+        ".NET"
+      ],
+      "project_url": "https://github.com/microsoft/autogen",
+      "repository_url": "https://github.com/microsoft/autogen",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "agent-frameworks",
+        "multi-agent"
+      ]
+    },
+    {
+      "id": "ag2",
+      "name": "AG2",
+      "category": "01-agent-frameworks",
+      "subcategories": [
+        "Multi-agent"
+      ],
+      "summary": "Multi-agent component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating multi-agent capabilities within the agent frameworks layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/ag2ai/ag2",
+      "repository_url": "https://github.com/ag2ai/ag2",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "agent-frameworks",
+        "multi-agent"
+      ]
+    },
+    {
+      "id": "semantic-kernel",
+      "name": "Semantic Kernel",
+      "category": "01-agent-frameworks",
+      "subcategories": [
+        "Framework"
+      ],
+      "summary": "Framework component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating framework capabilities within the agent frameworks layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "C#",
+        "Python",
+        "Java"
+      ],
+      "project_url": "https://github.com/microsoft/semantic-kernel",
+      "repository_url": "https://github.com/microsoft/semantic-kernel",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "agent-frameworks",
+        "framework"
+      ]
+    },
+    {
+      "id": "openai-agents-sdk",
+      "name": "OpenAI Agents SDK",
+      "category": "01-agent-frameworks",
+      "subcategories": [
+        "Framework"
+      ],
+      "summary": "Framework component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating framework capabilities within the agent frameworks layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python",
+        "JavaScript"
+      ],
+      "project_url": "https://github.com/openai/openai-agents-python",
+      "repository_url": "https://github.com/openai/openai-agents-python",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "agent-frameworks",
+        "framework"
+      ]
+    },
+    {
+      "id": "claude-agent-sdk",
+      "name": "Claude Agent SDK",
+      "category": "01-agent-frameworks",
+      "subcategories": [
+        "Framework"
+      ],
+      "summary": "Framework component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating framework capabilities within the agent frameworks layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "project_url": "https://github.com/anthropics/claude-agent-sdk-python",
+      "repository_url": "https://github.com/anthropics/claude-agent-sdk-python",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "agent-frameworks",
+        "framework"
+      ]
+    },
+    {
+      "id": "google-adk",
+      "name": "Google ADK",
+      "category": "01-agent-frameworks",
+      "subcategories": [
+        "Framework"
+      ],
+      "summary": "Framework component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating framework capabilities within the agent frameworks layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python",
+        "Java"
+      ],
+      "project_url": "https://github.com/google/adk-python",
+      "repository_url": "https://github.com/google/adk-python",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "agent-frameworks",
+        "framework"
+      ]
+    },
+    {
+      "id": "pydantic-ai",
+      "name": "Pydantic AI",
+      "category": "01-agent-frameworks",
+      "subcategories": [
+        "Framework"
+      ],
+      "summary": "Framework component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating framework capabilities within the agent frameworks layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/pydantic/pydantic-ai",
+      "repository_url": "https://github.com/pydantic/pydantic-ai",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "agent-frameworks",
+        "framework"
+      ]
+    },
+    {
+      "id": "smolagents",
+      "name": "Smolagents",
+      "category": "01-agent-frameworks",
+      "subcategories": [
+        "Framework"
+      ],
+      "summary": "Framework component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating framework capabilities within the agent frameworks layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/huggingface/smolagents",
+      "repository_url": "https://github.com/huggingface/smolagents",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "agent-frameworks",
+        "framework"
+      ]
+    },
+    {
+      "id": "llamaindex-workflows",
+      "name": "LlamaIndex Workflows",
+      "category": "01-agent-frameworks",
+      "subcategories": [
+        "Orchestration"
+      ],
+      "summary": "Orchestration component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating orchestration capabilities within the agent frameworks layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "project_url": "https://github.com/run-llama/llama_index",
+      "repository_url": "https://github.com/run-llama/llama_index",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "agent-frameworks",
+        "orchestration"
+      ]
+    },
+    {
+      "id": "haystack",
+      "name": "Haystack",
+      "category": "01-agent-frameworks",
+      "subcategories": [
+        "Framework"
+      ],
+      "summary": "Framework component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating framework capabilities within the agent frameworks layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/deepset-ai/haystack",
+      "repository_url": "https://github.com/deepset-ai/haystack",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "agent-frameworks",
+        "framework"
+      ]
+    },
+    {
+      "id": "agno",
+      "name": "Agno",
+      "category": "01-agent-frameworks",
+      "subcategories": [
+        "Framework"
+      ],
+      "summary": "Framework component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating framework capabilities within the agent frameworks layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/agno-agi/agno",
+      "repository_url": "https://github.com/agno-agi/agno",
+      "documentation_url": null,
+      "license": "MPL-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "agent-frameworks",
+        "framework"
+      ]
+    },
+    {
+      "id": "strands-agents",
+      "name": "Strands Agents",
+      "category": "01-agent-frameworks",
+      "subcategories": [
+        "Framework"
+      ],
+      "summary": "Framework component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating framework capabilities within the agent frameworks layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/strands-agents/sdk-python",
+      "repository_url": "https://github.com/strands-agents/sdk-python",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "agent-frameworks",
+        "framework"
+      ]
+    },
+    {
+      "id": "mastra",
+      "name": "Mastra",
+      "category": "01-agent-frameworks",
+      "subcategories": [
+        "Framework"
+      ],
+      "summary": "Framework component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating framework capabilities within the agent frameworks layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "TypeScript"
+      ],
+      "project_url": "https://github.com/mastra-ai/mastra",
+      "repository_url": "https://github.com/mastra-ai/mastra",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "agent-frameworks",
+        "framework"
+      ]
+    },
+    {
+      "id": "vercel-ai-sdk",
+      "name": "Vercel AI SDK",
+      "category": "01-agent-frameworks",
+      "subcategories": [
+        "Framework"
+      ],
+      "summary": "Framework component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating framework capabilities within the agent frameworks layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "TypeScript"
+      ],
+      "project_url": "https://github.com/vercel/ai",
+      "repository_url": "https://github.com/vercel/ai",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "agent-frameworks",
+        "framework"
+      ]
+    },
+    {
+      "id": "dspy",
+      "name": "DSPy",
+      "category": "01-agent-frameworks",
+      "subcategories": [
+        "Optimization"
+      ],
+      "summary": "Optimization component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating optimization capabilities within the agent frameworks layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/stanfordnlp/dspy",
+      "repository_url": "https://github.com/stanfordnlp/dspy",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "advanced",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "agent-frameworks",
+        "optimization"
+      ]
+    },
+    {
+      "id": "openclaw",
+      "name": "OpenClaw",
+      "category": "01-agent-frameworks",
+      "subcategories": [
+        "Personal agent"
+      ],
+      "summary": "Personal agent component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating personal agent capabilities within the agent frameworks layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "TypeScript"
+      ],
+      "project_url": "https://github.com/openclaw/openclaw",
+      "repository_url": "https://github.com/openclaw/openclaw",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "agent-frameworks",
+        "personal-agent"
+      ]
+    },
+    {
+      "id": "camel",
+      "name": "CAMEL",
+      "category": "01-agent-frameworks",
+      "subcategories": [
+        "Multi-agent"
+      ],
+      "summary": "Multi-agent component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating multi-agent capabilities within the agent frameworks layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/camel-ai/camel",
+      "repository_url": "https://github.com/camel-ai/camel",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "advanced",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "agent-frameworks",
+        "multi-agent"
+      ]
+    },
+    {
+      "id": "metagpt",
+      "name": "MetaGPT",
+      "category": "01-agent-frameworks",
+      "subcategories": [
+        "Multi-agent"
+      ],
+      "summary": "Multi-agent component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating multi-agent capabilities within the agent frameworks layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/geekan/MetaGPT",
+      "repository_url": "https://github.com/geekan/MetaGPT",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "agent-frameworks",
+        "multi-agent"
+      ]
+    },
+    {
+      "id": "beeai-framework",
+      "name": "BeeAI Framework",
+      "category": "01-agent-frameworks",
+      "subcategories": [
+        "Framework"
+      ],
+      "summary": "Framework component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating framework capabilities within the agent frameworks layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "project_url": "https://github.com/i-am-bee/beeai-framework",
+      "repository_url": "https://github.com/i-am-bee/beeai-framework",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "agent-frameworks",
+        "framework"
+      ]
+    },
+    {
+      "id": "atomic-agents",
+      "name": "Atomic Agents",
+      "category": "01-agent-frameworks",
+      "subcategories": [
+        "Framework"
+      ],
+      "summary": "Framework component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating framework capabilities within the agent frameworks layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/BrainBlend-AI/atomic-agents",
+      "repository_url": "https://github.com/BrainBlend-AI/atomic-agents",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "agent-frameworks",
+        "framework"
+      ]
+    },
+    {
+      "id": "rig",
+      "name": "Rig",
+      "category": "01-agent-frameworks",
+      "subcategories": [
+        "Framework"
+      ],
+      "summary": "Framework component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating framework capabilities within the agent frameworks layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Rust"
+      ],
+      "project_url": "https://github.com/0xPlaygrounds/rig",
+      "repository_url": "https://github.com/0xPlaygrounds/rig",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "advanced",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "agent-frameworks",
+        "framework"
+      ]
+    },
+    {
+      "id": "elizaos",
+      "name": "ElizaOS",
+      "category": "01-agent-frameworks",
+      "subcategories": [
+        "Framework"
+      ],
+      "summary": "Framework component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating framework capabilities within the agent frameworks layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "TypeScript"
+      ],
+      "project_url": "https://github.com/elizaOS/eliza",
+      "repository_url": "https://github.com/elizaOS/eliza",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "agent-frameworks",
+        "framework"
+      ]
+    },
+    {
+      "id": "dify",
+      "name": "Dify",
+      "category": "01-agent-frameworks",
+      "subcategories": [
+        "Low-code"
+      ],
+      "summary": "Low-code component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating low-code capabilities within the agent frameworks layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "project_url": "https://github.com/langgenius/dify",
+      "repository_url": "https://github.com/langgenius/dify",
+      "documentation_url": null,
+      "license": "Modified Apache",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "agent-frameworks",
+        "low-code"
+      ]
+    },
+    {
+      "id": "langflow",
+      "name": "Langflow",
+      "category": "01-agent-frameworks",
+      "subcategories": [
+        "Low-code"
+      ],
+      "summary": "Low-code component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating low-code capabilities within the agent frameworks layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/langflow-ai/langflow",
+      "repository_url": "https://github.com/langflow-ai/langflow",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "agent-frameworks",
+        "low-code"
+      ]
+    },
+    {
+      "id": "flowise",
+      "name": "Flowise",
+      "category": "01-agent-frameworks",
+      "subcategories": [
+        "Low-code"
+      ],
+      "summary": "Low-code component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating low-code capabilities within the agent frameworks layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "TypeScript"
+      ],
+      "project_url": "https://github.com/FlowiseAI/Flowise",
+      "repository_url": "https://github.com/FlowiseAI/Flowise",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "agent-frameworks",
+        "low-code"
+      ]
+    },
+    {
+      "id": "n8n",
+      "name": "n8n",
+      "category": "01-agent-frameworks",
+      "subcategories": [
+        "Automation"
+      ],
+      "summary": "Automation component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating automation capabilities within the agent frameworks layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "TypeScript"
+      ],
+      "project_url": "https://github.com/n8n-io/n8n",
+      "repository_url": "https://github.com/n8n-io/n8n",
+      "documentation_url": null,
+      "license": "Fair-code",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "unclear",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "agent-frameworks",
+        "automation"
+      ]
+    },
+    {
+      "id": "superagi",
+      "name": "SuperAGI",
+      "category": "01-agent-frameworks",
+      "subcategories": [
+        "Autonomous"
+      ],
+      "summary": "Autonomous component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating autonomous capabilities within the agent frameworks layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/TransformerOptimus/SuperAGI",
+      "repository_url": "https://github.com/TransformerOptimus/SuperAGI",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "agent-frameworks",
+        "autonomous"
+      ]
+    }
+  ]
+}

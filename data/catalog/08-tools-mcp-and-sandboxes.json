@@ -1,0 +1,646 @@
+{
+  "category_id": "08-tools-mcp-and-sandboxes",
+  "category_name": "Tools, MCP, and Sandboxes",
+  "description": "Model Context Protocol specifications, SDKs, reference servers, tool connectors, and isolated code execution sandboxes.",
+  "items": [
+    {
+      "id": "model-context-protocol",
+      "name": "Model Context Protocol",
+      "category": "08-tools-mcp-and-sandboxes",
+      "subcategories": [
+        "Protocol"
+      ],
+      "summary": "Protocol component in the tools, mcp, and sandboxes layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating protocol capabilities within the tools, mcp, and sandboxes layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": null,
+      "project_url": "https://github.com/modelcontextprotocol/modelcontextprotocol",
+      "repository_url": "https://github.com/modelcontextprotocol/modelcontextprotocol",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "protocol",
+        "tools-mcp-and-sandboxes"
+      ]
+    },
+    {
+      "id": "mcp-servers",
+      "name": "MCP Servers",
+      "category": "08-tools-mcp-and-sandboxes",
+      "subcategories": [
+        "Reference servers"
+      ],
+      "summary": "Reference servers component in the tools, mcp, and sandboxes layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating reference servers capabilities within the tools, mcp, and sandboxes layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "project_url": "https://github.com/modelcontextprotocol/servers",
+      "repository_url": "https://github.com/modelcontextprotocol/servers",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "reference-servers",
+        "tools-mcp-and-sandboxes"
+      ]
+    },
+    {
+      "id": "mcp-python-sdk",
+      "name": "MCP Python SDK",
+      "category": "08-tools-mcp-and-sandboxes",
+      "subcategories": [
+        "SDK"
+      ],
+      "summary": "Official Python SDK for implementing Model Context Protocol (MCP) servers and clients over standard transports.",
+      "best_for": "Exposing internal APIs, databases, and domain tools to MCP-compatible agent clients with typed schemas.",
+      "tradeoffs": "Protocol specifications evolve quickly; pin SDK versions and validate inputs strictly at server boundaries.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/modelcontextprotocol/python-sdk",
+      "repository_url": "https://github.com/modelcontextprotocol/python-sdk",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": "https://github.com/modelcontextprotocol/python-sdk/blob/main/LICENSE",
+      "license_status": "verified",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "yes",
+      "hosting": "local",
+      "requirements": null,
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/modelcontextprotocol/python-sdk/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-21"
+        }
+      ],
+      "related_ids": [
+        "model-context-protocol",
+        "fastmcp"
+      ],
+      "verification_notes": null,
+      "tags": [
+        "sdk",
+        "tools-mcp-and-sandboxes"
+      ]
+    },
+    {
+      "id": "mcp-typescript-sdk",
+      "name": "MCP TypeScript SDK",
+      "category": "08-tools-mcp-and-sandboxes",
+      "subcategories": [
+        "SDK"
+      ],
+      "summary": "SDK component in the tools, mcp, and sandboxes layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating sdk capabilities within the tools, mcp, and sandboxes layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "TypeScript"
+      ],
+      "project_url": "https://github.com/modelcontextprotocol/typescript-sdk",
+      "repository_url": "https://github.com/modelcontextprotocol/typescript-sdk",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "sdk",
+        "tools-mcp-and-sandboxes"
+      ]
+    },
+    {
+      "id": "fastmcp",
+      "name": "FastMCP",
+      "category": "08-tools-mcp-and-sandboxes",
+      "subcategories": [
+        "SDK"
+      ],
+      "summary": "SDK component in the tools, mcp, and sandboxes layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating sdk capabilities within the tools, mcp, and sandboxes layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/jlowin/fastmcp",
+      "repository_url": "https://github.com/jlowin/fastmcp",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "sdk",
+        "tools-mcp-and-sandboxes"
+      ]
+    },
+    {
+      "id": "mcp-inspector",
+      "name": "MCP Inspector",
+      "category": "08-tools-mcp-and-sandboxes",
+      "subcategories": [
+        "Dev tool"
+      ],
+      "summary": "Dev tool component in the tools, mcp, and sandboxes layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating dev tool capabilities within the tools, mcp, and sandboxes layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "TypeScript"
+      ],
+      "project_url": "https://github.com/modelcontextprotocol/inspector",
+      "repository_url": "https://github.com/modelcontextprotocol/inspector",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "dev-tool",
+        "tools-mcp-and-sandboxes"
+      ]
+    },
+    {
+      "id": "playwright-mcp",
+      "name": "Playwright MCP",
+      "category": "08-tools-mcp-and-sandboxes",
+      "subcategories": [
+        "Server"
+      ],
+      "summary": "Server component in the tools, mcp, and sandboxes layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating server capabilities within the tools, mcp, and sandboxes layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "TypeScript"
+      ],
+      "project_url": "https://github.com/microsoft/playwright-mcp",
+      "repository_url": "https://github.com/microsoft/playwright-mcp",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "server",
+        "tools-mcp-and-sandboxes"
+      ]
+    },
+    {
+      "id": "chrome-devtools-mcp",
+      "name": "Chrome DevTools MCP",
+      "category": "08-tools-mcp-and-sandboxes",
+      "subcategories": [
+        "Server"
+      ],
+      "summary": "Server component in the tools, mcp, and sandboxes layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating server capabilities within the tools, mcp, and sandboxes layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "TypeScript"
+      ],
+      "project_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "repository_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "server",
+        "tools-mcp-and-sandboxes"
+      ]
+    },
+    {
+      "id": "composio",
+      "name": "Composio",
+      "category": "08-tools-mcp-and-sandboxes",
+      "subcategories": [
+        "Tool platform"
+      ],
+      "summary": "Tool platform component in the tools, mcp, and sandboxes layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating tool platform capabilities within the tools, mcp, and sandboxes layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "project_url": "https://github.com/ComposioHQ/composio",
+      "repository_url": "https://github.com/ComposioHQ/composio",
+      "documentation_url": null,
+      "license": "Elastic v2",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "source_available",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "tool-platform",
+        "tools-mcp-and-sandboxes"
+      ]
+    },
+    {
+      "id": "arcade",
+      "name": "Arcade",
+      "category": "08-tools-mcp-and-sandboxes",
+      "subcategories": [
+        "Tool platform"
+      ],
+      "summary": "Tool platform component in the tools, mcp, and sandboxes layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating tool platform capabilities within the tools, mcp, and sandboxes layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/ArcadeAI/arcade-ai",
+      "repository_url": "https://github.com/ArcadeAI/arcade-ai",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "tool-platform",
+        "tools-mcp-and-sandboxes"
+      ]
+    },
+    {
+      "id": "a2a-protocol",
+      "name": "A2A Protocol",
+      "category": "08-tools-mcp-and-sandboxes",
+      "subcategories": [
+        "Protocol"
+      ],
+      "summary": "Protocol component in the tools, mcp, and sandboxes layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating protocol capabilities within the tools, mcp, and sandboxes layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": null,
+      "project_url": "https://github.com/a2aproject/A2A",
+      "repository_url": "https://github.com/a2aproject/A2A",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "protocol",
+        "tools-mcp-and-sandboxes"
+      ]
+    },
+    {
+      "id": "e2b",
+      "name": "E2B",
+      "category": "08-tools-mcp-and-sandboxes",
+      "subcategories": [
+        "Sandbox"
+      ],
+      "summary": "Sandbox component in the tools, mcp, and sandboxes layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating sandbox capabilities within the tools, mcp, and sandboxes layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "project_url": "https://github.com/e2b-dev/E2B",
+      "repository_url": "https://github.com/e2b-dev/E2B",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "sandbox",
+        "tools-mcp-and-sandboxes"
+      ]
+    },
+    {
+      "id": "firecracker",
+      "name": "Firecracker",
+      "category": "08-tools-mcp-and-sandboxes",
+      "subcategories": [
+        "Sandbox"
+      ],
+      "summary": "Sandbox component in the tools, mcp, and sandboxes layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating sandbox capabilities within the tools, mcp, and sandboxes layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Rust"
+      ],
+      "project_url": "https://github.com/firecracker-microvm/firecracker",
+      "repository_url": "https://github.com/firecracker-microvm/firecracker",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "advanced",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "sandbox",
+        "tools-mcp-and-sandboxes"
+      ]
+    },
+    {
+      "id": "gvisor",
+      "name": "gVisor",
+      "category": "08-tools-mcp-and-sandboxes",
+      "subcategories": [
+        "Sandbox"
+      ],
+      "summary": "Sandbox component in the tools, mcp, and sandboxes layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating sandbox capabilities within the tools, mcp, and sandboxes layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Go"
+      ],
+      "project_url": "https://github.com/google/gvisor",
+      "repository_url": "https://github.com/google/gvisor",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "advanced",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "sandbox",
+        "tools-mcp-and-sandboxes"
+      ]
+    },
+    {
+      "id": "microsandbox",
+      "name": "microsandbox",
+      "category": "08-tools-mcp-and-sandboxes",
+      "subcategories": [
+        "Sandbox"
+      ],
+      "summary": "Sandbox component in the tools, mcp, and sandboxes layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating sandbox capabilities within the tools, mcp, and sandboxes layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Rust"
+      ],
+      "project_url": "https://github.com/microsandbox/microsandbox",
+      "repository_url": "https://github.com/microsandbox/microsandbox",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "sandbox",
+        "tools-mcp-and-sandboxes"
+      ]
+    },
+    {
+      "id": "daytona",
+      "name": "Daytona",
+      "category": "08-tools-mcp-and-sandboxes",
+      "subcategories": [
+        "Sandbox"
+      ],
+      "summary": "Sandbox component in the tools, mcp, and sandboxes layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating sandbox capabilities within the tools, mcp, and sandboxes layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Go",
+        "TypeScript"
+      ],
+      "project_url": "https://github.com/daytonaio/daytona",
+      "repository_url": "https://github.com/daytonaio/daytona",
+      "documentation_url": null,
+      "license": "AGPL-3.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "sandbox",
+        "tools-mcp-and-sandboxes"
+      ]
+    },
+    {
+      "id": "searxng",
+      "name": "SearxNG",
+      "category": "08-tools-mcp-and-sandboxes",
+      "subcategories": [
+        "Search tool"
+      ],
+      "summary": "Search tool component in the tools, mcp, and sandboxes layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating search tool capabilities within the tools, mcp, and sandboxes layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/searxng/searxng",
+      "repository_url": "https://github.com/searxng/searxng",
+      "documentation_url": null,
+      "license": "AGPL-3.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "search-tool",
+        "tools-mcp-and-sandboxes"
+      ]
+    },
+    {
+      "id": "open-webui-tools",
+      "name": "Open WebUI Tools",
+      "category": "08-tools-mcp-and-sandboxes",
+      "subcategories": [
+        "Tool registry"
+      ],
+      "summary": "Tool registry component in the tools, mcp, and sandboxes layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating tool registry capabilities within the tools, mcp, and sandboxes layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/open-webui/open-webui",
+      "repository_url": "https://github.com/open-webui/open-webui",
+      "documentation_url": null,
+      "license": "BSD-3",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "tool-registry",
+        "tools-mcp-and-sandboxes"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "doc_id": "refund-policy",
+    "chunk_id": "c1",
+    "text": "Customers may request a full refund within 30 calendar days of purchase if the item is unused."
+  },
+  {
+    "doc_id": "sla-policy",
+    "chunk_id": "c1",
+    "text": "Enterprise tier APIs target 99.9 percent monthly uptime with a 4 hour P1 response time."
+  },
+  {
+    "doc_id": "security-policy",
+    "chunk_id": "c1",
+    "text": "API keys must be stored in a managed secrets vault and rotated every 90 days."
+  }
+]

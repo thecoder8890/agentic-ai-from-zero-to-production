@@ -1,0 +1,64 @@
+site_name: Awesome AI Agent Engineering
+site_description: Open source tools, practical architectures, runnable examples, and a learning roadmap for building reliable AI agents.
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: slate
+      accent: teal
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: slate
+      accent: teal
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+nav:
+  - Home: index.md
+  - Start Here: start-here.md
+  - Catalog:
+      - Overview: catalog/index.md
+      - 01 Agent Frameworks: catalog/01-agent-frameworks.md
+      - 02 Coding & CUA Agents: catalog/02-coding-and-cua-agents.md
+      - 03 Inference & Serving: catalog/03-inference-and-serving.md
+      - 04 Open Weight Models: catalog/04-open-weight-models.md
+      - 05 Vector & Retrieval: catalog/05-vector-and-retrieval.md
+      - 06 RAG & Data Pipelines: catalog/06-rag-and-data-pipelines.md
+      - 07 Memory & Context: catalog/07-memory-and-context.md
+      - 08 Tools, MCP & Sandboxes: catalog/08-tools-mcp-and-sandboxes.md
+      - 09 Observability & Evals: catalog/09-observability-and-evaluation.md
+      - 10 Guardrails & Security: catalog/10-guardrails-and-security.md
+      - 11 Fine-tuning & RL: catalog/11-fine-tuning-and-rl.md
+      - 12 Agent UI & Low-Code: catalog/12-agent-ui-and-low-code.md
+      - 13 Voice & Multimodal: catalog/13-voice-and-multimodal.md
+      - 14 Deployment & Infra: catalog/14-deployment-and-infrastructure.md
+  - Stack Recipes: stacks/index.md
+  - Comparisons: comparisons/index.md
+  - Production Architectures: architectures/index.md
+  - 12-Week Roadmap: learning-roadmap/index.md
+  - Portfolio Projects: projects/index.md
+  - Interview Handbook: interviews/index.md
+  - Hardware & Cost: hardware-and-cost/index.md
+  - Resources: resources/index.md
+  - Methodology: methodology/index.md

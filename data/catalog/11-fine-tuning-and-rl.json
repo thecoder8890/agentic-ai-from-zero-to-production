@@ -1,0 +1,709 @@
+{
+  "category_id": "11-fine-tuning-and-rl",
+  "category_name": "Fine-Tuning and RL",
+  "description": "Parameter-efficient fine-tuning (LoRA/QLoRA), post-training alignment (DPO/GRPO), quantization, and synthetic dataset generation.",
+  "items": [
+    {
+      "id": "unsloth",
+      "name": "Unsloth",
+      "category": "11-fine-tuning-and-rl",
+      "subcategories": [
+        "Fine-tuning"
+      ],
+      "summary": "Fine-tuning component in the fine-tuning and rl layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating fine-tuning capabilities within the fine-tuning and rl layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/unslothai/unsloth",
+      "repository_url": "https://github.com/unslothai/unsloth",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "fine-tuning",
+        "fine-tuning-and-rl"
+      ]
+    },
+    {
+      "id": "llama-factory",
+      "name": "LLaMA-Factory",
+      "category": "11-fine-tuning-and-rl",
+      "subcategories": [
+        "Fine-tuning"
+      ],
+      "summary": "Fine-tuning component in the fine-tuning and rl layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating fine-tuning capabilities within the fine-tuning and rl layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/hiyouga/LLaMA-Factory",
+      "repository_url": "https://github.com/hiyouga/LLaMA-Factory",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "fine-tuning",
+        "fine-tuning-and-rl"
+      ]
+    },
+    {
+      "id": "axolotl",
+      "name": "Axolotl",
+      "category": "11-fine-tuning-and-rl",
+      "subcategories": [
+        "Fine-tuning"
+      ],
+      "summary": "Fine-tuning component in the fine-tuning and rl layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating fine-tuning capabilities within the fine-tuning and rl layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/axolotl-ai-cloud/axolotl",
+      "repository_url": "https://github.com/axolotl-ai-cloud/axolotl",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "fine-tuning",
+        "fine-tuning-and-rl"
+      ]
+    },
+    {
+      "id": "trl",
+      "name": "TRL",
+      "category": "11-fine-tuning-and-rl",
+      "subcategories": [
+        "Post-training"
+      ],
+      "summary": "Post-training component in the fine-tuning and rl layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating post-training capabilities within the fine-tuning and rl layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/huggingface/trl",
+      "repository_url": "https://github.com/huggingface/trl",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "fine-tuning-and-rl",
+        "post-training"
+      ]
+    },
+    {
+      "id": "peft",
+      "name": "PEFT",
+      "category": "11-fine-tuning-and-rl",
+      "subcategories": [
+        "Efficiency"
+      ],
+      "summary": "Efficiency component in the fine-tuning and rl layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating efficiency capabilities within the fine-tuning and rl layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/huggingface/peft",
+      "repository_url": "https://github.com/huggingface/peft",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "efficiency",
+        "fine-tuning-and-rl"
+      ]
+    },
+    {
+      "id": "torchtune",
+      "name": "torchtune",
+      "category": "11-fine-tuning-and-rl",
+      "subcategories": [
+        "Fine-tuning"
+      ],
+      "summary": "Fine-tuning component in the fine-tuning and rl layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating fine-tuning capabilities within the fine-tuning and rl layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/pytorch/torchtune",
+      "repository_url": "https://github.com/pytorch/torchtune",
+      "documentation_url": null,
+      "license": "BSD-3",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "fine-tuning",
+        "fine-tuning-and-rl"
+      ]
+    },
+    {
+      "id": "verl",
+      "name": "verl",
+      "category": "11-fine-tuning-and-rl",
+      "subcategories": [
+        "RL training"
+      ],
+      "summary": "RL training component in the fine-tuning and rl layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating rl training capabilities within the fine-tuning and rl layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/volcengine/verl",
+      "repository_url": "https://github.com/volcengine/verl",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "advanced",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "fine-tuning-and-rl",
+        "rl-training"
+      ]
+    },
+    {
+      "id": "openrlhf",
+      "name": "OpenRLHF",
+      "category": "11-fine-tuning-and-rl",
+      "subcategories": [
+        "RL training"
+      ],
+      "summary": "RL training component in the fine-tuning and rl layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating rl training capabilities within the fine-tuning and rl layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/OpenRLHF/OpenRLHF",
+      "repository_url": "https://github.com/OpenRLHF/OpenRLHF",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "advanced",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "fine-tuning-and-rl",
+        "rl-training"
+      ]
+    },
+    {
+      "id": "art",
+      "name": "ART",
+      "category": "11-fine-tuning-and-rl",
+      "subcategories": [
+        "Agent RL"
+      ],
+      "summary": "Agent RL component in the fine-tuning and rl layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating agent rl capabilities within the fine-tuning and rl layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/OpenPipe/ART",
+      "repository_url": "https://github.com/OpenPipe/ART",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "advanced",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "agent-rl",
+        "fine-tuning-and-rl"
+      ]
+    },
+    {
+      "id": "deepspeed",
+      "name": "DeepSpeed",
+      "category": "11-fine-tuning-and-rl",
+      "subcategories": [
+        "Scaling"
+      ],
+      "summary": "Scaling component in the fine-tuning and rl layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating scaling capabilities within the fine-tuning and rl layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python",
+        "C++"
+      ],
+      "project_url": "https://github.com/deepspeedai/DeepSpeed",
+      "repository_url": "https://github.com/deepspeedai/DeepSpeed",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "advanced",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "fine-tuning-and-rl",
+        "scaling"
+      ]
+    },
+    {
+      "id": "megatron-lm",
+      "name": "Megatron-LM",
+      "category": "11-fine-tuning-and-rl",
+      "subcategories": [
+        "Scaling"
+      ],
+      "summary": "Scaling component in the fine-tuning and rl layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating scaling capabilities within the fine-tuning and rl layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/NVIDIA/Megatron-LM",
+      "repository_url": "https://github.com/NVIDIA/Megatron-LM",
+      "documentation_url": null,
+      "license": "Custom",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "source_available",
+      "difficulty": "advanced",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "fine-tuning-and-rl",
+        "scaling"
+      ]
+    },
+    {
+      "id": "accelerate",
+      "name": "Accelerate",
+      "category": "11-fine-tuning-and-rl",
+      "subcategories": [
+        "Scaling"
+      ],
+      "summary": "Scaling component in the fine-tuning and rl layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating scaling capabilities within the fine-tuning and rl layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/huggingface/accelerate",
+      "repository_url": "https://github.com/huggingface/accelerate",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "fine-tuning-and-rl",
+        "scaling"
+      ]
+    },
+    {
+      "id": "llm-compressor",
+      "name": "llm-compressor",
+      "category": "11-fine-tuning-and-rl",
+      "subcategories": [
+        "Quantisation"
+      ],
+      "summary": "Quantisation component in the fine-tuning and rl layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating quantisation capabilities within the fine-tuning and rl layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/vllm-project/llm-compressor",
+      "repository_url": "https://github.com/vllm-project/llm-compressor",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "fine-tuning-and-rl",
+        "quantisation"
+      ]
+    },
+    {
+      "id": "autoawq",
+      "name": "AutoAWQ",
+      "category": "11-fine-tuning-and-rl",
+      "subcategories": [
+        "Quantisation"
+      ],
+      "summary": "Quantisation component in the fine-tuning and rl layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating quantisation capabilities within the fine-tuning and rl layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/casper-hansen/AutoAWQ",
+      "repository_url": "https://github.com/casper-hansen/AutoAWQ",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "fine-tuning-and-rl",
+        "quantisation"
+      ]
+    },
+    {
+      "id": "gptqmodel",
+      "name": "GPTQModel",
+      "category": "11-fine-tuning-and-rl",
+      "subcategories": [
+        "Quantisation"
+      ],
+      "summary": "Quantisation component in the fine-tuning and rl layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating quantisation capabilities within the fine-tuning and rl layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/ModelCloud/GPTQModel",
+      "repository_url": "https://github.com/ModelCloud/GPTQModel",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "fine-tuning-and-rl",
+        "quantisation"
+      ]
+    },
+    {
+      "id": "bitsandbytes",
+      "name": "bitsandbytes",
+      "category": "11-fine-tuning-and-rl",
+      "subcategories": [
+        "Quantisation"
+      ],
+      "summary": "Quantisation component in the fine-tuning and rl layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating quantisation capabilities within the fine-tuning and rl layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python",
+        "CUDA"
+      ],
+      "project_url": "https://github.com/bitsandbytes-foundation/bitsandbytes",
+      "repository_url": "https://github.com/bitsandbytes-foundation/bitsandbytes",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "fine-tuning-and-rl",
+        "quantisation"
+      ]
+    },
+    {
+      "id": "optimum",
+      "name": "Optimum",
+      "category": "11-fine-tuning-and-rl",
+      "subcategories": [
+        "Optimisation"
+      ],
+      "summary": "Optimisation component in the fine-tuning and rl layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating optimisation capabilities within the fine-tuning and rl layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/huggingface/optimum",
+      "repository_url": "https://github.com/huggingface/optimum",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "fine-tuning-and-rl",
+        "optimisation"
+      ]
+    },
+    {
+      "id": "distilabel",
+      "name": "Distilabel",
+      "category": "11-fine-tuning-and-rl",
+      "subcategories": [
+        "Synthetic data"
+      ],
+      "summary": "Synthetic data component in the fine-tuning and rl layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating synthetic data capabilities within the fine-tuning and rl layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/argilla-io/distilabel",
+      "repository_url": "https://github.com/argilla-io/distilabel",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "fine-tuning-and-rl",
+        "synthetic-data"
+      ]
+    },
+    {
+      "id": "argilla",
+      "name": "Argilla",
+      "category": "11-fine-tuning-and-rl",
+      "subcategories": [
+        "Data curation"
+      ],
+      "summary": "Data curation component in the fine-tuning and rl layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating data curation capabilities within the fine-tuning and rl layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/argilla-io/argilla",
+      "repository_url": "https://github.com/argilla-io/argilla",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "data-curation",
+        "fine-tuning-and-rl"
+      ]
+    },
+    {
+      "id": "skypilot",
+      "name": "SkyPilot",
+      "category": "11-fine-tuning-and-rl",
+      "subcategories": [
+        "Compute"
+      ],
+      "summary": "Compute component in the fine-tuning and rl layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating compute capabilities within the fine-tuning and rl layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/skypilot-org/skypilot",
+      "repository_url": "https://github.com/skypilot-org/skypilot",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "compute",
+        "fine-tuning-and-rl"
+      ]
+    }
+  ]
+}

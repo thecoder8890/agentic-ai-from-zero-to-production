@@ -1,0 +1,26 @@
+name: Link Health Check
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run rate-limited link health check
+        run: python3 scripts/check_links.py --output link-health-report.json
+      - name: Upload link health report
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: link-health-report
+          path: link-health-report.json

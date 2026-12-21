@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "awesome-ai-agent-engineering"
+version = "0.1.0rc1"
+description = "Open-source catalog, reference architectures, runnable examples, and learning roadmap for AI agent engineering."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "openpyxl>=3.1.2,<4.0",
+    "jsonschema>=4.23.0,<5.0",
+    "pytest>=8.3.0,<9.0",
+    "ruff>=0.8.0,<1.0",
+]
+docs = [
+    "mkdocs>=1.6.1,<2.0",
+    "mkdocs-material>=9.5.49,<10.0",
+    "pymdown-extensions>=10.12,<11.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "examples"]

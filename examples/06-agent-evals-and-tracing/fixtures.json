@@ -1,0 +1,20 @@
+[
+  {
+    "id": "eval-1",
+    "query": "What is the refund window?",
+    "expected_status": "ANSWERED",
+    "expected_citation": "refund-policy#c1"
+  },
+  {
+    "id": "eval-2",
+    "query": "What is the API uptime SLA?",
+    "expected_status": "ANSWERED",
+    "expected_citation": "sla-policy#c1"
+  },
+  {
+    "id": "eval-3",
+    "query": "What is the office Wi-Fi password?",
+    "expected_status": "INSUFFICIENT_EVIDENCE",
+    "expected_citation": null
+  }
+]

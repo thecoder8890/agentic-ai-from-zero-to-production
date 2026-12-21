@@ -1,0 +1,694 @@
+{
+  "category_id": "05-vector-and-retrieval",
+  "category_name": "Vector and Retrieval",
+  "description": "Vector databases, relational vector extensions, hybrid search engines, and dense/sparse embedding infrastructure.",
+  "items": [
+    {
+      "id": "qdrant",
+      "name": "Qdrant",
+      "category": "05-vector-and-retrieval",
+      "subcategories": [
+        "Vector database"
+      ],
+      "summary": "Rust-based vector search engine supporting payload filtering, hybrid dense/sparse search, quantization, and an embedded edge mode.",
+      "best_for": "Production RAG and agent memory systems needing fast filtered similarity search with low operational overhead.",
+      "tradeoffs": "Dedicated vector store adds an extra service to operate compared to pgvector when your dataset already lives in PostgreSQL.",
+      "languages": [
+        "Rust",
+        "Python",
+        "TypeScript",
+        "Go",
+        "Java"
+      ],
+      "project_url": "https://github.com/qdrant/qdrant",
+      "repository_url": "https://github.com/qdrant/qdrant",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/qdrant/qdrant/blob/master/LICENSE",
+      "license_status": "verified",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "yes",
+      "hosting": "hybrid",
+      "requirements": null,
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/qdrant/qdrant",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/qdrant/qdrant/blob/master/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-21"
+        }
+      ],
+      "related_ids": [
+        "docling",
+        "langgraph"
+      ],
+      "verification_notes": null,
+      "tags": [
+        "vector-and-retrieval",
+        "vector-database"
+      ]
+    },
+    {
+      "id": "milvus",
+      "name": "Milvus",
+      "category": "05-vector-and-retrieval",
+      "subcategories": [
+        "Vector database"
+      ],
+      "summary": "Vector database component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating vector database capabilities within the vector and retrieval layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Go",
+        "C++"
+      ],
+      "project_url": "https://github.com/milvus-io/milvus",
+      "repository_url": "https://github.com/milvus-io/milvus",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "advanced",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "vector-and-retrieval",
+        "vector-database"
+      ]
+    },
+    {
+      "id": "weaviate",
+      "name": "Weaviate",
+      "category": "05-vector-and-retrieval",
+      "subcategories": [
+        "Vector database"
+      ],
+      "summary": "Vector database component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating vector database capabilities within the vector and retrieval layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Go"
+      ],
+      "project_url": "https://github.com/weaviate/weaviate",
+      "repository_url": "https://github.com/weaviate/weaviate",
+      "documentation_url": null,
+      "license": "BSD-3",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "vector-and-retrieval",
+        "vector-database"
+      ]
+    },
+    {
+      "id": "chroma",
+      "name": "Chroma",
+      "category": "05-vector-and-retrieval",
+      "subcategories": [
+        "Vector database"
+      ],
+      "summary": "Vector database component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating vector database capabilities within the vector and retrieval layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python",
+        "Rust"
+      ],
+      "project_url": "https://github.com/chroma-core/chroma",
+      "repository_url": "https://github.com/chroma-core/chroma",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "vector-and-retrieval",
+        "vector-database"
+      ]
+    },
+    {
+      "id": "pgvector",
+      "name": "pgvector",
+      "category": "05-vector-and-retrieval",
+      "subcategories": [
+        "Postgres extension"
+      ],
+      "summary": "Postgres extension component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating postgres extension capabilities within the vector and retrieval layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "C"
+      ],
+      "project_url": "https://github.com/pgvector/pgvector",
+      "repository_url": "https://github.com/pgvector/pgvector",
+      "documentation_url": null,
+      "license": "PostgreSQL",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "postgres-extension",
+        "vector-and-retrieval"
+      ]
+    },
+    {
+      "id": "lancedb",
+      "name": "LanceDB",
+      "category": "05-vector-and-retrieval",
+      "subcategories": [
+        "Embedded database"
+      ],
+      "summary": "Embedded database component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating embedded database capabilities within the vector and retrieval layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Rust"
+      ],
+      "project_url": "https://github.com/lancedb/lancedb",
+      "repository_url": "https://github.com/lancedb/lancedb",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "embedded-database",
+        "vector-and-retrieval"
+      ]
+    },
+    {
+      "id": "faiss",
+      "name": "FAISS",
+      "category": "05-vector-and-retrieval",
+      "subcategories": [
+        "Library"
+      ],
+      "summary": "Library component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating library capabilities within the vector and retrieval layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "C++",
+        "Python"
+      ],
+      "project_url": "https://github.com/facebookresearch/faiss",
+      "repository_url": "https://github.com/facebookresearch/faiss",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "library",
+        "vector-and-retrieval"
+      ]
+    },
+    {
+      "id": "vespa",
+      "name": "Vespa",
+      "category": "05-vector-and-retrieval",
+      "subcategories": [
+        "Search engine"
+      ],
+      "summary": "Search engine component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating search engine capabilities within the vector and retrieval layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Java",
+        "C++"
+      ],
+      "project_url": "https://github.com/vespa-engine/vespa",
+      "repository_url": "https://github.com/vespa-engine/vespa",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "advanced",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "search-engine",
+        "vector-and-retrieval"
+      ]
+    },
+    {
+      "id": "opensearch",
+      "name": "OpenSearch",
+      "category": "05-vector-and-retrieval",
+      "subcategories": [
+        "Search engine"
+      ],
+      "summary": "Search engine component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating search engine capabilities within the vector and retrieval layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Java"
+      ],
+      "project_url": "https://github.com/opensearch-project/OpenSearch",
+      "repository_url": "https://github.com/opensearch-project/OpenSearch",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "search-engine",
+        "vector-and-retrieval"
+      ]
+    },
+    {
+      "id": "elasticsearch",
+      "name": "Elasticsearch",
+      "category": "05-vector-and-retrieval",
+      "subcategories": [
+        "Search engine"
+      ],
+      "summary": "Search engine component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating search engine capabilities within the vector and retrieval layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Java"
+      ],
+      "project_url": "https://github.com/elastic/elasticsearch",
+      "repository_url": "https://github.com/elastic/elasticsearch",
+      "documentation_url": null,
+      "license": "Elastic and SSPL",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "source_available",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "search-engine",
+        "vector-and-retrieval"
+      ]
+    },
+    {
+      "id": "typesense",
+      "name": "Typesense",
+      "category": "05-vector-and-retrieval",
+      "subcategories": [
+        "Search engine"
+      ],
+      "summary": "Search engine component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating search engine capabilities within the vector and retrieval layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "C++"
+      ],
+      "project_url": "https://github.com/typesense/typesense",
+      "repository_url": "https://github.com/typesense/typesense",
+      "documentation_url": null,
+      "license": "GPL-3.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "search-engine",
+        "vector-and-retrieval"
+      ]
+    },
+    {
+      "id": "txtai",
+      "name": "txtai",
+      "category": "05-vector-and-retrieval",
+      "subcategories": [
+        "Toolkit"
+      ],
+      "summary": "Toolkit component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating toolkit capabilities within the vector and retrieval layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/neuml/txtai",
+      "repository_url": "https://github.com/neuml/txtai",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "toolkit",
+        "vector-and-retrieval"
+      ]
+    },
+    {
+      "id": "sqlite-vec",
+      "name": "sqlite-vec",
+      "category": "05-vector-and-retrieval",
+      "subcategories": [
+        "Embedded"
+      ],
+      "summary": "Embedded component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating embedded capabilities within the vector and retrieval layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "C"
+      ],
+      "project_url": "https://github.com/asg017/sqlite-vec",
+      "repository_url": "https://github.com/asg017/sqlite-vec",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "embedded",
+        "vector-and-retrieval"
+      ]
+    },
+    {
+      "id": "usearch",
+      "name": "USearch",
+      "category": "05-vector-and-retrieval",
+      "subcategories": [
+        "Library"
+      ],
+      "summary": "Library component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating library capabilities within the vector and retrieval layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "C++"
+      ],
+      "project_url": "https://github.com/unum-cloud/usearch",
+      "repository_url": "https://github.com/unum-cloud/usearch",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "library",
+        "vector-and-retrieval"
+      ]
+    },
+    {
+      "id": "redisearch",
+      "name": "RediSearch",
+      "category": "05-vector-and-retrieval",
+      "subcategories": [
+        "In-memory"
+      ],
+      "summary": "In-memory component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating in-memory capabilities within the vector and retrieval layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "C"
+      ],
+      "project_url": "https://github.com/RediSearch/RediSearch",
+      "repository_url": "https://github.com/RediSearch/RediSearch",
+      "documentation_url": null,
+      "license": "RSAL",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "unclear",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "in-memory",
+        "vector-and-retrieval"
+      ]
+    },
+    {
+      "id": "neo4j",
+      "name": "Neo4j",
+      "category": "05-vector-and-retrieval",
+      "subcategories": [
+        "Graph database"
+      ],
+      "summary": "Graph database component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating graph database capabilities within the vector and retrieval layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Java"
+      ],
+      "project_url": "https://github.com/neo4j/neo4j",
+      "repository_url": "https://github.com/neo4j/neo4j",
+      "documentation_url": null,
+      "license": "GPL-3.0 and commercial",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "graph-database",
+        "vector-and-retrieval"
+      ]
+    },
+    {
+      "id": "flagembedding",
+      "name": "FlagEmbedding",
+      "category": "05-vector-and-retrieval",
+      "subcategories": [
+        "Models and rerank"
+      ],
+      "summary": "Models and rerank component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating models and rerank capabilities within the vector and retrieval layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/FlagOpen/FlagEmbedding",
+      "repository_url": "https://github.com/FlagOpen/FlagEmbedding",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "advanced",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "models-and-rerank",
+        "vector-and-retrieval"
+      ]
+    },
+    {
+      "id": "fastembed",
+      "name": "FastEmbed",
+      "category": "05-vector-and-retrieval",
+      "subcategories": [
+        "Library"
+      ],
+      "summary": "Library component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating library capabilities within the vector and retrieval layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/qdrant/fastembed",
+      "repository_url": "https://github.com/qdrant/fastembed",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "library",
+        "vector-and-retrieval"
+      ]
+    },
+    {
+      "id": "infinity",
+      "name": "Infinity",
+      "category": "05-vector-and-retrieval",
+      "subcategories": [
+        "Database"
+      ],
+      "summary": "Database component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating database capabilities within the vector and retrieval layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "C++"
+      ],
+      "project_url": "https://github.com/infiniflow/infinity",
+      "repository_url": "https://github.com/infiniflow/infinity",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "advanced",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "database",
+        "vector-and-retrieval"
+      ]
+    }
+  ]
+}

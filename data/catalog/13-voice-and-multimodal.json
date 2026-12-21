@@ -1,0 +1,684 @@
+{
+  "category_id": "13-voice-and-multimodal",
+  "category_name": "Voice and Multimodal",
+  "description": "Speech-to-text (ASR), text-to-speech (TTS), voice activity detection, real-time voice pipelines, and vision-language tooling.",
+  "items": [
+    {
+      "id": "whisper",
+      "name": "Whisper",
+      "category": "13-voice-and-multimodal",
+      "subcategories": [
+        "Speech to text"
+      ],
+      "summary": "Speech to text component in the voice and multimodal layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating speech to text capabilities within the voice and multimodal layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/openai/whisper",
+      "repository_url": "https://github.com/openai/whisper",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "speech-to-text",
+        "voice-and-multimodal"
+      ]
+    },
+    {
+      "id": "faster-whisper",
+      "name": "faster-whisper",
+      "category": "13-voice-and-multimodal",
+      "subcategories": [
+        "Speech to text"
+      ],
+      "summary": "Speech to text component in the voice and multimodal layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating speech to text capabilities within the voice and multimodal layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/SYSTRAN/faster-whisper",
+      "repository_url": "https://github.com/SYSTRAN/faster-whisper",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "speech-to-text",
+        "voice-and-multimodal"
+      ]
+    },
+    {
+      "id": "whisper-cpp",
+      "name": "whisper.cpp",
+      "category": "13-voice-and-multimodal",
+      "subcategories": [
+        "Speech to text"
+      ],
+      "summary": "Speech to text component in the voice and multimodal layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating speech to text capabilities within the voice and multimodal layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "C++"
+      ],
+      "project_url": "https://github.com/ggml-org/whisper.cpp",
+      "repository_url": "https://github.com/ggml-org/whisper.cpp",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "speech-to-text",
+        "voice-and-multimodal"
+      ]
+    },
+    {
+      "id": "whisperx",
+      "name": "WhisperX",
+      "category": "13-voice-and-multimodal",
+      "subcategories": [
+        "Speech to text"
+      ],
+      "summary": "Speech to text component in the voice and multimodal layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating speech to text capabilities within the voice and multimodal layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/m-bain/whisperX",
+      "repository_url": "https://github.com/m-bain/whisperX",
+      "documentation_url": null,
+      "license": "BSD-2",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "speech-to-text",
+        "voice-and-multimodal"
+      ]
+    },
+    {
+      "id": "nvidia-nemo",
+      "name": "NVIDIA NeMo",
+      "category": "13-voice-and-multimodal",
+      "subcategories": [
+        "Speech toolkit"
+      ],
+      "summary": "Speech toolkit component in the voice and multimodal layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating speech toolkit capabilities within the voice and multimodal layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/NVIDIA/NeMo",
+      "repository_url": "https://github.com/NVIDIA/NeMo",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "advanced",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "speech-toolkit",
+        "voice-and-multimodal"
+      ]
+    },
+    {
+      "id": "silero-vad",
+      "name": "Silero VAD",
+      "category": "13-voice-and-multimodal",
+      "subcategories": [
+        "Voice activity"
+      ],
+      "summary": "Voice activity component in the voice and multimodal layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating voice activity capabilities within the voice and multimodal layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/snakers4/silero-vad",
+      "repository_url": "https://github.com/snakers4/silero-vad",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "voice-activity",
+        "voice-and-multimodal"
+      ]
+    },
+    {
+      "id": "kokoro",
+      "name": "Kokoro",
+      "category": "13-voice-and-multimodal",
+      "subcategories": [
+        "Text to speech"
+      ],
+      "summary": "Text to speech component in the voice and multimodal layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating text to speech capabilities within the voice and multimodal layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/hexgrad/kokoro",
+      "repository_url": "https://github.com/hexgrad/kokoro",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "text-to-speech",
+        "voice-and-multimodal"
+      ]
+    },
+    {
+      "id": "piper",
+      "name": "Piper",
+      "category": "13-voice-and-multimodal",
+      "subcategories": [
+        "Text to speech"
+      ],
+      "summary": "Text to speech component in the voice and multimodal layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating text to speech capabilities within the voice and multimodal layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "C++",
+        "Python"
+      ],
+      "project_url": "https://github.com/rhasspy/piper",
+      "repository_url": "https://github.com/rhasspy/piper",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "beginner",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "text-to-speech",
+        "voice-and-multimodal"
+      ]
+    },
+    {
+      "id": "coqui-tts",
+      "name": "Coqui TTS",
+      "category": "13-voice-and-multimodal",
+      "subcategories": [
+        "Text to speech"
+      ],
+      "summary": "Text to speech component in the voice and multimodal layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating text to speech capabilities within the voice and multimodal layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/coqui-ai/TTS",
+      "repository_url": "https://github.com/coqui-ai/TTS",
+      "documentation_url": null,
+      "license": "MPL-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "text-to-speech",
+        "voice-and-multimodal"
+      ]
+    },
+    {
+      "id": "f5-tts",
+      "name": "F5-TTS",
+      "category": "13-voice-and-multimodal",
+      "subcategories": [
+        "Text to speech"
+      ],
+      "summary": "Text to speech component in the voice and multimodal layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating text to speech capabilities within the voice and multimodal layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/SWivid/F5-TTS",
+      "repository_url": "https://github.com/SWivid/F5-TTS",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "text-to-speech",
+        "voice-and-multimodal"
+      ]
+    },
+    {
+      "id": "chattts",
+      "name": "ChatTTS",
+      "category": "13-voice-and-multimodal",
+      "subcategories": [
+        "Text to speech"
+      ],
+      "summary": "Text to speech component in the voice and multimodal layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating text to speech capabilities within the voice and multimodal layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/2noise/ChatTTS",
+      "repository_url": "https://github.com/2noise/ChatTTS",
+      "documentation_url": null,
+      "license": "AGPL-3.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "text-to-speech",
+        "voice-and-multimodal"
+      ]
+    },
+    {
+      "id": "orpheus-tts",
+      "name": "Orpheus TTS",
+      "category": "13-voice-and-multimodal",
+      "subcategories": [
+        "Text to speech"
+      ],
+      "summary": "Text to speech component in the voice and multimodal layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating text to speech capabilities within the voice and multimodal layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/canopyai/Orpheus-TTS",
+      "repository_url": "https://github.com/canopyai/Orpheus-TTS",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "text-to-speech",
+        "voice-and-multimodal"
+      ]
+    },
+    {
+      "id": "moshi",
+      "name": "Moshi",
+      "category": "13-voice-and-multimodal",
+      "subcategories": [
+        "Speech to speech"
+      ],
+      "summary": "Speech to speech component in the voice and multimodal layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating speech to speech capabilities within the voice and multimodal layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python",
+        "Rust"
+      ],
+      "project_url": "https://github.com/kyutai-labs/moshi",
+      "repository_url": "https://github.com/kyutai-labs/moshi",
+      "documentation_url": null,
+      "license": "Apache-2.0 and CC-BY",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "advanced",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "speech-to-speech",
+        "voice-and-multimodal"
+      ]
+    },
+    {
+      "id": "ultravox",
+      "name": "Ultravox",
+      "category": "13-voice-and-multimodal",
+      "subcategories": [
+        "Speech LLM"
+      ],
+      "summary": "Speech LLM component in the voice and multimodal layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating speech llm capabilities within the voice and multimodal layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/fixie-ai/ultravox",
+      "repository_url": "https://github.com/fixie-ai/ultravox",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "advanced",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "speech-llm",
+        "voice-and-multimodal"
+      ]
+    },
+    {
+      "id": "pipecat",
+      "name": "Pipecat",
+      "category": "13-voice-and-multimodal",
+      "subcategories": [
+        "Voice framework"
+      ],
+      "summary": "Open-source Python framework for building real-time voice and multimodal conversational agents with streaming pipelines and barge-in support.",
+      "best_for": "Low-latency voice agents combining VAD, speech-to-text, LLM reasoning, and streaming text-to-speech.",
+      "tradeoffs": "Real-time audio pipelines require careful WebRTC/transport tuning and regional deployment close to end users.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/pipecat-ai/pipecat",
+      "repository_url": "https://github.com/pipecat-ai/pipecat",
+      "documentation_url": null,
+      "license": "BSD-2-Clause",
+      "license_url": "https://github.com/pipecat-ai/pipecat/blob/main/LICENSE",
+      "license_status": "verified",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "partial",
+      "hosting": "self_hosted",
+      "requirements": null,
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/pipecat-ai/pipecat/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-21"
+        }
+      ],
+      "related_ids": [
+        "faster-whisper",
+        "qdrant"
+      ],
+      "verification_notes": null,
+      "tags": [
+        "voice-and-multimodal",
+        "voice-framework"
+      ]
+    },
+    {
+      "id": "livekit-agents",
+      "name": "LiveKit Agents",
+      "category": "13-voice-and-multimodal",
+      "subcategories": [
+        "Voice framework"
+      ],
+      "summary": "Voice framework component in the voice and multimodal layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating voice framework capabilities within the voice and multimodal layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python",
+        "Node"
+      ],
+      "project_url": "https://github.com/livekit/agents",
+      "repository_url": "https://github.com/livekit/agents",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "voice-and-multimodal",
+        "voice-framework"
+      ]
+    },
+    {
+      "id": "indictrans2",
+      "name": "IndicTrans2",
+      "category": "13-voice-and-multimodal",
+      "subcategories": [
+        "Translation"
+      ],
+      "summary": "Translation component in the voice and multimodal layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating translation capabilities within the voice and multimodal layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/AI4Bharat/IndicTrans2",
+      "repository_url": "https://github.com/AI4Bharat/IndicTrans2",
+      "documentation_url": null,
+      "license": "MIT",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "translation",
+        "voice-and-multimodal"
+      ]
+    },
+    {
+      "id": "comfyui",
+      "name": "ComfyUI",
+      "category": "13-voice-and-multimodal",
+      "subcategories": [
+        "Image and video"
+      ],
+      "summary": "Image and video component in the voice and multimodal layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating image and video capabilities within the voice and multimodal layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/comfyanonymous/ComfyUI",
+      "repository_url": "https://github.com/comfyanonymous/ComfyUI",
+      "documentation_url": null,
+      "license": "GPL-3.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "intermediate",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "image-and-video",
+        "voice-and-multimodal"
+      ]
+    },
+    {
+      "id": "sam-2",
+      "name": "SAM 2",
+      "category": "13-voice-and-multimodal",
+      "subcategories": [
+        "Vision"
+      ],
+      "summary": "Vision component in the voice and multimodal layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
+      "best_for": "Engineers building or evaluating vision capabilities within the voice and multimodal layer.",
+      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "languages": [
+        "Python"
+      ],
+      "project_url": "https://github.com/facebookresearch/sam2",
+      "repository_url": "https://github.com/facebookresearch/sam2",
+      "documentation_url": null,
+      "license": "Apache-2.0",
+      "license_url": null,
+      "license_status": "uncertain",
+      "openness": "open_source",
+      "difficulty": "advanced",
+      "adoption_signal": null,
+      "local_support": "unknown",
+      "hosting": "unknown",
+      "requirements": null,
+      "status": "unknown",
+      "verified_at": null,
+      "sources": [],
+      "related_ids": [],
+      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "tags": [
+        "vision",
+        "voice-and-multimodal"
+      ]
+    }
+  ]
+}
