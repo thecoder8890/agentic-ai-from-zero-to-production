@@ -17,20 +17,29 @@
       "project_url": "https://huggingface.co/meta-llama",
       "repository_url": null,
       "documentation_url": null,
-      "license": "Custom Llama license",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license": "Llama Community License Agreement",
+      "license_url": "https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E/blob/main/LICENSE",
+      "license_status": "restricted",
       "openness": "open_weight",
       "difficulty": "unknown",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://huggingface.co/meta-llama",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Non-OSI: commercial license required >700M MAU; AUP & branding requirements.",
       "tags": [
         "general",
         "open-weight-models"
@@ -58,22 +67,27 @@
       "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
       "languages": null,
       "project_url": "https://huggingface.co/Qwen",
-      "repository_url": null,
+      "repository_url": "https://github.com/QwenLM/Qwen3",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/QwenLM/Qwen3",
+      "license_status": "restricted",
       "openness": "open_weight",
       "difficulty": "unknown",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/QwenLM/Qwen3",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Open-weight Apache-2.0.",
       "tags": [
         "general",
         "open-weight-models"
@@ -189,19 +203,28 @@
       "repository_url": null,
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://huggingface.co/openai/gpt-oss-20b/blob/main/LICENSE",
+      "license_status": "restricted",
       "openness": "open_weight",
       "difficulty": "unknown",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://huggingface.co/openai/gpt-oss-20b/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://huggingface.co/openai/gpt-oss-20b",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "OpenAI open-weight Apache-2.0 release.",
       "tags": [
         "general",
         "open-weight-models"
@@ -231,20 +254,29 @@
       "project_url": "https://huggingface.co/mistralai",
       "repository_url": null,
       "documentation_url": null,
-      "license": "Apache-2.0 and custom",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license": "Apache-2.0 (open weights) + commercial models",
+      "license_url": "https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503",
+      "license_status": "restricted",
       "openness": "open_weight",
       "difficulty": "unknown",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://huggingface.co/mistralai/Magistral-Small-2506",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Magistral-Small-2506 & Mistral-Small-3.1 are Apache-2.0; frontier models are commercial.",
       "tags": [
         "general",
         "open-weight-models"
@@ -317,20 +349,29 @@
       "project_url": "https://huggingface.co/google",
       "repository_url": null,
       "documentation_url": null,
-      "license": "Gemma terms",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license": "Gemma Terms of Use",
+      "license_url": "https://gemma.ai/resources/terms/",
+      "license_status": "restricted",
       "openness": "open_weight",
       "difficulty": "unknown",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://gemma.ai/resources/terms/",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://huggingface.co/google/gemma-3-27b-it",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Non-OSI gated weights with mandatory Prohibited Use Policy flow-down.",
       "tags": [
         "open-weight-models",
         "small-models"
@@ -401,22 +442,31 @@
       "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
       "languages": null,
       "project_url": "https://huggingface.co/moonshotai",
-      "repository_url": null,
+      "repository_url": "https://github.com/MoonshotAI/Kimi-K2",
       "documentation_url": null,
-      "license": "Modified MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license": "Modified MIT License",
+      "license_url": "https://github.com/MoonshotAI/Kimi-K2/blob/main/LICENSE",
+      "license_status": "restricted",
       "openness": "open_weight",
       "difficulty": "unknown",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/MoonshotAI/Kimi-K2/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/MoonshotAI/Kimi-K2",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Non-OSI modification: UI attribution required above 100M MAU or $20M monthly revenue.",
       "tags": [
         "agentic",
         "open-weight-models"
@@ -530,22 +580,31 @@
       "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
       "languages": null,
       "project_url": "https://huggingface.co/nvidia",
-      "repository_url": null,
+      "repository_url": "https://github.com/NVIDIA-NeMo/Nemotron",
       "documentation_url": null,
-      "license": "NVIDIA open license",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license": "NVIDIA Open Model License Agreement",
+      "license_url": "https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/",
+      "license_status": "restricted",
       "openness": "open_weight",
       "difficulty": "unknown",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/NVIDIA-NeMo/Nemotron",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Non-OSI permissive commercial model license; earlier Llama-derived variants inherit Llama terms.",
       "tags": [
         "enterprise",
         "open-weight-models"
@@ -704,20 +763,29 @@
       "project_url": "https://huggingface.co/CohereLabs",
       "repository_url": null,
       "documentation_url": null,
-      "license": "CC-BY-NC for weights",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license": "CC-BY-NC + Cohere Labs AUP",
+      "license_url": "https://huggingface.co/CohereLabs/c4ai-command-r-v01",
+      "license_status": "restricted",
       "openness": "open_weight",
       "difficulty": "unknown",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://huggingface.co/CohereLabs/c4ai-command-r-v01",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://huggingface.co/CohereLabs/c4ai-command-a-03-2025",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Non-commercial only; commercial use requires Cohere agreement.",
       "tags": [
         "open-weight-models",
         "rag-tuned"
@@ -790,20 +858,29 @@
       "project_url": "https://huggingface.co/sarvamai",
       "repository_url": null,
       "documentation_url": null,
-      "license": "Custom and Apache",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license": "Sarvam AI Research License (sarvam-1) / mixed",
+      "license_url": "https://huggingface.co/sarvamai/sarvam-1/blob/main/LICENSE.md",
+      "license_status": "restricted",
       "openness": "open_weight",
       "difficulty": "unknown",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://huggingface.co/sarvamai/sarvam-1/blob/main/LICENSE.md",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://huggingface.co/sarvamai/sarvam-1",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "sarvam-1 is non-commercial/research only; verify per-model HF license.",
       "tags": [
         "india",
         "open-weight-models"
@@ -876,20 +953,29 @@
       "project_url": "https://huggingface.co/krutrim-ai-labs",
       "repository_url": null,
       "documentation_url": null,
-      "license": "Custom",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license": "Krutrim Community License Agreement v1.0",
+      "license_url": "https://huggingface.co/krutrim-ai-labs/Krutrim-2-instruct/blob/main/LICENSE.md",
+      "license_status": "restricted",
       "openness": "open_weight",
       "difficulty": "unknown",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://huggingface.co/krutrim-ai-labs/Krutrim-2-instruct/blob/main/LICENSE.md",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://huggingface.co/krutrim-ai-labs/Krutrim-2-instruct",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Non-OSI custom license; sub-licensing prohibited.",
       "tags": [
         "india",
         "open-weight-models"

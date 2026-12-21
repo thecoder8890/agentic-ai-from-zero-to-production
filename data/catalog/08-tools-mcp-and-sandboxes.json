@@ -17,20 +17,29 @@
       "project_url": "https://github.com/modelcontextprotocol/modelcontextprotocol",
       "repository_url": "https://github.com/modelcontextprotocol/modelcontextprotocol",
       "documentation_url": null,
-      "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license": "MIT / Apache-2.0 (code & spec); CC-BY-4.0 (docs)",
+      "license_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/modelcontextprotocol/modelcontextprotocol",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Transitioning from MIT to Apache-2.0; 2026-07-28 spec release.",
       "tags": [
         "protocol",
         "tools-mcp-and-sandboxes"
@@ -133,19 +142,28 @@
       "repository_url": "https://github.com/modelcontextprotocol/typescript-sdk",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/modelcontextprotocol/typescript-sdk/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/modelcontextprotocol/typescript-sdk/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/modelcontextprotocol/typescript-sdk",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Main branch is v2 (@modelcontextprotocol/server & client); v1.x maintained on v1.x branch.",
       "tags": [
         "sdk",
         "tools-mcp-and-sandboxes"
@@ -165,22 +183,31 @@
         "Python"
       ],
       "project_url": "https://github.com/jlowin/fastmcp",
-      "repository_url": "https://github.com/jlowin/fastmcp",
+      "repository_url": "https://github.com/PrefectHQ/fastmcp",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/PrefectHQ/fastmcp/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "renamed",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/PrefectHQ/fastmcp/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/PrefectHQ/fastmcp",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Maintained under PrefectHQ/fastmcp.",
       "tags": [
         "sdk",
         "tools-mcp-and-sandboxes"
@@ -308,20 +335,29 @@
       "project_url": "https://github.com/ComposioHQ/composio",
       "repository_url": "https://github.com/ComposioHQ/composio",
       "documentation_url": null,
-      "license": "Elastic v2",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "source_available",
+      "license": "MIT (SDKs/CLI) + Enterprise self-hosting",
+      "license_url": "https://github.com/ComposioHQ/composio/blob/next/LICENSE",
+      "license_status": "verified",
+      "openness": "open_core",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/ComposioHQ/composio/blob/next/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/ComposioHQ/composio",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "SDKs/CLI are MIT; managed Composio Cloud / VPC self-hosting is commercial.",
       "tags": [
         "tool-platform",
         "tools-mcp-and-sandboxes"
@@ -341,22 +377,31 @@
         "Python"
       ],
       "project_url": "https://github.com/ArcadeAI/arcade-ai",
-      "repository_url": "https://github.com/ArcadeAI/arcade-ai",
+      "repository_url": "https://github.com/arcadeai/arcade-mcp",
       "documentation_url": null,
-      "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "open_source",
+      "license": "MIT (arcade-mcp) + Arcade Cloud",
+      "license_url": "https://pypi.org/project/arcade-mcp/",
+      "license_status": "verified",
+      "openness": "open_core",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://pypi.org/project/arcade-mcp/",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/arcadeai/arcade-mcp",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT framework + commercial Arcade Cloud.",
       "tags": [
         "tool-platform",
         "tools-mcp-and-sandboxes"
@@ -377,19 +422,28 @@
       "repository_url": "https://github.com/a2aproject/A2A",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/a2aproject/A2A/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "renamed",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/a2aproject/A2A/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/a2aproject/A2A",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Moved from google/A2A to a2aproject/A2A.",
       "tags": [
         "protocol",
         "tools-mcp-and-sandboxes"
@@ -410,22 +464,31 @@
         "TypeScript"
       ],
       "project_url": "https://github.com/e2b-dev/E2B",
-      "repository_url": "https://github.com/e2b-dev/E2B",
+      "repository_url": "https://github.com/e2b-dev/e2b",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/e2b-dev/E2B/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/e2b-dev/E2B/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/e2b-dev/e2b",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 runtime; paid E2B Cloud adds SSO/BYOC.",
       "tags": [
         "sandbox",
         "tools-mcp-and-sandboxes"
@@ -515,22 +578,27 @@
         "Rust"
       ],
       "project_url": "https://github.com/microsandbox/microsandbox",
-      "repository_url": "https://github.com/microsandbox/microsandbox",
+      "repository_url": "https://github.com/superradcompany/microsandbox",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/superradcompany/microsandbox",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/superradcompany/microsandbox",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Permissive Apache-2.0.",
       "tags": [
         "sandbox",
         "tools-mcp-and-sandboxes"
@@ -553,20 +621,25 @@
       "project_url": "https://github.com/daytonaio/daytona",
       "repository_url": "https://github.com/daytonaio/daytona",
       "documentation_url": null,
-      "license": "AGPL-3.0",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "open_source",
+      "license": "Apache-2.0 (legacy public) / private core",
+      "license_url": "https://github.com/daytonaio/daytona",
+      "license_status": "verified",
+      "openness": "open_core",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "archived",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/daytonaio/daytona",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "LIFECYCLE RISK: Public repo unmaintained since June 2026; core moved to private codebase.",
       "tags": [
         "sandbox",
         "tools-mcp-and-sandboxes"
@@ -589,19 +662,28 @@
       "repository_url": "https://github.com/searxng/searxng",
       "documentation_url": null,
       "license": "AGPL-3.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/searxng/searxng/blob/master/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/searxng/searxng/blob/master/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/searxng/searxng",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Strong network copyleft AGPL-3.0.",
       "tags": [
         "search-tool",
         "tools-mcp-and-sandboxes"
@@ -621,22 +703,31 @@
         "Python"
       ],
       "project_url": "https://github.com/open-webui/open-webui",
-      "repository_url": "https://github.com/open-webui/open-webui",
+      "repository_url": "https://github.com/orgs/open-webui/repositories",
       "documentation_url": null,
-      "license": "BSD-3",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "open_source",
+      "license": "Open WebUI License (main) / MIT (mcpo, open-terminal)",
+      "license_url": "https://github.com/open-webui/open-webui/blob/main/LICENSE",
+      "license_status": "restricted",
+      "openness": "source_available",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/open-webui/open-webui/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/orgs/open-webui/repositories",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Non-OSI branding restriction >50 users/30d on main app; companion mcpo/open-terminal are MIT.",
       "tags": [
         "tool-registry",
         "tools-mcp-and-sandboxes"

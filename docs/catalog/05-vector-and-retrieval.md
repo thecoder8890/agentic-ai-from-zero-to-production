@@ -2,7 +2,7 @@
 
 Vector databases, relational vector extensions, hybrid search engines, and dense/sparse embedding infrastructure.
 
-> **Catalog Status**: 19 unique entries (1 independently verified, 18 pending upstream verification). Records marked `pending` have not yet been audited against upstream license files.
+> **Catalog Status**: 19 unique entries (9 independently verified, 10 pending upstream verification). Records marked `pending` have not yet been audited against upstream license files.
 
 ## What Problem This Layer Solves
 
@@ -30,27 +30,69 @@ flowchart LR
 
 | Name | Sub-Category | Languages | License / Openness | Local | Status | Official Link |
 |---|---|---|---|---|---|---|
+| **Chroma** (`chroma`) | Vector database | Python, Rust | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/chroma-core/chroma) |
+| **Elasticsearch** (`elasticsearch`) | Search engine | Java | AGPL-3.0 / SSPL-1.0 / Elastic License 2.0 (+ ELv2 x-pack) (open core) | unknown | Verified (2026-12-21) | [Project](https://github.com/elastic/elasticsearch) |
+| **LanceDB** (`lancedb`) | Embedded database | Rust | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/lancedb/lancedb) |
+| **Milvus** (`milvus`) | Vector database | Go, C++ | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/milvus-io/milvus) |
+| **Neo4j** (`neo4j`) | Graph database | Java | GPL-3.0 (Community) + Commercial (Enterprise) (open core) | unknown | Verified (2026-12-21) | [Project](https://github.com/neo4j/neo4j) |
+| **pgvector** (`pgvector`) | Postgres extension | C | PostgreSQL (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/pgvector/pgvector) |
 | **Qdrant** (`qdrant`) | Vector database | Rust, Python, TypeScript, Go, Java | Apache-2.0 (open source) | yes | Verified (2026-12-21) | [Project](https://github.com/qdrant/qdrant) |
-| **Chroma** (`chroma`) | Vector database | Python, Rust | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/chroma-core/chroma) |
-| **Elasticsearch** (`elasticsearch`) | Search engine | Java | Elastic and SSPL (source available) | unknown | Pending | [Project](https://github.com/elastic/elasticsearch) |
+| **RediSearch** (`redisearch`) | In-memory | C | RSALv2 / SSPLv1 / AGPLv3 (Redis 8+) (source available) | unknown | Verified (2026-12-21) | [Project](https://github.com/RediSearch/RediSearch) |
+| **Weaviate** (`weaviate`) | Vector database | Go | BSD-3-Clause + Weaviate License (wl/) (open core) | unknown | Verified (2026-12-21) | [Project](https://github.com/weaviate/weaviate) |
 | **FAISS** (`faiss`) | Library | C++, Python | MIT (open source) | unknown | Pending | [Project](https://github.com/facebookresearch/faiss) |
 | **FastEmbed** (`fastembed`) | Library | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/qdrant/fastembed) |
 | **FlagEmbedding** (`flagembedding`) | Models and rerank | Python | MIT (open source) | unknown | Pending | [Project](https://github.com/FlagOpen/FlagEmbedding) |
 | **Infinity** (`infinity`) | Database | C++ | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/infiniflow/infinity) |
-| **LanceDB** (`lancedb`) | Embedded database | Rust | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/lancedb/lancedb) |
-| **Milvus** (`milvus`) | Vector database | Go, C++ | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/milvus-io/milvus) |
-| **Neo4j** (`neo4j`) | Graph database | Java | GPL-3.0 and commercial (open source) | unknown | Pending | [Project](https://github.com/neo4j/neo4j) |
 | **OpenSearch** (`opensearch`) | Search engine | Java | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/opensearch-project/OpenSearch) |
-| **pgvector** (`pgvector`) | Postgres extension | C | PostgreSQL (open source) | unknown | Pending | [Project](https://github.com/pgvector/pgvector) |
-| **RediSearch** (`redisearch`) | In-memory | C | RSAL (unclear) | unknown | Pending | [Project](https://github.com/RediSearch/RediSearch) |
 | **sqlite-vec** (`sqlite-vec`) | Embedded | C | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/asg017/sqlite-vec) |
 | **txtai** (`txtai`) | Toolkit | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/neuml/txtai) |
 | **Typesense** (`typesense`) | Search engine | C++ | GPL-3.0 (open source) | unknown | Pending | [Project](https://github.com/typesense/typesense) |
 | **USearch** (`usearch`) | Library | C++ | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/unum-cloud/usearch) |
 | **Vespa** (`vespa`) | Search engine | Java, C++ | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/vespa-engine/vespa) |
-| **Weaviate** (`weaviate`) | Vector database | Go | BSD-3 (open source) | unknown | Pending | [Project](https://github.com/weaviate/weaviate) |
 
 ## Verified Entry Notes & Tradeoffs
+
+### Chroma (`chroma`)
+
+- **Summary**: Vector database component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.
+- **Best for**: Engineers building or evaluating vector database capabilities within the vector and retrieval layer.
+- **Tradeoffs**: Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.
+- **Verified license**: `Apache-2.0` ([license source](https://github.com/chroma-core/chroma/blob/main/LICENSE), checked 2026-12-21)
+
+### Elasticsearch (`elasticsearch`)
+
+- **Summary**: Search engine component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.
+- **Best for**: Engineers building or evaluating search engine capabilities within the vector and retrieval layer.
+- **Tradeoffs**: Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.
+- **Verified license**: `AGPL-3.0 / SSPL-1.0 / Elastic License 2.0 (+ ELv2 x-pack)` ([license source](https://github.com/elastic/elasticsearch/blob/main/LICENSE.txt), checked 2026-12-21)
+
+### LanceDB (`lancedb`)
+
+- **Summary**: Embedded database component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.
+- **Best for**: Engineers building or evaluating embedded database capabilities within the vector and retrieval layer.
+- **Tradeoffs**: Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.
+- **Verified license**: `Apache-2.0` ([license source](https://github.com/lancedb/lancedb/blob/main/LICENSE), checked 2026-12-21)
+
+### Milvus (`milvus`)
+
+- **Summary**: Vector database component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.
+- **Best for**: Engineers building or evaluating vector database capabilities within the vector and retrieval layer.
+- **Tradeoffs**: Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.
+- **Verified license**: `Apache-2.0` ([license source](https://github.com/milvus-io/milvus/blob/master/LICENSE), checked 2026-12-21)
+
+### Neo4j (`neo4j`)
+
+- **Summary**: Graph database component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.
+- **Best for**: Engineers building or evaluating graph database capabilities within the vector and retrieval layer.
+- **Tradeoffs**: Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.
+- **Verified license**: `GPL-3.0 (Community) + Commercial (Enterprise)` ([license source](https://github.com/neo4j/neo4j/blob/release/2026.11/LICENSE.txt), checked 2026-12-21)
+
+### pgvector (`pgvector`)
+
+- **Summary**: Postgres extension component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.
+- **Best for**: Engineers building or evaluating postgres extension capabilities within the vector and retrieval layer.
+- **Tradeoffs**: Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.
+- **Verified license**: `PostgreSQL` ([license source](https://github.com/pgvector/pgvector/blob/master/LICENSE), checked 2026-12-21)
 
 ### Qdrant (`qdrant`)
 
@@ -59,6 +101,20 @@ flowchart LR
 - **Tradeoffs**: Dedicated vector store adds an extra service to operate compared to pgvector when your dataset already lives in PostgreSQL.
 - **Verified license**: `Apache-2.0` ([license source](https://github.com/qdrant/qdrant/blob/master/LICENSE), checked 2026-12-21)
 - **Related IDs**: `docling`, `langgraph`
+
+### RediSearch (`redisearch`)
+
+- **Summary**: In-memory component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.
+- **Best for**: Engineers building or evaluating in-memory capabilities within the vector and retrieval layer.
+- **Tradeoffs**: Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.
+- **Verified license**: `RSALv2 / SSPLv1 / AGPLv3 (Redis 8+)` ([license source](https://github.com/RediSearch), checked 2026-12-21)
+
+### Weaviate (`weaviate`)
+
+- **Summary**: Vector database component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.
+- **Best for**: Engineers building or evaluating vector database capabilities within the vector and retrieval layer.
+- **Tradeoffs**: Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.
+- **Verified license**: `BSD-3-Clause + Weaviate License (wl/)` ([license source](https://github.com/weaviate/weaviate/blob/main/LICENSE), checked 2026-12-21)
 
 ## Constraint-Based Decision Guide
 

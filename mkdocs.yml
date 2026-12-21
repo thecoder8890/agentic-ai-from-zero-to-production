@@ -57,8 +57,16 @@ nav:
   - Comparisons: comparisons/index.md
   - Production Architectures: architectures/index.md
   - 12-Week Roadmap: learning-roadmap/index.md
-  - Portfolio Projects: projects/index.md
-  - Interview Handbook: interviews/index.md
+  - Portfolio Projects:
+      - Overview: projects/index.md
+      - Core 14 Projects: projects/core-projects.md
+      - Enterprise Extensions: projects/enterprise-extensions.md
+  - Interview Handbook:
+      - Overview: interviews/index.md
+      - Fundamentals (Q1-Q12): interviews/fundamentals.md
+      - Intermediate (Q13-Q25): interviews/intermediate.md
+      - Advanced (Q26-Q40): interviews/advanced.md
+      - System Design: interviews/system-design.md
   - Hardware & Cost: hardware-and-cost/index.md
   - Resources: resources/index.md
   - Methodology: methodology/index.md

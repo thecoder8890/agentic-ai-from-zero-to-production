@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MCP Streaming Agent UI</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }
+    form { display: flex; gap: 0.5rem; margin-bottom: 1rem; }
+    input { flex: 1; padding: 0.6rem; font-size: 1rem; }
+    button { padding: 0.6rem 1rem; cursor: pointer; }
+    pre { background: #111827; color: #e5e7eb; padding: 1rem; border-radius: 8px; overflow-x: auto; }
+  </style>
+</head>
+<body>
+  <h1>TypeScript MCP + Streaming UI</h1>
+  <p>Streams deterministic MCP tool calls over Server-Sent Events (<code>/api/stream</code>) with zero paid API keys.</p>
+  <form id="qform">
+    <input id="q" value="Estimate 4-bit VRAM for a 70B model" />
+    <button type="submit">Run</button>
+  </form>
+  <pre id="out">Ready.</pre>
+  <script>
+    const out = document.getElementById("out");
+    document.getElementById("qform").addEventListener("submit", (e) => {
+      e.preventDefault();
+      out.textContent = "";
+      const q = encodeURIComponent(document.getElementById("q").value);
+      const es = new EventSource(`/api/stream?q=${q}`);
+      es.onmessage = (ev) => {
+        const msg = JSON.parse(ev.data);
+        out.textContent += `[${msg.type}] ${JSON.stringify(msg.payload)}\n`;
+        if (msg.type === "done") es.close();
+      };
+      es.onerror = () => es.close();
+    });
+  </script>
+</body>
+</html>

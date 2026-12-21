@@ -2,7 +2,7 @@
 
 Autonomous coding assistants, IDE extensions, CLI agents, browser automation engines, and computer-use agents.
 
-> **Catalog Status**: 22 unique entries (0 independently verified, 22 pending upstream verification). Records marked `pending` have not yet been audited against upstream license files.
+> **Catalog Status**: 22 unique entries (7 independently verified, 15 pending upstream verification). Records marked `pending` have not yet been audited against upstream license files.
 
 ## What Problem This Layer Solves
 
@@ -29,28 +29,80 @@ flowchart LR
 
 | Name | Sub-Category | Languages | License / Openness | Local | Status | Official Link |
 |---|---|---|---|---|---|---|
-| **Aider** (`aider`) | Coding agent | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/Aider-AI/aider) |
+| **Aider** (`aider`) | Coding agent | Python | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/Aider-AI/aider) |
+| **Cline** (`cline`) | IDE agent | TypeScript | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/cline/cline) |
+| **goose** (`goose`) | Coding agent | Rust | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/block/goose) |
+| **GPT Engineer** (`gpt-engineer`) | Scaffolding | Python | MIT (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/AntonOsika/gpt-engineer) |
+| **Open Interpreter** (`open-interpreter`) | Code execution | Python | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/OpenInterpreter/open-interpreter) |
+| **OpenHands** (`openhands`) | Coding agent | Python, TypeScript | MIT (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/All-Hands-AI/OpenHands) |
+| **Skyvern** (`skyvern`) | Browser agent | Python | AGPL-3.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/Skyvern-AI/skyvern) |
 | **browser-use** (`browser-use`) | Browser agent | Python | MIT (open source) | unknown | Pending | [Project](https://github.com/browser-use/browser-use) |
-| **Cline** (`cline`) | IDE agent | TypeScript | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/cline/cline) |
 | **Continue** (`continue`) | IDE agent | TypeScript | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/continuedev/continue) |
 | **Gemini CLI** (`gemini-cli`) | Coding agent | TypeScript | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/google-gemini/gemini-cli) |
-| **goose** (`goose`) | Coding agent | Rust | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/block/goose) |
-| **GPT Engineer** (`gpt-engineer`) | Scaffolding | Python | MIT (open source) | unknown | Pending | [Project](https://github.com/AntonOsika/gpt-engineer) |
 | **Kilo Code** (`kilo-code`) | IDE agent | TypeScript | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/Kilo-Org/kilocode) |
 | **Midscene** (`midscene`) | Browser agent | TypeScript | MIT (open source) | unknown | Pending | [Project](https://github.com/web-infra-dev/midscene) |
-| **Open Interpreter** (`open-interpreter`) | Code execution | Python | AGPL-3.0 (open source) | unknown | Pending | [Project](https://github.com/OpenInterpreter/open-interpreter) |
 | **OpenAI Codex CLI** (`openai-codex-cli`) | Coding agent | Rust, TypeScript | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/openai/codex) |
 | **OpenCode** (`opencode`) | Coding agent | TypeScript, Go | MIT (open source) | unknown | Pending | [Project](https://github.com/sst/opencode) |
-| **OpenHands** (`openhands`) | Coding agent | Python, TypeScript | MIT (open source) | unknown | Pending | [Project](https://github.com/All-Hands-AI/OpenHands) |
 | **Plandex** (`plandex`) | Coding agent | Go | MIT (open source) | unknown | Pending | [Project](https://github.com/plandex-ai/plandex) |
 | **Playwright** (`playwright`) | Browser control | TypeScript | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/microsoft/playwright) |
 | **Qwen Code** (`qwen-code`) | Coding agent | TypeScript | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/QwenLM/qwen-code) |
 | **Roo Code** (`roo-code`) | IDE agent | TypeScript | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/RooCodeInc/Roo-Code) |
 | **Self-Operating Computer** (`self-operating-computer`) | CUA | Python | MIT (open source) | unknown | Pending | [Project](https://github.com/OthersideAI/self-operating-computer) |
-| **Skyvern** (`skyvern`) | Browser agent | Python | AGPL-3.0 (open source) | unknown | Pending | [Project](https://github.com/Skyvern-AI/skyvern) |
 | **Stagehand** (`stagehand`) | Browser agent | TypeScript | MIT (open source) | unknown | Pending | [Project](https://github.com/browserbase/stagehand) |
 | **SWE-agent** (`swe-agent`) | Research agent | Python | MIT (open source) | unknown | Pending | [Project](https://github.com/SWE-agent/SWE-agent) |
 | **UI-TARS** (`ui-tars`) | CUA model | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/bytedance/UI-TARS) |
+
+## Verified Entry Notes & Tradeoffs
+
+### Aider (`aider`)
+
+- **Summary**: Coding agent component in the coding and computer-use agents layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.
+- **Best for**: Engineers building or evaluating coding agent capabilities within the coding and computer-use agents layer.
+- **Tradeoffs**: Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.
+- **Verified license**: `Apache-2.0` ([license source](https://github.com/Aider-AI/aider/blob/main/LICENSE.txt), checked 2026-12-21)
+
+### Cline (`cline`)
+
+- **Summary**: IDE agent component in the coding and computer-use agents layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.
+- **Best for**: Engineers building or evaluating ide agent capabilities within the coding and computer-use agents layer.
+- **Tradeoffs**: Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.
+- **Verified license**: `Apache-2.0` ([license source](https://github.com/cline/cline), checked 2026-12-21)
+
+### goose (`goose`)
+
+- **Summary**: Coding agent component in the coding and computer-use agents layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.
+- **Best for**: Engineers building or evaluating coding agent capabilities within the coding and computer-use agents layer.
+- **Tradeoffs**: Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.
+- **Verified license**: `Apache-2.0` ([license source](https://github.com/aaif-goose/goose/blob/main/LICENSE), checked 2026-12-21)
+
+### GPT Engineer (`gpt-engineer`)
+
+- **Summary**: Scaffolding component in the coding and computer-use agents layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.
+- **Best for**: Engineers building or evaluating scaffolding capabilities within the coding and computer-use agents layer.
+- **Tradeoffs**: Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.
+- **Verified license**: `MIT` ([license source](https://github.com/AntonOsika/gpt-engineer), checked 2026-12-21)
+
+### Open Interpreter (`open-interpreter`)
+
+- **Summary**: Code execution component in the coding and computer-use agents layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.
+- **Best for**: Engineers building or evaluating code execution capabilities within the coding and computer-use agents layer.
+- **Tradeoffs**: Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.
+- **Verified license**: `Apache-2.0` ([license source](https://github.com/openinterpreter/interpreter-workstation/blob/main/LICENSE), checked 2026-12-21)
+
+### OpenHands (`openhands`)
+
+- **Summary**: Coding agent component in the coding and computer-use agents layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.
+- **Best for**: Engineers building or evaluating coding agent capabilities within the coding and computer-use agents layer.
+- **Tradeoffs**: Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.
+- **Verified license**: `MIT` ([license source](https://github.com/OpenHands/OpenHands/blob/main/LICENSE), checked 2026-12-21)
+
+### Skyvern (`skyvern`)
+
+- **Summary**: Browser agent component in the coding and computer-use agents layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.
+- **Best for**: Engineers building or evaluating browser agent capabilities within the coding and computer-use agents layer.
+- **Tradeoffs**: Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.
+- **Verified license**: `AGPL-3.0` ([license source](https://github.com/Skyvern-AI/skyvern/blob/main/LICENSE), checked 2026-12-21)
+
 ## Constraint-Based Decision Guide
 
 - **Terminal-first Git workflows**: Evaluate CLI pair programmers with explicit diff review (e.g., Aider).

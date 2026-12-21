@@ -21,19 +21,28 @@
       "repository_url": "https://github.com/mem0ai/mem0",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/mem0ai/mem0/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/mem0ai/mem0/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/mem0ai/mem0",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Permissive Apache-2.0.",
       "tags": [
         "memory-and-context",
         "memory-layer"
@@ -56,19 +65,28 @@
       "repository_url": "https://github.com/getzep/graphiti",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/getzep/graphiti/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/getzep/graphiti/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/getzep/graphiti",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 engine; Zep Cloud is separate commercial SaaS.",
       "tags": [
         "memory-and-context",
         "temporal-graph"
@@ -88,22 +106,31 @@
         "Python"
       ],
       "project_url": "https://github.com/letta-ai/letta",
-      "repository_url": "https://github.com/letta-ai/letta",
+      "repository_url": "https://github.com/letta-ai/letta-code",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/letta-ai/letta/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "renamed",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/letta-ai/letta/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/letta-ai/letta-code",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Formerly MemGPT; active source moved to letta-ai/letta-code.",
       "tags": [
         "agent-memory-os",
         "memory-and-context"
@@ -126,19 +153,28 @@
       "repository_url": "https://github.com/topoteretes/cognee",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/topoteretes/cognee/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/topoteretes/cognee/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/topoteretes/cognee",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Permissive Apache-2.0.",
       "tags": [
         "memory-and-context",
         "memory-engine"
@@ -266,20 +302,29 @@
       "project_url": "https://github.com/redis/redis",
       "repository_url": "https://github.com/redis/redis",
       "documentation_url": null,
-      "license": "RSAL and AGPL",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "open_source",
+      "license": "RSALv2 / SSPLv1 / AGPLv3 (Redis 8+)",
+      "license_url": "https://github.com/redis/redis/blob/unstable/LICENSE.txt",
+      "license_status": "restricted",
+      "openness": "source_available",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/redis/redis/blob/unstable/LICENSE.txt",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/redis/redis",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Tri-licensed since Redis 8; RSALv2/SSPLv1 non-OSI.",
       "tags": [
         "memory-and-context",
         "working-memory"

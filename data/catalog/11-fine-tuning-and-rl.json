@@ -19,20 +19,29 @@
       "project_url": "https://github.com/unslothai/unsloth",
       "repository_url": "https://github.com/unslothai/unsloth",
       "documentation_url": null,
-      "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license": "Apache-2.0 (core) / AGPL-3.0 (Desktop & Studio UI)",
+      "license_url": "https://github.com/unslothai/unsloth/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/unslothai/unsloth/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/unslothai/unsloth",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Dual-licensed: core package Apache-2.0, Desktop/Studio UI AGPL-3.0.",
       "tags": [
         "fine-tuning",
         "fine-tuning-and-rl"
@@ -55,19 +64,28 @@
       "repository_url": "https://github.com/hiyouga/LLaMA-Factory",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/hiyouga/LlamaFactory",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/hiyouga/LlamaFactory",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/hiyouga/LLaMA-Factory",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Permissive Apache-2.0.",
       "tags": [
         "fine-tuning",
         "fine-tuning-and-rl"
@@ -90,19 +108,24 @@
       "repository_url": "https://github.com/axolotl-ai-cloud/axolotl",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/axolotl-ai-cloud/axolotl",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "renamed",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/axolotl-ai-cloud/axolotl",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Moved from OpenAccess-AI-Collective/axolotl to axolotl-ai-cloud/axolotl.",
       "tags": [
         "fine-tuning",
         "fine-tuning-and-rl"
@@ -125,19 +148,28 @@
       "repository_url": "https://github.com/huggingface/trl",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/huggingface/trl/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/huggingface/trl/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/huggingface/trl",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Permissive Apache-2.0.",
       "tags": [
         "fine-tuning-and-rl",
         "post-training"
@@ -192,22 +224,31 @@
         "Python"
       ],
       "project_url": "https://github.com/pytorch/torchtune",
-      "repository_url": "https://github.com/pytorch/torchtune",
+      "repository_url": "https://github.com/meta-pytorch/torchtune",
       "documentation_url": null,
-      "license": "BSD-3",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license": "BSD-3-Clause",
+      "license_url": "https://github.com/meta-pytorch/torchtune/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/meta-pytorch/torchtune/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/meta-pytorch/torchtune",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "LIFECYCLE RISK: Moved to meta-pytorch/torchtune; active feature development wound down in 2025.",
       "tags": [
         "fine-tuning",
         "fine-tuning-and-rl"
@@ -227,22 +268,31 @@
         "Python"
       ],
       "project_url": "https://github.com/volcengine/verl",
-      "repository_url": "https://github.com/volcengine/verl",
+      "repository_url": "https://github.com/verl-project/verl",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/verl-project/verl/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "renamed",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/verl-project/verl/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/verl-project/verl",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Moved from volcengine/verl to verl-project/verl.",
       "tags": [
         "fine-tuning-and-rl",
         "rl-training"
@@ -265,19 +315,28 @@
       "repository_url": "https://github.com/OpenRLHF/OpenRLHF",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/openrlhf/openrlhf",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/openrlhf/openrlhf",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/OpenRLHF/OpenRLHF",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Permissive Apache-2.0.",
       "tags": [
         "fine-tuning-and-rl",
         "rl-training"
@@ -687,19 +746,24 @@
       "repository_url": "https://github.com/skypilot-org/skypilot",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/skypilot-org/skypilot",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/skypilot-org/skypilot",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Permissive Apache-2.0.",
       "tags": [
         "compute",
         "fine-tuning-and-rl"

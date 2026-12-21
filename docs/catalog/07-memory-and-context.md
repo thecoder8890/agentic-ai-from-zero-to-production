@@ -2,7 +2,7 @@
 
 Short-term state checkpointing, long-term semantic memory layers, temporal knowledge graphs, and context compaction patterns.
 
-> **Catalog Status**: 12 unique entries (0 independently verified, 12 pending upstream verification). Records marked `pending` have not yet been audited against upstream license files.
+> **Catalog Status**: 12 unique entries (5 independently verified, 7 pending upstream verification). Records marked `pending` have not yet been audited against upstream license files.
 
 ## What Problem This Layer Solves
 
@@ -29,18 +29,56 @@ flowchart LR
 
 | Name | Sub-Category | Languages | License / Openness | Local | Status | Official Link |
 |---|---|---|---|---|---|---|
-| **Cognee** (`cognee`) | Memory engine | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/topoteretes/cognee) |
+| **Cognee** (`cognee`) | Memory engine | Python | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/topoteretes/cognee) |
+| **Graphiti** (`graphiti`) | Temporal graph | Python | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/getzep/graphiti) |
+| **Letta** (`letta`) | Agent memory OS | Python | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/letta-ai/letta) |
+| **Mem0** (`mem0`) | Memory layer | Python, TypeScript | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/mem0ai/mem0) |
+| **Redis** (`redis`) | Working memory | C | RSALv2 / SSPLv1 / AGPLv3 (Redis 8+) (source available) | unknown | Verified (2026-12-21) | [Project](https://github.com/redis/redis) |
 | **Context compaction** (`context-compaction`) | Technique | Concept | N/A (unclear) | unknown | Pending | [Project](https://github.com/langchain-ai/langgraph) |
 | **File system as memory** (`file-system-as-memory`) | Technique | Concept | N/A (unclear) | unknown | Pending | [Project](https://github.com/openclaw/openclaw) |
-| **Graphiti** (`graphiti`) | Temporal graph | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/getzep/graphiti) |
 | **LangGraph checkpointers** (`langgraph-checkpointers`) | State persistence | Python, JavaScript | MIT (open source) | unknown | Pending | [Project](https://github.com/langchain-ai/langgraph) |
-| **Letta** (`letta`) | Agent memory OS | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/letta-ai/letta) |
-| **Mem0** (`mem0`) | Memory layer | Python, TypeScript | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/mem0ai/mem0) |
 | **Memobase** (`memobase`) | User profiles | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/memodb-io/memobase) |
 | **Postgres** (`postgres`) | Durable state | C | PostgreSQL (open source) | unknown | Pending | [Project](https://github.com/postgres/postgres) |
 | **Prompt caching** (`prompt-caching`) | Technique | Concept | N/A (unclear) | unknown | Pending | [Project](https://docs.claude.com/en/docs/build-with-claude/prompt-caching) |
-| **Redis** (`redis`) | Working memory | C | RSAL and AGPL (open source) | unknown | Pending | [Project](https://github.com/redis/redis) |
 | **Supermemory** (`supermemory`) | Memory API | TypeScript | MIT (open source) | unknown | Pending | [Project](https://github.com/supermemoryai/supermemory) |
+
+## Verified Entry Notes & Tradeoffs
+
+### Cognee (`cognee`)
+
+- **Summary**: Memory engine component in the memory and context layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.
+- **Best for**: Engineers building or evaluating memory engine capabilities within the memory and context layer.
+- **Tradeoffs**: Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.
+- **Verified license**: `Apache-2.0` ([license source](https://github.com/topoteretes/cognee/blob/main/LICENSE), checked 2026-12-21)
+
+### Graphiti (`graphiti`)
+
+- **Summary**: Temporal graph component in the memory and context layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.
+- **Best for**: Engineers building or evaluating temporal graph capabilities within the memory and context layer.
+- **Tradeoffs**: Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.
+- **Verified license**: `Apache-2.0` ([license source](https://github.com/getzep/graphiti/blob/main/LICENSE), checked 2026-12-21)
+
+### Letta (`letta`)
+
+- **Summary**: Agent memory OS component in the memory and context layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.
+- **Best for**: Engineers building or evaluating agent memory os capabilities within the memory and context layer.
+- **Tradeoffs**: Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.
+- **Verified license**: `Apache-2.0` ([license source](https://github.com/letta-ai/letta/blob/main/LICENSE), checked 2026-12-21)
+
+### Mem0 (`mem0`)
+
+- **Summary**: Memory layer component in the memory and context layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.
+- **Best for**: Engineers building or evaluating memory layer capabilities within the memory and context layer.
+- **Tradeoffs**: Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.
+- **Verified license**: `Apache-2.0` ([license source](https://github.com/mem0ai/mem0/blob/main/LICENSE), checked 2026-12-21)
+
+### Redis (`redis`)
+
+- **Summary**: Working memory component in the memory and context layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.
+- **Best for**: Engineers building or evaluating working memory capabilities within the memory and context layer.
+- **Tradeoffs**: Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.
+- **Verified license**: `RSALv2 / SSPLv1 / AGPLv3 (Redis 8+)` ([license source](https://github.com/redis/redis/blob/unstable/LICENSE.txt), checked 2026-12-21)
+
 ## Constraint-Based Decision Guide
 
 - **Workflow pause/resume**: Use framework checkpointers backed by PostgreSQL or SQLite.

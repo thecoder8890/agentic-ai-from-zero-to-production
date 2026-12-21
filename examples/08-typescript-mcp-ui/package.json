@@ -1,0 +1,20 @@
+{
+  "name": "example-08-typescript-mcp-ui",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "TypeScript MCP tool server (@modelcontextprotocol/sdk) + SSE streaming UI example",
+  "scripts": {
+    "start": "node src/streaming-server.mjs",
+    "test": "node --test test/mcp-ui.test.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}

@@ -187,20 +187,29 @@
       "project_url": "https://github.com/microsoft/autogen",
       "repository_url": "https://github.com/microsoft/autogen",
       "documentation_url": null,
-      "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license": "CC-BY-4.0 (root LICENSE; code historically MIT)",
+      "license_url": "https://github.com/microsoft/autogen/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "archived",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/microsoft/autogen/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/microsoft/autogen",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "ARCHIVED Nov 20, 2026 (read-only). Consolidated with Semantic Kernel into Microsoft Agent Framework 1.0 (GA Apr 3, 2026).",
       "tags": [
         "agent-frameworks",
         "multi-agent"
@@ -223,19 +232,28 @@
       "repository_url": "https://github.com/ag2ai/ag2",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/ag2ai/ag2/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/ag2ai/ag2/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/ag2ai/ag2",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Community continuation of AutoGen; older API split to ag2ai/ag2-classic.",
       "tags": [
         "agent-frameworks",
         "multi-agent"
@@ -260,19 +278,28 @@
       "repository_url": "https://github.com/microsoft/semantic-kernel",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/microsoft/semantic-kernel/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/microsoft/semantic-kernel/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/microsoft/semantic-kernel",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Maintenance mode (v1.x bug/security fixes); new feature work moved to Microsoft Agent Framework 1.0.",
       "tags": [
         "agent-frameworks",
         "framework"
@@ -543,20 +570,29 @@
       "project_url": "https://github.com/agno-agi/agno",
       "repository_url": "https://github.com/agno-agi/agno",
       "documentation_url": null,
-      "license": "MPL-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/agno-agi/agno/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/agno-agi/agno/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/agno-agi/agno",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Verified Apache-2.0 (corrected from MPL-2.0 in source workbook).",
       "tags": [
         "agent-frameworks",
         "framework"
@@ -613,20 +649,29 @@
       "project_url": "https://github.com/mastra-ai/mastra",
       "repository_url": "https://github.com/mastra-ai/mastra",
       "documentation_url": null,
-      "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "open_source",
+      "license": "Apache-2.0 + Enterprise License (ee/LICENSE)",
+      "license_url": "https://github.com/mastra-ai/mastra/blob/main/LICENSE.md",
+      "license_status": "verified",
+      "openness": "open_core",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/mastra-ai/mastra/blob/main/LICENSE.md",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/mastra-ai/mastra",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Open-core: ee/ directories governed by ee/LICENSE; core is Apache-2.0.",
       "tags": [
         "agent-frameworks",
         "framework"
@@ -719,19 +764,28 @@
       "repository_url": "https://github.com/openclaw/openclaw",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/openclaw/openclaw/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/openclaw/openclaw/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/openclaw/openclaw",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT (Copyright 2026 OpenClaw Foundation).",
       "tags": [
         "agent-frameworks",
         "personal-agent"
@@ -965,20 +1019,29 @@
       "project_url": "https://github.com/langgenius/dify",
       "repository_url": "https://github.com/langgenius/dify",
       "documentation_url": null,
-      "license": "Modified Apache",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "open_source",
+      "license": "Dify Open Source License (Modified Apache-2.0)",
+      "license_url": "https://github.com/langgenius/dify/blob/main/LICENSE",
+      "license_status": "restricted",
+      "openness": "source_available",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/langgenius/dify/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/langgenius/dify",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Non-OSI: forbids multi-tenant SaaS use and removing/modifying logo or copyright in web/ frontend without commercial license.",
       "tags": [
         "agent-frameworks",
         "low-code"
@@ -1001,19 +1064,28 @@
       "repository_url": "https://github.com/langflow-ai/langflow",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/langflow-ai/langflow/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/langflow-ai/langflow/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/langflow-ai/langflow",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Permissive OSI MIT license.",
       "tags": [
         "agent-frameworks",
         "low-code"
@@ -1035,20 +1107,29 @@
       "project_url": "https://github.com/FlowiseAI/Flowise",
       "repository_url": "https://github.com/FlowiseAI/Flowise",
       "documentation_url": null,
-      "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "open_source",
+      "license": "Apache-2.0 + Commercial License (enterprise)",
+      "license_url": "https://github.com/FlowiseAI/Flowise/blob/main/LICENSE.md",
+      "license_status": "verified",
+      "openness": "open_core",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "archived",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/FlowiseAI/Flowise/blob/main/LICENSE.md",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/FlowiseAI/Flowise",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "ARCHIVED Aug 13, 2026 (read-only; post-Workday acquisition). Final release flowise@3.1.4.",
       "tags": [
         "agent-frameworks",
         "low-code"
@@ -1070,20 +1151,29 @@
       "project_url": "https://github.com/n8n-io/n8n",
       "repository_url": "https://github.com/n8n-io/n8n",
       "documentation_url": null,
-      "license": "Fair-code",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "unclear",
+      "license": "Sustainable Use License + n8n Enterprise License",
+      "license_url": "https://github.com/n8n-io/n8n/blob/master/LICENSE.md",
+      "license_status": "restricted",
+      "openness": "source_available",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/n8n-io/n8n/blob/master/LICENSE.md",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/n8n-io/n8n",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Non-OSI: internal business/personal/non-commercial use only; .ee files require n8n Enterprise License.",
       "tags": [
         "agent-frameworks",
         "automation"
@@ -1106,19 +1196,28 @@
       "repository_url": "https://github.com/TransformerOptimus/SuperAGI",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/TransformerOptimus/SuperAGI/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/TransformerOptimus/SuperAGI/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/TransformerOptimus/SuperAGI",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Not archived, but repo last updated Jan 22, 2025 (stale activity).",
       "tags": [
         "agent-frameworks",
         "autonomous"

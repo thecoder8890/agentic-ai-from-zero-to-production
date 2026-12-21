@@ -66,19 +66,24 @@
       "repository_url": "https://github.com/danny-avila/LibreChat",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/danny-avila/LibreChat",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/danny-avila/LibreChat",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Permissive MIT.",
       "tags": [
         "agent-ui-and-low-code",
         "chat-ui"
@@ -101,19 +106,28 @@
       "repository_url": "https://github.com/Mintplex-Labs/anything-llm",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/Mintplex-Labs/anything-llm/blob/master/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/Mintplex-Labs/anything-llm/blob/master/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/Mintplex-Labs/anything-llm",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Permissive MIT.",
       "tags": [
         "agent-ui-and-low-code",
         "desktop-app"
@@ -241,19 +255,28 @@
       "repository_url": "https://github.com/Chainlit/chainlit",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://pypi.org/project/chainlit/",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://pypi.org/project/chainlit/",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/Chainlit/chainlit",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Permissive Apache-2.0.",
       "tags": [
         "agent-ui-and-low-code",
         "app-framework"
@@ -311,19 +334,24 @@
       "repository_url": "https://github.com/gradio-app/gradio",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/gradio-app/gradio",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/gradio-app/gradio",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Permissive Apache-2.0.",
       "tags": [
         "agent-ui-and-low-code",
         "app-framework"
@@ -381,19 +409,28 @@
       "repository_url": "https://github.com/CopilotKit/CopilotKit",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/copilotkit/copilotkit/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/copilotkit/copilotkit/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/CopilotKit/CopilotKit",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Permissive MIT.",
       "tags": [
         "agent-ui-and-low-code",
         "react-toolkit"
@@ -451,19 +488,28 @@
       "repository_url": "https://github.com/ag-ui-protocol/ag-ui",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/ag-ui-protocol/ag-ui/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/ag-ui-protocol/ag-ui/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/ag-ui-protocol/ag-ui",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Permissive MIT.",
       "tags": [
         "agent-ui-and-low-code",
         "protocol"

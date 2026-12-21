@@ -67,19 +67,28 @@
       "repository_url": "https://github.com/sgl-project/sglang",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/sgl-project/sglang/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/sgl-project/sglang/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/sgl-project/sglang",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Permissive Apache-2.0.",
       "tags": [
         "inference-and-serving",
         "serving-engine"
@@ -138,7 +147,7 @@
         "Local runtime"
       ],
       "summary": "Portable C/C++ LLM inference engine supporting GGUF quantized models across CPUs, Apple Silicon Metal, and discrete GPUs.",
-      "best_for": "Running quantized 3B–32B open-weight models on consumer hardware, edge devices, or CPU-only servers.",
+      "best_for": "Running quantized 3B\u201332B open-weight models on consumer hardware, edge devices, or CPU-only servers.",
       "tradeoffs": "Lower multi-user batching throughput than GPU-native serving engines like vLLM or SGLang.",
       "languages": [
         "C",
@@ -238,19 +247,28 @@
       "repository_url": "https://github.com/NVIDIA/TensorRT-LLM",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/NVIDIA/TensorRT-LLM/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/NVIDIA/TensorRT-LLM/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/NVIDIA/TensorRT-LLM",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 root repo; LICENSE includes third-party notices.",
       "tags": [
         "inference-and-serving",
         "serving-engine"
@@ -274,19 +292,28 @@
       "repository_url": "https://github.com/huggingface/text-generation-inference",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/huggingface/text-generation-inference/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/huggingface/text-generation-inference/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/huggingface/text-generation-inference",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Maintenance mode (minor bug/doc PRs only). Reverted to Apache-2.0 from earlier HFOIL 1.0.",
       "tags": [
         "inference-and-serving",
         "serving-engine"
@@ -345,19 +372,28 @@
       "repository_url": "https://github.com/mudler/LocalAI",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/mudler/LocalAI/blob/master/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/mudler/LocalAI/blob/master/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/mudler/LocalAI",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Permissive MIT.",
       "tags": [
         "inference-and-serving",
         "local-runtime"
@@ -415,19 +451,28 @@
       "repository_url": "https://github.com/bentoml/BentoML",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/bentoml/BentoML/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/bentoml/BentoML/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/bentoml/BentoML",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0; opt-out anonymous telemetry (--do-not-track).",
       "tags": [
         "inference-and-serving",
         "serving-platform"

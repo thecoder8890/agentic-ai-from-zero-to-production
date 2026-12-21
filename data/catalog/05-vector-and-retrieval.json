@@ -74,19 +74,28 @@
       "repository_url": "https://github.com/milvus-io/milvus",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/milvus-io/milvus/blob/master/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/milvus-io/milvus/blob/master/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/milvus-io/milvus",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Permissive Apache-2.0.",
       "tags": [
         "vector-and-retrieval",
         "vector-database"
@@ -108,20 +117,29 @@
       "project_url": "https://github.com/weaviate/weaviate",
       "repository_url": "https://github.com/weaviate/weaviate",
       "documentation_url": null,
-      "license": "BSD-3",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "open_source",
+      "license": "BSD-3-Clause + Weaviate License (wl/)",
+      "license_url": "https://github.com/weaviate/weaviate/blob/main/LICENSE",
+      "license_status": "verified",
+      "openness": "open_core",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/weaviate/weaviate/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/weaviate/weaviate",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Open-core: wl/ directory is proprietary enterprise code; core is BSD-3-Clause.",
       "tags": [
         "vector-and-retrieval",
         "vector-database"
@@ -145,19 +163,28 @@
       "repository_url": "https://github.com/chroma-core/chroma",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/chroma-core/chroma/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/chroma-core/chroma/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/chroma-core/chroma",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Permissive Apache-2.0.",
       "tags": [
         "vector-and-retrieval",
         "vector-database"
@@ -180,19 +207,28 @@
       "repository_url": "https://github.com/pgvector/pgvector",
       "documentation_url": null,
       "license": "PostgreSQL",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/pgvector/pgvector/blob/master/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/pgvector/pgvector/blob/master/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/pgvector/pgvector",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Permissive OSI PostgreSQL License.",
       "tags": [
         "postgres-extension",
         "vector-and-retrieval"
@@ -215,19 +251,28 @@
       "repository_url": "https://github.com/lancedb/lancedb",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/lancedb/lancedb/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/lancedb/lancedb/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/lancedb/lancedb",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Permissive Apache-2.0.",
       "tags": [
         "embedded-database",
         "vector-and-retrieval"
@@ -356,20 +401,29 @@
       "project_url": "https://github.com/elastic/elasticsearch",
       "repository_url": "https://github.com/elastic/elasticsearch",
       "documentation_url": null,
-      "license": "Elastic and SSPL",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "source_available",
+      "license": "AGPL-3.0 / SSPL-1.0 / Elastic License 2.0 (+ ELv2 x-pack)",
+      "license_url": "https://github.com/elastic/elasticsearch/blob/main/LICENSE.txt",
+      "license_status": "verified",
+      "openness": "open_core",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/elastic/elasticsearch/blob/main/LICENSE.txt",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/elastic/elasticsearch",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "AGPL-3.0 restored for default core; x-pack/ remains ELv2-only.",
       "tags": [
         "search-engine",
         "vector-and-retrieval"
@@ -531,20 +585,29 @@
       "project_url": "https://github.com/RediSearch/RediSearch",
       "repository_url": "https://github.com/RediSearch/RediSearch",
       "documentation_url": null,
-      "license": "RSAL",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "unclear",
+      "license": "RSALv2 / SSPLv1 / AGPLv3 (Redis 8+)",
+      "license_url": "https://github.com/RediSearch",
+      "license_status": "restricted",
+      "openness": "source_available",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/RediSearch",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/RediSearch/RediSearch",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Tri-licensed with Redis 8+; RSALv2/SSPLv1 non-OSI, AGPLv3 OSI copyleft.",
       "tags": [
         "in-memory",
         "vector-and-retrieval"
@@ -566,20 +629,29 @@
       "project_url": "https://github.com/neo4j/neo4j",
       "repository_url": "https://github.com/neo4j/neo4j",
       "documentation_url": null,
-      "license": "GPL-3.0 and commercial",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "open_source",
+      "license": "GPL-3.0 (Community) + Commercial (Enterprise)",
+      "license_url": "https://github.com/neo4j/neo4j/blob/release/2026.11/LICENSE.txt",
+      "license_status": "verified",
+      "openness": "open_core",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/neo4j/neo4j/blob/release/2026.11/LICENSE.txt",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/neo4j/neo4j",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Community Edition is GPL-3.0; Enterprise Edition is closed commercial.",
       "tags": [
         "graph-database",
         "vector-and-retrieval"

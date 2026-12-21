@@ -2,119 +2,119 @@
   "schema_version": "1.0.0",
   "total_categories": 14,
   "total_items": 285,
-  "verified_items": 13,
-  "pending_items": 272,
+  "verified_items": 118,
+  "pending_items": 167,
   "categories": [
     {
       "category_id": "01-agent-frameworks",
       "category_name": "Agent Frameworks",
       "total_items": 31,
-      "verified_items": 2,
-      "pending_items": 29,
+      "verified_items": 13,
+      "pending_items": 18,
       "doc_path": "docs/catalog/01-agent-frameworks.md"
     },
     {
       "category_id": "02-coding-and-cua-agents",
       "category_name": "Coding and Computer-Use Agents",
       "total_items": 22,
-      "verified_items": 0,
-      "pending_items": 22,
+      "verified_items": 7,
+      "pending_items": 15,
       "doc_path": "docs/catalog/02-coding-and-cua-agents.md"
     },
     {
       "category_id": "03-inference-and-serving",
       "category_name": "Inference and Serving",
       "total_items": 19,
-      "verified_items": 4,
-      "pending_items": 15,
+      "verified_items": 9,
+      "pending_items": 10,
       "doc_path": "docs/catalog/03-inference-and-serving.md"
     },
     {
       "category_id": "04-open-weight-models",
       "category_name": "Open Weight Models",
       "total_items": 25,
-      "verified_items": 1,
-      "pending_items": 24,
+      "verified_items": 11,
+      "pending_items": 14,
       "doc_path": "docs/catalog/04-open-weight-models.md"
     },
     {
       "category_id": "05-vector-and-retrieval",
       "category_name": "Vector and Retrieval",
       "total_items": 19,
-      "verified_items": 1,
-      "pending_items": 18,
+      "verified_items": 9,
+      "pending_items": 10,
       "doc_path": "docs/catalog/05-vector-and-retrieval.md"
     },
     {
       "category_id": "06-rag-and-data-pipelines",
       "category_name": "RAG and Data Pipelines",
       "total_items": 22,
-      "verified_items": 1,
-      "pending_items": 21,
+      "verified_items": 8,
+      "pending_items": 14,
       "doc_path": "docs/catalog/06-rag-and-data-pipelines.md"
     },
     {
       "category_id": "07-memory-and-context",
       "category_name": "Memory and Context",
       "total_items": 12,
-      "verified_items": 0,
-      "pending_items": 12,
+      "verified_items": 5,
+      "pending_items": 7,
       "doc_path": "docs/catalog/07-memory-and-context.md"
     },
     {
       "category_id": "08-tools-mcp-and-sandboxes",
       "category_name": "Tools, MCP, and Sandboxes",
       "total_items": 18,
-      "verified_items": 1,
-      "pending_items": 17,
+      "verified_items": 12,
+      "pending_items": 6,
       "doc_path": "docs/catalog/08-tools-mcp-and-sandboxes.md"
     },
     {
       "category_id": "09-observability-and-evaluation",
       "category_name": "Observability and Evaluation",
       "total_items": 20,
-      "verified_items": 1,
-      "pending_items": 19,
+      "verified_items": 11,
+      "pending_items": 9,
       "doc_path": "docs/catalog/09-observability-and-evaluation.md"
     },
     {
       "category_id": "10-guardrails-and-security",
       "category_name": "Guardrails and Security",
       "total_items": 20,
-      "verified_items": 0,
-      "pending_items": 20,
+      "verified_items": 11,
+      "pending_items": 9,
       "doc_path": "docs/catalog/10-guardrails-and-security.md"
     },
     {
       "category_id": "11-fine-tuning-and-rl",
       "category_name": "Fine-Tuning and RL",
       "total_items": 20,
-      "verified_items": 0,
-      "pending_items": 20,
+      "verified_items": 8,
+      "pending_items": 12,
       "doc_path": "docs/catalog/11-fine-tuning-and-rl.md"
     },
     {
       "category_id": "12-agent-ui-and-low-code",
       "category_name": "Agent UI and Low-Code",
       "total_items": 16,
-      "verified_items": 1,
-      "pending_items": 15,
+      "verified_items": 7,
+      "pending_items": 9,
       "doc_path": "docs/catalog/12-agent-ui-and-low-code.md"
     },
     {
       "category_id": "13-voice-and-multimodal",
       "category_name": "Voice and Multimodal",
       "total_items": 19,
-      "verified_items": 1,
-      "pending_items": 18,
+      "verified_items": 3,
+      "pending_items": 16,
       "doc_path": "docs/catalog/13-voice-and-multimodal.md"
     },
     {
       "category_id": "14-deployment-and-infrastructure",
       "category_name": "Deployment and Infrastructure",
       "total_items": 22,
-      "verified_items": 0,
-      "pending_items": 22,
+      "verified_items": 4,
+      "pending_items": 18,
       "doc_path": "docs/catalog/14-deployment-and-infrastructure.md"
     }
   ]

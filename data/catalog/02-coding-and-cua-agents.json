@@ -18,22 +18,31 @@
         "TypeScript"
       ],
       "project_url": "https://github.com/All-Hands-AI/OpenHands",
-      "repository_url": "https://github.com/All-Hands-AI/OpenHands",
+      "repository_url": "https://github.com/OpenHands/OpenHands",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/OpenHands/OpenHands/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/OpenHands/OpenHands/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/OpenHands/OpenHands",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Moved from All-Hands-AI/OpenHands to OpenHands/OpenHands.",
       "tags": [
         "coding-agent",
         "coding-and-cua-agents"
@@ -56,19 +65,28 @@
       "repository_url": "https://github.com/Aider-AI/aider",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/Aider-AI/aider/blob/main/LICENSE.txt",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/Aider-AI/aider/blob/main/LICENSE.txt",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/Aider-AI/aider",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Permissive Apache-2.0.",
       "tags": [
         "coding-agent",
         "coding-and-cua-agents"
@@ -91,19 +109,24 @@
       "repository_url": "https://github.com/cline/cline",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/cline/cline",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/cline/cline",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Permissive Apache-2.0.",
       "tags": [
         "coding-and-cua-agents",
         "ide-agent"
@@ -370,22 +393,31 @@
         "Rust"
       ],
       "project_url": "https://github.com/block/goose",
-      "repository_url": "https://github.com/block/goose",
+      "repository_url": "https://github.com/aaif-goose/goose",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/aaif-goose/goose/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/aaif-goose/goose/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/aaif-goose/goose",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Moved from block/goose to aaif-goose/goose.",
       "tags": [
         "coding-agent",
         "coding-and-cua-agents"
@@ -477,20 +509,29 @@
       "project_url": "https://github.com/OpenInterpreter/open-interpreter",
       "repository_url": "https://github.com/OpenInterpreter/open-interpreter",
       "documentation_url": null,
-      "license": "AGPL-3.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/openinterpreter/interpreter-workstation/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/openinterpreter/interpreter-workstation/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/OpenInterpreter/open-interpreter",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Rewritten in Rust and relicensed from AGPL-3.0 to Apache-2.0; legacy Python AGPL-3.0 fork at endolith/open-interpreter.",
       "tags": [
         "code-execution",
         "coding-and-cua-agents"
@@ -513,19 +554,24 @@
       "repository_url": "https://github.com/AntonOsika/gpt-engineer",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/AntonOsika/gpt-engineer",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "archived",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/AntonOsika/gpt-engineer",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "ARCHIVED Apr 22, 2026 (read-only); moved under AntonOsika/gpt-engineer.",
       "tags": [
         "coding-and-cua-agents",
         "scaffolding"
@@ -618,19 +664,28 @@
       "repository_url": "https://github.com/Skyvern-AI/skyvern",
       "documentation_url": null,
       "license": "AGPL-3.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/Skyvern-AI/skyvern/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/Skyvern-AI/skyvern/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/Skyvern-AI/skyvern",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Strong network copyleft (AGPL-3.0).",
       "tags": [
         "browser-agent",
         "coding-and-cua-agents"

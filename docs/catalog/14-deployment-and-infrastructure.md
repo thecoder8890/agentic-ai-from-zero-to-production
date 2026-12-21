@@ -2,7 +2,7 @@
 
 Containers, cluster orchestration, durable workflow engines, job queues, GPU scheduling, and infrastructure monitoring.
 
-> **Catalog Status**: 22 unique entries (0 independently verified, 22 pending upstream verification). Records marked `pending` have not yet been audited against upstream license files.
+> **Catalog Status**: 22 unique entries (4 independently verified, 18 pending upstream verification). Records marked `pending` have not yet been audited against upstream license files.
 
 ## What Problem This Layer Solves
 
@@ -28,6 +28,10 @@ flowchart LR
 
 | Name | Sub-Category | Languages | License / Openness | Local | Status | Official Link |
 |---|---|---|---|---|---|---|
+| **KubeRay** (`kuberay`) | Operator | Go | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/ray-project/kuberay) |
+| **Prefect** (`prefect`) | Orchestration | Python | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/PrefectHQ/prefect) |
+| **Ray** (`ray`) | Distributed compute | Python, C++ | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/ray-project/ray) |
+| **Temporal** (`temporal`) | Durable execution | Go, Java | MIT (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/temporalio/temporal) |
 | **Apache Airflow** (`apache-airflow`) | Orchestration | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/apache/airflow) |
 | **Apache Kafka** (`apache-kafka`) | Streaming | Java, Scala | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/apache/kafka) |
 | **Celery** (`celery`) | Task queue | Python | BSD-3 (open source) | unknown | Pending | [Project](https://github.com/celery/celery) |
@@ -39,17 +43,44 @@ flowchart LR
 | **Helm** (`helm`) | Packaging | Go | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/helm/helm) |
 | **Keycloak** (`keycloak`) | Identity | Java | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/keycloak/keycloak) |
 | **Kong** (`kong`) | API gateway | Lua, Go | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/Kong/kong) |
-| **KubeRay** (`kuberay`) | Operator | Go | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/ray-project/kuberay) |
 | **Kubernetes** (`kubernetes`) | Orchestration | Go | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/kubernetes/kubernetes) |
 | **MinIO** (`minio`) | Object storage | Go | AGPL-3.0 (open source) | unknown | Pending | [Project](https://github.com/minio/minio) |
 | **NATS** (`nats`) | Messaging | Go | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/nats-io/nats-server) |
 | **OpenTelemetry Collector** (`opentelemetry-collector`) | Telemetry | Go | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/open-telemetry/opentelemetry-collector) |
 | **OpenTofu** (`opentofu`) | Infrastructure | Go | MPL-2.0 (open source) | unknown | Pending | [Project](https://github.com/opentofu/opentofu) |
-| **Prefect** (`prefect`) | Orchestration | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/PrefectHQ/prefect) |
 | **Prometheus** (`prometheus`) | Metrics | Go | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/prometheus/prometheus) |
-| **Ray** (`ray`) | Distributed compute | Python, C++ | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/ray-project/ray) |
 | **Supabase** (`supabase`) | Backend | TypeScript | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/supabase/supabase) |
-| **Temporal** (`temporal`) | Durable execution | Go, Java | MIT (open source) | unknown | Pending | [Project](https://github.com/temporalio/temporal) |
+
+## Verified Entry Notes & Tradeoffs
+
+### KubeRay (`kuberay`)
+
+- **Summary**: Operator component in the deployment and infrastructure layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.
+- **Best for**: Engineers building or evaluating operator capabilities within the deployment and infrastructure layer.
+- **Tradeoffs**: Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.
+- **Verified license**: `Apache-2.0` ([license source](https://github.com/ray-project/kuberay), checked 2026-12-21)
+
+### Prefect (`prefect`)
+
+- **Summary**: Orchestration component in the deployment and infrastructure layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.
+- **Best for**: Engineers building or evaluating orchestration capabilities within the deployment and infrastructure layer.
+- **Tradeoffs**: Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.
+- **Verified license**: `Apache-2.0` ([license source](https://github.com/PrefectHQ/prefect/blob/main/LICENSE), checked 2026-12-21)
+
+### Ray (`ray`)
+
+- **Summary**: Distributed compute component in the deployment and infrastructure layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.
+- **Best for**: Engineers building or evaluating distributed compute capabilities within the deployment and infrastructure layer.
+- **Tradeoffs**: Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.
+- **Verified license**: `Apache-2.0` ([license source](https://github.com/ray-project/ray/blob/master/LICENSE), checked 2026-12-21)
+
+### Temporal (`temporal`)
+
+- **Summary**: Durable execution component in the deployment and infrastructure layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.
+- **Best for**: Engineers building or evaluating durable execution capabilities within the deployment and infrastructure layer.
+- **Tradeoffs**: Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.
+- **Verified license**: `MIT` ([license source](https://github.com/temporalio/temporal/blob/main/LICENSE), checked 2026-12-21)
+
 ## Constraint-Based Decision Guide
 
 - **First production deployment**: Containerize with Docker Compose; keep agent workers CPU-only and call models over HTTP.

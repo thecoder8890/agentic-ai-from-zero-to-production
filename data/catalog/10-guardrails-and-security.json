@@ -17,22 +17,31 @@
         "Python"
       ],
       "project_url": "https://github.com/NVIDIA/NeMo-Guardrails",
-      "repository_url": "https://github.com/NVIDIA/NeMo-Guardrails",
+      "repository_url": "https://github.com/NVIDIA-NeMo/Guardrails",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/NVIDIA/NeMo-Guardrails/blob/develop/LICENSE.md",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "renamed",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/NVIDIA/NeMo-Guardrails/blob/develop/LICENSE.md",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/NVIDIA-NeMo/Guardrails",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Moved from NVIDIA/NeMo-Guardrails to NVIDIA-NeMo/Guardrails.",
       "tags": [
         "guardrails",
         "guardrails-and-security"
@@ -55,19 +64,28 @@
       "repository_url": "https://github.com/guardrails-ai/guardrails",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/guardrails-ai/guardrails/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/guardrails-ai/guardrails/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/guardrails-ai/guardrails",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Permissive Apache-2.0.",
       "tags": [
         "guardrails-and-security",
         "validation"
@@ -90,19 +108,28 @@
       "repository_url": "https://github.com/protectai/llm-guard",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/protectai/llm-guard/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "archived",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/protectai/llm-guard/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/protectai/llm-guard",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "ARCHIVED Jul 9, 2026 (read-only) by Protect AI.",
       "tags": [
         "guardrails-and-security",
         "security-toolkit"
@@ -124,20 +151,25 @@
       "project_url": "https://github.com/protectai/rebuff",
       "repository_url": "https://github.com/protectai/rebuff",
       "documentation_url": null,
-      "license": "Apache-2.0",
-      "license_url": null,
+      "license": "MIT (unverified file)",
+      "license_url": "https://github.com/protectai/rebuff",
       "license_status": "uncertain",
-      "openness": "open_source",
+      "openness": "unclear",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "archived",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/protectai/rebuff",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "ARCHIVED May 16, 2025 (read-only) by Protect AI.",
       "tags": [
         "guardrails-and-security",
         "injection-defence"
@@ -160,19 +192,24 @@
       "repository_url": "https://github.com/NVIDIA/garak",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/NVIDIA/garak",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/NVIDIA/garak",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Permissive Apache-2.0.",
       "tags": [
         "guardrails-and-security",
         "red-teaming"
@@ -192,22 +229,31 @@
         "Python"
       ],
       "project_url": "https://github.com/Azure/PyRIT",
-      "repository_url": "https://github.com/Azure/PyRIT",
+      "repository_url": "https://github.com/microsoft/PyRIT",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/microsoft/PyRIT/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "renamed",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/microsoft/PyRIT/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/microsoft/PyRIT",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Moved from Azure/PyRIT (archived Mar 27, 2026) to microsoft/PyRIT.",
       "tags": [
         "guardrails-and-security",
         "red-teaming"
@@ -227,22 +273,31 @@
         "Python"
       ],
       "project_url": "https://github.com/microsoft/presidio",
-      "repository_url": "https://github.com/microsoft/presidio",
+      "repository_url": "https://github.com/data-privacy-stack/presidio",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/data-privacy-stack/presidio/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "renamed",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/data-privacy-stack/presidio/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/data-privacy-stack/presidio",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Moved from microsoft/presidio to data-privacy-stack/presidio.",
       "tags": [
         "guardrails-and-security",
         "pii"
@@ -264,20 +319,29 @@
       "project_url": "https://github.com/meta-llama/PurpleLlama",
       "repository_url": "https://github.com/meta-llama/PurpleLlama",
       "documentation_url": null,
-      "license": "Custom",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "source_available",
+      "license": "Llama 4 Community License Agreement",
+      "license_url": "https://github.com/meta-llama/PurpleLlama/blob/main/Llama-Guard4/12B/LICENSE",
+      "license_status": "restricted",
+      "openness": "open_weight",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/meta-llama/PurpleLlama/blob/main/Llama-Guard4/12B/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/meta-llama/PurpleLlama",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Non-OSI custom Llama 4 Community License.",
       "tags": [
         "guardrails-and-security",
         "safety-models"
@@ -334,20 +398,25 @@
       "project_url": "https://huggingface.co/google/shieldgemma-2b",
       "repository_url": null,
       "documentation_url": null,
-      "license": "Gemma terms",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "unclear",
+      "license": "Gemma Terms of Use",
+      "license_url": "https://huggingface.co/google/shieldgemma-2-4b-it",
+      "license_status": "restricted",
+      "openness": "open_weight",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://huggingface.co/google/shieldgemma-2-4b-it",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Non-OSI gated Gemma Terms of Use.",
       "tags": [
         "guardrails-and-security",
         "safety-models"
@@ -405,19 +474,28 @@
       "repository_url": "https://github.com/hashicorp/vault",
       "documentation_url": null,
       "license": "BUSL-1.1",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "unclear",
+      "license_url": "https://github.com/hashicorp/vault/blob/main/LICENSE",
+      "license_status": "restricted",
+      "openness": "source_available",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/hashicorp/vault/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/hashicorp/vault",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Non-OSI BUSL-1.1 (converts to MPL-2.0 after 4 years). OpenBao is the MPL-2.0 fork.",
       "tags": [
         "guardrails-and-security",
         "secrets"
@@ -476,19 +554,28 @@
       "repository_url": "https://github.com/semgrep/semgrep",
       "documentation_url": null,
       "license": "LGPL-2.1",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/semgrep/semgrep/blob/develop/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/semgrep/semgrep/blob/develop/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/semgrep/semgrep",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Weak copyleft LGPL-2.1.",
       "tags": [
         "code-scanning",
         "guardrails-and-security"

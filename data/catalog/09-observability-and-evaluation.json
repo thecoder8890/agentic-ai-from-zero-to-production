@@ -64,20 +64,29 @@
       "project_url": "https://github.com/Arize-ai/phoenix",
       "repository_url": "https://github.com/Arize-ai/phoenix",
       "documentation_url": null,
-      "license": "Elastic v2",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license": "Elastic License 2.0 (ELv2)",
+      "license_url": "https://github.com/Arize-ai/phoenix/blob/main/LICENSE",
+      "license_status": "restricted",
       "openness": "source_available",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/Arize-ai/phoenix/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/Arize-ai/phoenix",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Non-OSI ELv2; free internal self-hosting, prohibits managed-service resale.",
       "tags": [
         "observability-and-evaluation",
         "tracing"
@@ -101,19 +110,28 @@
       "repository_url": "https://github.com/traceloop/openllmetry",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/traceloop/openllmetry/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/traceloop/openllmetry/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/traceloop/openllmetry",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0; semantic conventions merged into OpenTelemetry.",
       "tags": [
         "instrumentation",
         "observability-and-evaluation"
@@ -137,19 +155,28 @@
       "repository_url": "https://github.com/comet-ml/opik",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/comet-ml/opik/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/comet-ml/opik/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/comet-ml/opik",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Permissive Apache-2.0.",
       "tags": [
         "observability-and-evaluation",
         "tracing-and-evals"
@@ -170,22 +197,27 @@
         "TypeScript"
       ],
       "project_url": "https://github.com/Scale3-Labs/langtrace",
-      "repository_url": "https://github.com/Scale3-Labs/langtrace",
+      "repository_url": "https://github.com/scale3-labs/langtrace",
       "documentation_url": null,
-      "license": "AGPL-3.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license": "AGPL-3.0 (app) / Apache-2.0 (SDKs)",
+      "license_url": "https://github.com/scale3-labs/langtrace",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/scale3-labs/langtrace",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "AGPL-3.0 main app; Apache-2.0 SDKs.",
       "tags": [
         "observability-and-evaluation",
         "tracing"
@@ -208,19 +240,28 @@
       "repository_url": "https://github.com/Helicone/helicone",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/Helicone/helicone/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/Helicone/helicone/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/Helicone/helicone",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Permissive Apache-2.0.",
       "tags": [
         "gateway-and-logs",
         "observability-and-evaluation"
@@ -243,19 +284,28 @@
       "repository_url": "https://github.com/mlflow/mlflow",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/mlflow/mlflow/blob/master/LICENSE.txt",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/mlflow/mlflow/blob/master/LICENSE.txt",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/mlflow/mlflow",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Permissive Apache-2.0.",
       "tags": [
         "lifecycle",
         "observability-and-evaluation"
@@ -314,19 +364,28 @@
       "repository_url": "https://github.com/confident-ai/deepeval",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/confident-ai/deepeval/blob/main/LICENSE.md",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/confident-ai/deepeval/blob/main/LICENSE.md",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/confident-ai/deepeval",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Permissive Apache-2.0.",
       "tags": [
         "evaluation",
         "observability-and-evaluation"
@@ -346,22 +405,31 @@
         "Python"
       ],
       "project_url": "https://github.com/explodinggradients/ragas",
-      "repository_url": "https://github.com/explodinggradients/ragas",
+      "repository_url": "https://github.com/vibrantlabsai/ragas",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/vibrantlabsai/ragas/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "renamed",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/vibrantlabsai/ragas/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/vibrantlabsai/ragas",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Moved from explodinggradients/ragas to vibrantlabsai/ragas.",
       "tags": [
         "evaluation",
         "observability-and-evaluation"
@@ -384,19 +452,28 @@
       "repository_url": "https://github.com/promptfoo/promptfoo",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/promptfoo/promptfoo/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/promptfoo/promptfoo/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/promptfoo/promptfoo",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Permissive MIT.",
       "tags": [
         "evaluation",
         "observability-and-evaluation"
@@ -419,19 +496,28 @@
       "repository_url": "https://github.com/UKGovernmentBEIS/inspect_ai",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/UKGovernmentBEIS/inspect_ai/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/UKGovernmentBEIS/inspect_ai/blob/main/LICENSE",
+          "checked_at": "2026-12-21"
+        },
+        {
+          "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "UK AI Security Institute; MIT.",
       "tags": [
         "evaluation",
         "observability-and-evaluation"
