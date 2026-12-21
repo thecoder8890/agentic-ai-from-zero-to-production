@@ -40,7 +40,7 @@ flowchart LR
 | **ExLlamaV2** (`exllamav2`) | Local runtime | Python | MIT (open source) | unknown | Pending | [Project](https://github.com/turboderp-org/exllamav2) |
 | **KServe** (`kserve`) | Serving platform | Go, Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/kserve/kserve) |
 | **KTransformers** (`ktransformers`) | Local runtime | Python, C++ | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/kvcache-ai/ktransformers) |
-| **llamafile** (`llamafile`) | Local runtime | C++ | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/Mozilla-Ocho/llamafile) |
+| **llamafile** (`llamafile`) | Local runtime | C++ | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/mozilla-ai/llamafile) |
 | **LMDeploy** (`lmdeploy`) | Serving engine | Python, C++ | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/InternLM/lmdeploy) |
 | **MLC LLM** (`mlc-llm`) | Edge runtime | Python, C++ | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/mlc-ai/mlc-llm) |
 | **OpenLLM** (`openllm`) | Serving platform | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/bentoml/OpenLLM) |

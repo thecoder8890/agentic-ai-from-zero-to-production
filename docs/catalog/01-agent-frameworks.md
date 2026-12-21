@@ -44,7 +44,7 @@ flowchart LR
 | **OpenClaw** (`openclaw`) | Personal agent | TypeScript | MIT (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/openclaw/openclaw) |
 | **Semantic Kernel** (`semantic-kernel`) | Framework | C#, Python, Java | MIT (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/microsoft/semantic-kernel) |
 | **SuperAGI** (`superagi`) | Autonomous | Python | MIT (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/TransformerOptimus/SuperAGI) |
-| **Atomic Agents** (`atomic-agents`) | Framework | Python | MIT (open source) | unknown | Pending | [Project](https://github.com/BrainBlend-AI/atomic-agents) |
+| **Atomic Agents** (`atomic-agents`) | Framework | Python | MIT (open source) | unknown | Pending | [Project](https://github.com/Eigenwise/atomic-agents) |
 | **BeeAI Framework** (`beeai-framework`) | Framework | Python, TypeScript | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/i-am-bee/beeai-framework) |
 | **CAMEL** (`camel`) | Multi-agent | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/camel-ai/camel) |
 | **Claude Agent SDK** (`claude-agent-sdk`) | Framework | Python, TypeScript | MIT (open source) | unknown | Pending | [Project](https://github.com/anthropics/claude-agent-sdk-python) |
@@ -55,12 +55,12 @@ flowchart LR
 | **Haystack** (`haystack`) | Framework | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/deepset-ai/haystack) |
 | **LangChain** (`langchain`) | Framework | Python, JavaScript | MIT (open source) | unknown | Pending | [Project](https://github.com/langchain-ai/langchain) |
 | **LlamaIndex Workflows** (`llamaindex-workflows`) | Orchestration | Python, TypeScript | MIT (open source) | unknown | Pending | [Project](https://github.com/run-llama/llama_index) |
-| **MetaGPT** (`metagpt`) | Multi-agent | Python | MIT (open source) | unknown | Pending | [Project](https://github.com/geekan/MetaGPT) |
+| **MetaGPT** (`metagpt`) | Multi-agent | Python | MIT (open source) | unknown | Pending | [Project](https://github.com/FoundationAgents/MetaGPT) |
 | **OpenAI Agents SDK** (`openai-agents-sdk`) | Framework | Python, JavaScript | MIT (open source) | unknown | Pending | [Project](https://github.com/openai/openai-agents-python) |
 | **Pydantic AI** (`pydantic-ai`) | Framework | Python | MIT (open source) | unknown | Pending | [Project](https://github.com/pydantic/pydantic-ai) |
 | **Rig** (`rig`) | Framework | Rust | MIT (open source) | unknown | Pending | [Project](https://github.com/0xPlaygrounds/rig) |
 | **Smolagents** (`smolagents`) | Framework | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/huggingface/smolagents) |
-| **Strands Agents** (`strands-agents`) | Framework | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/strands-agents/sdk-python) |
+| **Strands Agents** (`strands-agents`) | Framework | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/strands-agents/harness-sdk) |
 | **Vercel AI SDK** (`vercel-ai-sdk`) | Framework | TypeScript | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/vercel/ai) |
 
 ## Verified Entry Notes & Tradeoffs

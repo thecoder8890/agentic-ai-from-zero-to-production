@@ -28,7 +28,7 @@ flowchart LR
 
 | Name | Sub-Category | Languages | License / Openness | Local | Status | Official Link |
 |---|---|---|---|---|---|---|
-| **KubeRay** (`kuberay`) | Operator | Go | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/ray-project/kuberay) |
+| **KubeRay** (`kuberay`) | Operator | Go | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/kuberay-project/kuberay) |
 | **Prefect** (`prefect`) | Orchestration | Python | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/PrefectHQ/prefect) |
 | **Ray** (`ray`) | Distributed compute | Python, C++ | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/ray-project/ray) |
 | **Temporal** (`temporal`) | Durable execution | Go, Java | MIT (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/temporalio/temporal) |

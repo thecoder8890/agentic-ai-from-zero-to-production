@@ -16,7 +16,7 @@
       "languages": [
         "Python"
       ],
-      "project_url": "https://github.com/NVIDIA/NeMo-Guardrails",
+      "project_url": "https://github.com/NVIDIA-NeMo/Guardrails",
       "repository_url": "https://github.com/NVIDIA-NeMo/Guardrails",
       "documentation_url": null,
       "license": "Apache-2.0",
@@ -272,7 +272,7 @@
       "languages": [
         "Python"
       ],
-      "project_url": "https://github.com/microsoft/presidio",
+      "project_url": "https://github.com/data-privacy-stack/presidio",
       "repository_url": "https://github.com/data-privacy-stack/presidio",
       "documentation_url": null,
       "license": "MIT",

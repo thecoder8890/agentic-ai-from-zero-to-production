@@ -33,8 +33,8 @@ flowchart LR
 | **Guardrails AI** (`guardrails-ai`) | Validation | Python | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/guardrails-ai/guardrails) |
 | **HashiCorp Vault** (`hashicorp-vault`) | Secrets | Go | BUSL-1.1 (source available) | unknown | Verified (2026-12-21) | [Project](https://github.com/hashicorp/vault) |
 | **LLM Guard** (`llm-guard`) | Security toolkit | Python | MIT (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/protectai/llm-guard) |
-| **NeMo Guardrails** (`nemo-guardrails`) | Guardrails | Python | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/NVIDIA/NeMo-Guardrails) |
-| **Presidio** (`presidio`) | PII | Python | MIT (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/microsoft/presidio) |
+| **NeMo Guardrails** (`nemo-guardrails`) | Guardrails | Python | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/NVIDIA-NeMo/Guardrails) |
+| **Presidio** (`presidio`) | PII | Python | MIT (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/data-privacy-stack/presidio) |
 | **PurpleLlama and Llama Guard** (`purplellama-and-llama-guard`) | Safety models | Python | Llama 4 Community License Agreement (open weight) | unknown | Verified (2026-12-21) | [Project](https://github.com/meta-llama/PurpleLlama) |
 | **PyRIT** (`pyrit`) | Red teaming | Python | MIT (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/Azure/PyRIT) |
 | **Rebuff** (`rebuff`) | Injection defence | Python | MIT (unverified file) (unclear) | unknown | Verified (2026-12-21) | [Project](https://github.com/protectai/rebuff) |

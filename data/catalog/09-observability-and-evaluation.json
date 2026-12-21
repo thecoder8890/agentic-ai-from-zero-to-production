@@ -404,7 +404,7 @@
       "languages": [
         "Python"
       ],
-      "project_url": "https://github.com/explodinggradients/ragas",
+      "project_url": "https://github.com/vibrantlabsai/ragas",
       "repository_url": "https://github.com/vibrantlabsai/ragas",
       "documentation_url": null,
       "license": "Apache-2.0",
@@ -606,8 +606,8 @@
       "languages": [
         "Python"
       ],
-      "project_url": "https://github.com/laude-institute/terminal-bench",
-      "repository_url": "https://github.com/laude-institute/terminal-bench",
+      "project_url": "https://github.com/harbor-framework/terminal-bench-1",
+      "repository_url": "https://github.com/harbor-framework/terminal-bench-1",
       "documentation_url": null,
       "license": "Apache-2.0",
       "license_url": null,
@@ -746,8 +746,8 @@
       "languages": [
         "Python"
       ],
-      "project_url": "https://github.com/Giskard-AI/giskard",
-      "repository_url": "https://github.com/Giskard-AI/giskard",
+      "project_url": "https://github.com/Giskard-AI/giskard-oss",
+      "repository_url": "https://github.com/Giskard-AI/giskard-oss",
       "documentation_url": null,
       "license": "Apache-2.0",
       "license_url": null,

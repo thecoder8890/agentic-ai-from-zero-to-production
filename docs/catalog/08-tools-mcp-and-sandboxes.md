@@ -28,20 +28,20 @@ flowchart LR
 | Name | Sub-Category | Languages | License / Openness | Local | Status | Official Link |
 |---|---|---|---|---|---|---|
 | **A2A Protocol** (`a2a-protocol`) | Protocol | N/A | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/a2aproject/A2A) |
-| **Arcade** (`arcade`) | Tool platform | Python | MIT (arcade-mcp) + Arcade Cloud (open core) | unknown | Verified (2026-12-21) | [Project](https://github.com/ArcadeAI/arcade-ai) |
+| **Arcade** (`arcade`) | Tool platform | Python | MIT (arcade-mcp) + Arcade Cloud (open core) | unknown | Verified (2026-12-21) | [Project](https://github.com/ArcadeAI/arcade-mcp) |
 | **Composio** (`composio`) | Tool platform | Python, TypeScript | MIT (SDKs/CLI) + Enterprise self-hosting (open core) | unknown | Verified (2026-12-21) | [Project](https://github.com/ComposioHQ/composio) |
 | **Daytona** (`daytona`) | Sandbox | Go, TypeScript | Apache-2.0 (legacy public) / private core (open core) | unknown | Verified (2026-12-21) | [Project](https://github.com/daytonaio/daytona) |
 | **E2B** (`e2b`) | Sandbox | Python, TypeScript | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/e2b-dev/E2B) |
-| **FastMCP** (`fastmcp`) | SDK | Python | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/jlowin/fastmcp) |
+| **FastMCP** (`fastmcp`) | SDK | Python | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/PrefectHQ/fastmcp) |
 | **MCP Python SDK** (`mcp-python-sdk`) | SDK | Python | MIT (open source) | yes | Verified (2026-12-21) | [Project](https://github.com/modelcontextprotocol/python-sdk) |
 | **MCP TypeScript SDK** (`mcp-typescript-sdk`) | SDK | TypeScript | MIT (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/modelcontextprotocol/typescript-sdk) |
-| **microsandbox** (`microsandbox`) | Sandbox | Rust | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/microsandbox/microsandbox) |
+| **microsandbox** (`microsandbox`) | Sandbox | Rust | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/superradcompany/microsandbox) |
 | **Model Context Protocol** (`model-context-protocol`) | Protocol | N/A | MIT / Apache-2.0 (code & spec); CC-BY-4.0 (docs) (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/modelcontextprotocol/modelcontextprotocol) |
 | **Open WebUI Tools** (`open-webui-tools`) | Tool registry | Python | Open WebUI License (main) / MIT (mcpo, open-terminal) (source available) | unknown | Verified (2026-12-21) | [Project](https://github.com/open-webui/open-webui) |
 | **SearxNG** (`searxng`) | Search tool | Python | AGPL-3.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/searxng/searxng) |
 | **Chrome DevTools MCP** (`chrome-devtools-mcp`) | Server | TypeScript | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
 | **Firecracker** (`firecracker`) | Sandbox | Rust | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/firecracker-microvm/firecracker) |
-| **gVisor** (`gvisor`) | Sandbox | Go | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/google/gvisor) |
+| **gVisor** (`gvisor`) | Sandbox | Go | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/gvisor/gvisor) |
 | **MCP Inspector** (`mcp-inspector`) | Dev tool | TypeScript | MIT (open source) | unknown | Pending | [Project](https://github.com/modelcontextprotocol/inspector) |
 | **MCP Servers** (`mcp-servers`) | Reference servers | Python, TypeScript | MIT (open source) | unknown | Pending | [Project](https://github.com/modelcontextprotocol/servers) |
 | **Playwright MCP** (`playwright-mcp`) | Server | TypeScript | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/microsoft/playwright-mcp) |

@@ -182,7 +182,7 @@
       "languages": [
         "Python"
       ],
-      "project_url": "https://github.com/jlowin/fastmcp",
+      "project_url": "https://github.com/PrefectHQ/fastmcp",
       "repository_url": "https://github.com/PrefectHQ/fastmcp",
       "documentation_url": null,
       "license": "Apache-2.0",
@@ -376,7 +376,7 @@
       "languages": [
         "Python"
       ],
-      "project_url": "https://github.com/ArcadeAI/arcade-ai",
+      "project_url": "https://github.com/ArcadeAI/arcade-mcp",
       "repository_url": "https://github.com/arcadeai/arcade-mcp",
       "documentation_url": null,
       "license": "MIT (arcade-mcp) + Arcade Cloud",
@@ -542,8 +542,8 @@
       "languages": [
         "Go"
       ],
-      "project_url": "https://github.com/google/gvisor",
-      "repository_url": "https://github.com/google/gvisor",
+      "project_url": "https://github.com/gvisor/gvisor",
+      "repository_url": "https://github.com/gvisor/gvisor",
       "documentation_url": null,
       "license": "Apache-2.0",
       "license_url": null,
@@ -577,7 +577,7 @@
       "languages": [
         "Rust"
       ],
-      "project_url": "https://github.com/microsandbox/microsandbox",
+      "project_url": "https://github.com/superradcompany/microsandbox",
       "repository_url": "https://github.com/superradcompany/microsandbox",
       "documentation_url": null,
       "license": "Apache-2.0",

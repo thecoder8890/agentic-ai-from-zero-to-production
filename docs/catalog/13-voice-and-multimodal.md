@@ -34,13 +34,13 @@ flowchart LR
 | **Pipecat** (`pipecat`) | Voice framework | Python | BSD-2-Clause (open source) | partial | Verified (2026-12-21) | [Project](https://github.com/pipecat-ai/pipecat) |
 | **Whisper** (`whisper`) | Speech to text | Python | MIT (open weight) | unknown | Verified (2026-12-21) | [Project](https://github.com/openai/whisper) |
 | **ChatTTS** (`chattts`) | Text to speech | Python | AGPL-3.0 (open source) | unknown | Pending | [Project](https://github.com/2noise/ChatTTS) |
-| **ComfyUI** (`comfyui`) | Image and video | Python | GPL-3.0 (open source) | unknown | Pending | [Project](https://github.com/comfyanonymous/ComfyUI) |
+| **ComfyUI** (`comfyui`) | Image and video | Python | GPL-3.0 (open source) | unknown | Pending | [Project](https://github.com/Comfy-Org/ComfyUI) |
 | **Coqui TTS** (`coqui-tts`) | Text to speech | Python | MPL-2.0 (open source) | unknown | Pending | [Project](https://github.com/coqui-ai/TTS) |
 | **F5-TTS** (`f5-tts`) | Text to speech | Python | MIT (open source) | unknown | Pending | [Project](https://github.com/SWivid/F5-TTS) |
 | **faster-whisper** (`faster-whisper`) | Speech to text | Python | MIT (open source) | unknown | Pending | [Project](https://github.com/SYSTRAN/faster-whisper) |
 | **IndicTrans2** (`indictrans2`) | Translation | Python | MIT (open source) | unknown | Pending | [Project](https://github.com/AI4Bharat/IndicTrans2) |
 | **Moshi** (`moshi`) | Speech to speech | Python, Rust | Apache-2.0 and CC-BY (open source) | unknown | Pending | [Project](https://github.com/kyutai-labs/moshi) |
-| **NVIDIA NeMo** (`nvidia-nemo`) | Speech toolkit | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/NVIDIA/NeMo) |
+| **NVIDIA NeMo** (`nvidia-nemo`) | Speech toolkit | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/NVIDIA-NeMo/Speech) |
 | **Orpheus TTS** (`orpheus-tts`) | Text to speech | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/canopyai/Orpheus-TTS) |
 | **Piper** (`piper`) | Text to speech | C++, Python | MIT (open source) | unknown | Pending | [Project](https://github.com/rhasspy/piper) |
 | **SAM 2** (`sam-2`) | Vision | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/facebookresearch/sam2) |

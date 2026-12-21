@@ -31,10 +31,10 @@ flowchart LR
 |---|---|---|---|---|---|---|
 | **Aider** (`aider`) | Coding agent | Python | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/Aider-AI/aider) |
 | **Cline** (`cline`) | IDE agent | TypeScript | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/cline/cline) |
-| **goose** (`goose`) | Coding agent | Rust | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/block/goose) |
+| **goose** (`goose`) | Coding agent | Rust | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/aaif-goose/goose) |
 | **GPT Engineer** (`gpt-engineer`) | Scaffolding | Python | MIT (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/AntonOsika/gpt-engineer) |
-| **Open Interpreter** (`open-interpreter`) | Code execution | Python | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/OpenInterpreter/open-interpreter) |
-| **OpenHands** (`openhands`) | Coding agent | Python, TypeScript | MIT (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/All-Hands-AI/OpenHands) |
+| **Open Interpreter** (`open-interpreter`) | Code execution | Python | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/openinterpreter/openinterpreter) |
+| **OpenHands** (`openhands`) | Coding agent | Python, TypeScript | MIT (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/OpenHands/OpenHands) |
 | **Skyvern** (`skyvern`) | Browser agent | Python | AGPL-3.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/Skyvern-AI/skyvern) |
 | **browser-use** (`browser-use`) | Browser agent | Python | MIT (open source) | unknown | Pending | [Project](https://github.com/browser-use/browser-use) |
 | **Continue** (`continue`) | IDE agent | TypeScript | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/continuedev/continue) |
@@ -42,7 +42,7 @@ flowchart LR
 | **Kilo Code** (`kilo-code`) | IDE agent | TypeScript | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/Kilo-Org/kilocode) |
 | **Midscene** (`midscene`) | Browser agent | TypeScript | MIT (open source) | unknown | Pending | [Project](https://github.com/web-infra-dev/midscene) |
 | **OpenAI Codex CLI** (`openai-codex-cli`) | Coding agent | Rust, TypeScript | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/openai/codex) |
-| **OpenCode** (`opencode`) | Coding agent | TypeScript, Go | MIT (open source) | unknown | Pending | [Project](https://github.com/sst/opencode) |
+| **OpenCode** (`opencode`) | Coding agent | TypeScript, Go | MIT (open source) | unknown | Pending | [Project](https://github.com/anomalyco/opencode) |
 | **Plandex** (`plandex`) | Coding agent | Go | MIT (open source) | unknown | Pending | [Project](https://github.com/plandex-ai/plandex) |
 | **Playwright** (`playwright`) | Browser control | TypeScript | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/microsoft/playwright) |
 | **Qwen Code** (`qwen-code`) | Coding agent | TypeScript | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/QwenLM/qwen-code) |

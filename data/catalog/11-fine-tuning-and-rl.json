@@ -60,8 +60,8 @@
       "languages": [
         "Python"
       ],
-      "project_url": "https://github.com/hiyouga/LLaMA-Factory",
-      "repository_url": "https://github.com/hiyouga/LLaMA-Factory",
+      "project_url": "https://github.com/hiyouga/LlamaFactory",
+      "repository_url": "https://github.com/hiyouga/LlamaFactory",
       "documentation_url": null,
       "license": "Apache-2.0",
       "license_url": "https://github.com/hiyouga/LlamaFactory",
@@ -223,7 +223,7 @@
       "languages": [
         "Python"
       ],
-      "project_url": "https://github.com/pytorch/torchtune",
+      "project_url": "https://github.com/meta-pytorch/torchtune",
       "repository_url": "https://github.com/meta-pytorch/torchtune",
       "documentation_url": null,
       "license": "BSD-3-Clause",
@@ -267,7 +267,7 @@
       "languages": [
         "Python"
       ],
-      "project_url": "https://github.com/volcengine/verl",
+      "project_url": "https://github.com/verl-project/verl",
       "repository_url": "https://github.com/verl-project/verl",
       "documentation_url": null,
       "license": "Apache-2.0",

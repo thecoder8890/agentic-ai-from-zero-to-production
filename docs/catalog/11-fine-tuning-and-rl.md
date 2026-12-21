@@ -29,13 +29,13 @@ flowchart LR
 | Name | Sub-Category | Languages | License / Openness | Local | Status | Official Link |
 |---|---|---|---|---|---|---|
 | **Axolotl** (`axolotl`) | Fine-tuning | Python | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/axolotl-ai-cloud/axolotl) |
-| **LLaMA-Factory** (`llama-factory`) | Fine-tuning | Python | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/hiyouga/LLaMA-Factory) |
+| **LLaMA-Factory** (`llama-factory`) | Fine-tuning | Python | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/hiyouga/LlamaFactory) |
 | **OpenRLHF** (`openrlhf`) | RL training | Python | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/OpenRLHF/OpenRLHF) |
 | **SkyPilot** (`skypilot`) | Compute | Python | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/skypilot-org/skypilot) |
-| **torchtune** (`torchtune`) | Fine-tuning | Python | BSD-3-Clause (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/pytorch/torchtune) |
+| **torchtune** (`torchtune`) | Fine-tuning | Python | BSD-3-Clause (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/meta-pytorch/torchtune) |
 | **TRL** (`trl`) | Post-training | Python | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/huggingface/trl) |
 | **Unsloth** (`unsloth`) | Fine-tuning | Python | Apache-2.0 (core) / AGPL-3.0 (Desktop & Studio UI) (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/unslothai/unsloth) |
-| **verl** (`verl`) | RL training | Python | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/volcengine/verl) |
+| **verl** (`verl`) | RL training | Python | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/verl-project/verl) |
 | **Accelerate** (`accelerate`) | Scaling | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/huggingface/accelerate) |
 | **Argilla** (`argilla`) | Data curation | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/argilla-io/argilla) |
 | **ART** (`art`) | Agent RL | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/OpenPipe/ART) |

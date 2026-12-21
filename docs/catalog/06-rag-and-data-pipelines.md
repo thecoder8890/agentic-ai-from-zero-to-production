@@ -37,7 +37,7 @@ flowchart LR
 | **Marker** (`marker`) | Parsing | Python | Apache-2.0 (code) + modified AI Pubs OpenRAIL-M (weights) (open weight) | unknown | Verified (2026-12-21) | [Project](https://github.com/datalab-to/marker) |
 | **RAGFlow** (`ragflow`) | Platform | Python | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/infiniflow/ragflow) |
 | **Surya** (`surya`) | OCR | Python | Apache-2.0 (code) + modified AI Pubs OpenRAIL-M (weights) (open weight) | unknown | Verified (2026-12-21) | [Project](https://github.com/datalab-to/surya) |
-| **Chonkie** (`chonkie`) | Chunking | Python | MIT (open source) | unknown | Pending | [Project](https://github.com/chonkie-inc/chonkie) |
+| **Chonkie** (`chonkie`) | Chunking | Python | MIT (open source) | unknown | Pending | [Project](https://github.com/feyninc/chonkie) |
 | **Cognita** (`cognita`) | Platform | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/truefoundry/cognita) |
 | **ColPali** (`colpali`) | Visual retrieval | Python | MIT (open source) | unknown | Pending | [Project](https://github.com/illuin-tech/colpali) |
 | **GraphRAG** (`graphrag`) | Graph RAG | Python | MIT (open source) | unknown | Pending | [Project](https://github.com/microsoft/graphrag) |
@@ -46,7 +46,7 @@ flowchart LR
 | **MarkItDown** (`markitdown`) | Parsing | Python | MIT (open source) | unknown | Pending | [Project](https://github.com/microsoft/markitdown) |
 | **Outlines** (`outlines`) | Structured output | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/dottxt-ai/outlines) |
 | **PaddleOCR** (`paddleocr`) | OCR | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/PaddlePaddle/PaddleOCR) |
-| **R2R** (`r2r`) | Platform | Python | MIT (open source) | unknown | Pending | [Project](https://github.com/SciPhi-AI/R2R) |
+| **R2R** (`r2r`) | Platform | Python | MIT (open source) | unknown | Pending | [Project](https://github.com/ehl-markets/R2R) |
 | **Scrapy** (`scrapy`) | Web ingestion | Python | BSD-3 (open source) | unknown | Pending | [Project](https://github.com/scrapy/scrapy) |
 | **Semantic Router** (`semantic-router`) | Routing | Python | MIT (open source) | unknown | Pending | [Project](https://github.com/aurelio-labs/semantic-router) |
 | **Unstructured** (`unstructured`) | Parsing | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/Unstructured-IO/unstructured) |

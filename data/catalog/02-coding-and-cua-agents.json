@@ -17,7 +17,7 @@
         "Python",
         "TypeScript"
       ],
-      "project_url": "https://github.com/All-Hands-AI/OpenHands",
+      "project_url": "https://github.com/OpenHands/OpenHands",
       "repository_url": "https://github.com/OpenHands/OpenHands",
       "documentation_url": null,
       "license": "MIT",
@@ -357,8 +357,8 @@
         "TypeScript",
         "Go"
       ],
-      "project_url": "https://github.com/sst/opencode",
-      "repository_url": "https://github.com/sst/opencode",
+      "project_url": "https://github.com/anomalyco/opencode",
+      "repository_url": "https://github.com/anomalyco/opencode",
       "documentation_url": null,
       "license": "MIT",
       "license_url": null,
@@ -392,7 +392,7 @@
       "languages": [
         "Rust"
       ],
-      "project_url": "https://github.com/block/goose",
+      "project_url": "https://github.com/aaif-goose/goose",
       "repository_url": "https://github.com/aaif-goose/goose",
       "documentation_url": null,
       "license": "Apache-2.0",
@@ -506,8 +506,8 @@
       "languages": [
         "Python"
       ],
-      "project_url": "https://github.com/OpenInterpreter/open-interpreter",
-      "repository_url": "https://github.com/OpenInterpreter/open-interpreter",
+      "project_url": "https://github.com/openinterpreter/openinterpreter",
+      "repository_url": "https://github.com/openinterpreter/openinterpreter",
       "documentation_url": null,
       "license": "Apache-2.0",
       "license_url": "https://github.com/openinterpreter/interpreter-workstation/blob/main/LICENSE",

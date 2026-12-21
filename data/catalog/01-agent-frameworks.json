@@ -611,8 +611,8 @@
       "languages": [
         "Python"
       ],
-      "project_url": "https://github.com/strands-agents/sdk-python",
-      "repository_url": "https://github.com/strands-agents/sdk-python",
+      "project_url": "https://github.com/strands-agents/harness-sdk",
+      "repository_url": "https://github.com/strands-agents/harness-sdk",
       "documentation_url": null,
       "license": "Apache-2.0",
       "license_url": null,
@@ -839,8 +839,8 @@
       "languages": [
         "Python"
       ],
-      "project_url": "https://github.com/geekan/MetaGPT",
-      "repository_url": "https://github.com/geekan/MetaGPT",
+      "project_url": "https://github.com/FoundationAgents/MetaGPT",
+      "repository_url": "https://github.com/FoundationAgents/MetaGPT",
       "documentation_url": null,
       "license": "MIT",
       "license_url": null,
@@ -910,8 +910,8 @@
       "languages": [
         "Python"
       ],
-      "project_url": "https://github.com/BrainBlend-AI/atomic-agents",
-      "repository_url": "https://github.com/BrainBlend-AI/atomic-agents",
+      "project_url": "https://github.com/Eigenwise/atomic-agents",
+      "repository_url": "https://github.com/Eigenwise/atomic-agents",
       "documentation_url": null,
       "license": "MIT",
       "license_url": null,

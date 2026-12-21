@@ -165,8 +165,8 @@
       "languages": [
         "Python"
       ],
-      "project_url": "https://github.com/NVIDIA/NeMo",
-      "repository_url": "https://github.com/NVIDIA/NeMo",
+      "project_url": "https://github.com/NVIDIA-NeMo/Speech",
+      "repository_url": "https://github.com/NVIDIA-NeMo/Speech",
       "documentation_url": null,
       "license": "Apache-2.0",
       "license_url": null,
@@ -646,8 +646,8 @@
       "languages": [
         "Python"
       ],
-      "project_url": "https://github.com/comfyanonymous/ComfyUI",
-      "repository_url": "https://github.com/comfyanonymous/ComfyUI",
+      "project_url": "https://github.com/Comfy-Org/ComfyUI",
+      "repository_url": "https://github.com/Comfy-Org/ComfyUI",
       "documentation_url": null,
       "license": "GPL-3.0",
       "license_url": null,

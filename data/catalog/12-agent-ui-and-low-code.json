@@ -62,8 +62,8 @@
       "languages": [
         "TypeScript"
       ],
-      "project_url": "https://github.com/danny-avila/LibreChat",
-      "repository_url": "https://github.com/danny-avila/LibreChat",
+      "project_url": "https://github.com/LibreChat-AI/LibreChat",
+      "repository_url": "https://github.com/LibreChat-AI/LibreChat",
       "documentation_url": null,
       "license": "MIT",
       "license_url": "https://github.com/danny-avila/LibreChat",
@@ -146,7 +146,7 @@
       "languages": [
         "TypeScript"
       ],
-      "project_url": "https://github.com/lobehub/lobe-chat",
+      "project_url": "https://github.com/lobehub/lobehub",
       "repository_url": "https://github.com/lobehub/lobehub",
       "documentation_url": null,
       "license": "LobeHub Community License",
@@ -186,8 +186,8 @@
       "languages": [
         "TypeScript"
       ],
-      "project_url": "https://github.com/menloresearch/jan",
-      "repository_url": "https://github.com/menloresearch/jan",
+      "project_url": "https://github.com/janhq/jan",
+      "repository_url": "https://github.com/janhq/jan",
       "documentation_url": null,
       "license": "AGPL-3.0",
       "license_url": null,
@@ -568,8 +568,8 @@
       "languages": [
         "Python"
       ],
-      "project_url": "https://github.com/oobabooga/text-generation-webui",
-      "repository_url": "https://github.com/oobabooga/text-generation-webui",
+      "project_url": "https://github.com/oobabooga/textgen",
+      "repository_url": "https://github.com/oobabooga/textgen",
       "documentation_url": null,
       "license": "AGPL-3.0",
       "license_url": null,

@@ -32,16 +32,16 @@ flowchart LR
 | **Chainlit** (`chainlit`) | App framework | Python | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/Chainlit/chainlit) |
 | **CopilotKit** (`copilotkit`) | React toolkit | TypeScript | MIT (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/CopilotKit/CopilotKit) |
 | **Gradio** (`gradio`) | App framework | Python | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/gradio-app/gradio) |
-| **LibreChat** (`librechat`) | Chat UI | TypeScript | MIT (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/danny-avila/LibreChat) |
-| **Lobe Chat** (`lobe-chat`) | Chat UI | TypeScript | LobeHub Community License (source available) | unknown | Verified (2026-12-21) | [Project](https://github.com/lobehub/lobe-chat) |
+| **LibreChat** (`librechat`) | Chat UI | TypeScript | MIT (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/LibreChat-AI/LibreChat) |
+| **Lobe Chat** (`lobe-chat`) | Chat UI | TypeScript | LobeHub Community License (source available) | unknown | Verified (2026-12-21) | [Project](https://github.com/lobehub/lobehub) |
 | **Open WebUI** (`open-webui`) | Chat UI | Python, Svelte, TypeScript | Open WebUI License (BSD-3 with branding restriction >50 users) (source available) | yes | Verified (2026-12-21) | [Project](https://github.com/open-webui/open-webui) |
 | **Activepieces** (`activepieces`) | Automation | TypeScript | MIT and Elastic (open source) | unknown | Pending | [Project](https://github.com/activepieces/activepieces) |
 | **assistant-ui** (`assistant-ui`) | React toolkit | TypeScript | MIT (open source) | unknown | Pending | [Project](https://github.com/assistant-ui/assistant-ui) |
 | **Cherry Studio** (`cherry-studio`) | Desktop app | TypeScript | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/CherryHQ/cherry-studio) |
-| **Jan** (`jan`) | Desktop app | TypeScript | AGPL-3.0 (open source) | unknown | Pending | [Project](https://github.com/menloresearch/jan) |
+| **Jan** (`jan`) | Desktop app | TypeScript | AGPL-3.0 (open source) | unknown | Pending | [Project](https://github.com/janhq/jan) |
 | **Reflex** (`reflex`) | App framework | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/reflex-dev/reflex) |
 | **Streamlit** (`streamlit`) | App framework | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/streamlit/streamlit) |
-| **Text generation web UI** (`text-generation-web-ui`) | Local UI | Python | AGPL-3.0 (open source) | unknown | Pending | [Project](https://github.com/oobabooga/text-generation-webui) |
+| **Text generation web UI** (`text-generation-web-ui`) | Local UI | Python | AGPL-3.0 (open source) | unknown | Pending | [Project](https://github.com/oobabooga/textgen) |
 | **Vercel AI SDK UI** (`vercel-ai-sdk-ui`) | React toolkit | TypeScript | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/vercel/ai) |
 
 ## Verified Entry Notes & Tradeoffs

@@ -38,15 +38,15 @@ flowchart LR
 | **OpenLLMetry** (`openllmetry`) | Instrumentation | Python, TypeScript | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/traceloop/openllmetry) |
 | **Opik** (`opik`) | Tracing and evals | Python, TypeScript | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/comet-ml/opik) |
 | **Promptfoo** (`promptfoo`) | Evaluation | TypeScript | MIT (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/promptfoo/promptfoo) |
-| **Ragas** (`ragas`) | Evaluation | Python | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/explodinggradients/ragas) |
+| **Ragas** (`ragas`) | Evaluation | Python | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/vibrantlabsai/ragas) |
 | **AgentBench** (`agentbench`) | Benchmark | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/THUDM/AgentBench) |
 | **Evidently** (`evidently`) | Monitoring | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/evidentlyai/evidently) |
-| **Giskard** (`giskard`) | Testing | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/Giskard-AI/giskard) |
+| **Giskard** (`giskard`) | Testing | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/Giskard-AI/giskard-oss) |
 | **lm-evaluation-harness** (`lm-evaluation-harness`) | Benchmarking | Python | MIT (open source) | unknown | Pending | [Project](https://github.com/EleutherAI/lm-evaluation-harness) |
 | **OpenTelemetry GenAI** (`opentelemetry-genai`) | Standard | N/A | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/open-telemetry/semantic-conventions) |
 | **SWE-bench** (`swe-bench`) | Benchmark | Python | MIT (open source) | unknown | Pending | [Project](https://github.com/SWE-bench/SWE-bench) |
 | **tau-bench** (`tau-bench`) | Benchmark | Python | MIT (open source) | unknown | Pending | [Project](https://github.com/sierra-research/tau-bench) |
-| **Terminal-Bench** (`terminal-bench`) | Benchmark | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/laude-institute/terminal-bench) |
+| **Terminal-Bench** (`terminal-bench`) | Benchmark | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/harbor-framework/terminal-bench-1) |
 | **Weave** (`weave`) | Tracing and evals | Python, TypeScript | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/wandb/weave) |
 
 ## Verified Entry Notes & Tradeoffs
