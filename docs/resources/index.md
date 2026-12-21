@@ -1,6 +1,6 @@
 # Curated Learning Resources & Foundational Bibliography
 
-This index accounts for **32 curated resources** (machine-readable source in [`data/resources.json`](../../data/resources.json)). All links point to original upstream publishers; we never mirror third-party courses or papers.
+This index accounts for **32 curated resources** (machine-readable source in `data/resources.json`). All links point to original upstream publishers; we never mirror third-party courses or papers.
 
 ## Architecture And Engineering
 

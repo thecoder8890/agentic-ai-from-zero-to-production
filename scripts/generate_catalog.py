@@ -423,7 +423,7 @@ def generate_all() -> None:
             "",
             "## Corrections & Verification",
             "",
-            "Spot a license change, moved repository, or stale status? Open a [Catalog Correction](../../.github/ISSUE_TEMPLATE/correction.md) with an official upstream link.",
+            "Spot a license change, moved repository, or stale status? Follow the [Verification & Corrections Methodology](../methodology/index.md) or open a Catalog Correction issue using `.github/ISSUE_TEMPLATE/correction.md`.",
             "",
         ])
 
@@ -433,7 +433,7 @@ def generate_all() -> None:
     idx_lines = [
         "# Open Source AI Agent Catalog",
         "",
-        f"This catalog tracks **{total_items} unique tools and model families** across 14 engineering layers (**{total_verified} independently verified**, **{total_items - total_verified} pending upstream verification**). Machine-readable exports are available in [`data/catalog-index.json`](../../data/catalog-index.json) and [`data/catalog.csv`](../../data/catalog.csv).",
+        f"This catalog tracks **{total_items} unique tools and model families** across 14 engineering layers (**{total_verified} independently verified**, **{total_items - total_verified} pending upstream verification**). Machine-readable exports are available in `data/catalog-index.json` and `data/catalog.csv`.",
         "",
         "| Category | Unique Entries | Verified | Pending | Focus |",
         "|---|---:|---:|---:|---|",

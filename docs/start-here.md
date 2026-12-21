@@ -6,11 +6,11 @@ This repository is organized as a single source of truth for building reliable A
 
 | If you are... | Start with | Then explore |
 |---|---|---|
-| **New to AI agents** | [12-Week Learning Roadmap](docs/learning-roadmap/index.md) | [Example 01: Agent from Scratch](examples/01-agent-from-scratch/README.md) |
-| **Backend engineer (Python / Java / TS)** | [Production Architectures](docs/architectures/index.md) | [Example 05: Approval Workflow](examples/05-stateful-approval-workflow/README.md) & [Example 07: Java Spring API](examples/07-java-spring-agent-api/README.md) |
-| **Architect comparing stacks** | [7 Stack Recipes](docs/stacks/index.md) | [11 Architectural Comparisons](docs/comparisons/index.md) |
-| **Running locally / open-weight** | [Hardware & Cost Guide](docs/hardware-and-cost/index.md) | [03 Inference & Serving](docs/catalog/03-inference-and-serving.md) & [Example 02: Local LLM Agent](examples/02-local-llm-agent/README.md) |
-| **Preparing for interviews** | [40-Question Interview Handbook](docs/interviews/index.md) | [14 Portfolio Project Specs](docs/projects/index.md) |
+| **New to AI agents** | [12-Week Learning Roadmap](learning-roadmap/index.md) | `examples/01-agent-from-scratch/README.md` |
+| **Backend engineer (Python / Java / TS)** | [Production Architectures](architectures/index.md) | `examples/05-stateful-approval-workflow/README.md` & `examples/07-java-spring-agent-api/README.md` |
+| **Architect comparing stacks** | [7 Stack Recipes](stacks/index.md) | [11 Architectural Comparisons](comparisons/index.md) |
+| **Running locally / open-weight** | [Hardware & Cost Guide](hardware-and-cost/index.md) | [03 Inference & Serving](catalog/03-inference-and-serving.md) & `examples/02-local-llm-agent/README.md` |
+| **Preparing for interviews** | [40-Question Interview Handbook](interviews/index.md) | [14 Portfolio Project Specs](projects/index.md) |
 
 ## 2. Five Engineering Principles Used Throughout This Repo
 
