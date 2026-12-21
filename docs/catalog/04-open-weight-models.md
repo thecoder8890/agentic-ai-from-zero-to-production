@@ -2,7 +2,7 @@
 
 Downloadable open-weight model families for general reasoning, coding, embeddings, reranking, and regional/multilingual tasks.
 
-> **Catalog Status**: 25 unique entries (11 independently verified, 14 pending upstream verification). Records marked `pending` have not yet been audited against upstream license files.
+> **Catalog Status**: 25 unique entries (25 independently verified, 0 pending upstream verification). Records marked `pending` have not yet been audited against upstream license files.
 
 ## What Problem This Layer Solves
 
@@ -28,33 +28,47 @@ flowchart LR
 
 | Name | Sub-Category | Languages | License / Openness | Local | Status | Official Link |
 |---|---|---|---|---|---|---|
+| **AI4Bharat IndicTrans** (`ai4bharat-indictrans`) | India | N/A | MIT (open weight) | unknown | Verified (2026-12-22) | [Project](https://huggingface.co/ai4bharat) |
+| **BGE and BGE-M3** (`bge-and-bge-m3`) | Embeddings | N/A | MIT (open weight) | unknown | Verified (2026-12-22) | [Project](https://huggingface.co/BAAI) |
 | **Command** (`command`) | RAG tuned | N/A | CC-BY-NC + Cohere Labs AUP (open weight) | unknown | Verified (2026-12-21) | [Project](https://huggingface.co/CohereLabs) |
 | **DeepSeek** (`deepseek`) | Reasoning | N/A | Varies by release (MIT / DeepSeek Model License) (open weight) | partial | Verified (2026-12-21) | [Project](https://huggingface.co/deepseek-ai) |
+| **Devstral** (`devstral`) | Coding | N/A | Apache-2.0 (Small) / Modified MIT (Devstral 2 123B) (open weight) | unknown | Verified (2026-12-22) | [Project](https://huggingface.co/mistralai) |
+| **Falcon** (`falcon`) | General | N/A | TII Falcon-LLM 2.0 / Apache-2.0 (40B, H1) (open weight) | unknown | Verified (2026-12-22) | [Project](https://huggingface.co/tiiuae) |
 | **Gemma** (`gemma`) | Small models | N/A | Gemma Terms of Use (open weight) | unknown | Verified (2026-12-21) | [Project](https://huggingface.co/google) |
+| **GLM** (`glm`) | General | N/A | MIT (open weight) | unknown | Verified (2026-12-22) | [Project](https://huggingface.co/zai-org) |
 | **gpt-oss** (`gpt-oss`) | General | N/A | Apache-2.0 (open weight) | unknown | Verified (2026-12-21) | [Project](https://huggingface.co/openai) |
+| **Granite** (`granite`) | Enterprise | N/A | Apache-2.0 (open source) | unknown | Verified (2026-12-22) | [Project](https://huggingface.co/ibm-granite) |
+| **Jina Embeddings** (`jina-embeddings`) | Embeddings | N/A | Qwen Research License (v4) / CC-BY-NC-4.0 (v3, clip-v2) (open weight) | unknown | Verified (2026-12-22) | [Project](https://huggingface.co/jinaai) |
 | **Kimi K2** (`kimi-k2`) | Agentic | N/A | Modified MIT License (open weight) | unknown | Verified (2026-12-21) | [Project](https://huggingface.co/moonshotai) |
 | **Krutrim** (`krutrim`) | India | N/A | Krutrim Community License Agreement v1.0 (open weight) | unknown | Verified (2026-12-21) | [Project](https://huggingface.co/krutrim-ai-labs) |
 | **Llama family** (`llama-family`) | General | N/A | Llama Community License Agreement (open weight) | unknown | Verified (2026-12-21) | [Project](https://huggingface.co/meta-llama) |
+| **MiniMax** (`minimax`) | Long context | N/A | Apache-2.0 (M1) / Modified MIT LICENSE-MODEL (M2+) (open weight) | unknown | Verified (2026-12-22) | [Project](https://huggingface.co/MiniMaxAI) |
 | **Mistral and Magistral** (`mistral-and-magistral`) | General | N/A | Apache-2.0 (open weights) + commercial models (open weight) | unknown | Verified (2026-12-21) | [Project](https://huggingface.co/mistralai) |
 | **Nemotron** (`nemotron`) | Enterprise | N/A | NVIDIA Open Model License Agreement (open weight) | unknown | Verified (2026-12-21) | [Project](https://huggingface.co/nvidia) |
+| **Nomic Embed** (`nomic-embed`) | Embeddings | N/A | Apache-2.0 (open weight) | unknown | Verified (2026-12-22) | [Project](https://huggingface.co/nomic-ai) |
+| **OLMo** (`olmo`) | Fully open | N/A | Apache-2.0 (open source) | unknown | Verified (2026-12-22) | [Project](https://huggingface.co/allenai) |
+| **Phi** (`phi`) | Small models | N/A | MIT (open weight) | unknown | Verified (2026-12-22) | [Project](https://huggingface.co/microsoft) |
 | **Qwen3** (`qwen3`) | General | N/A | Apache-2.0 (open weight) | unknown | Verified (2026-12-21) | [Project](https://huggingface.co/Qwen) |
+| **Qwen3 Embedding and Reranker** (`qwen3-embedding-and-reranker`) | Embeddings | N/A | Apache-2.0 (open weight) | unknown | Verified (2026-12-22) | [Project](https://huggingface.co/Qwen) |
+| **Qwen3-Coder** (`qwen3-coder`) | Coding | N/A | Apache-2.0 (open weight) | unknown | Verified (2026-12-22) | [Project](https://huggingface.co/Qwen) |
 | **Sarvam AI** (`sarvam-ai`) | India | N/A | Sarvam AI Research License (sarvam-1) / mixed (open weight) | unknown | Verified (2026-12-21) | [Project](https://huggingface.co/sarvamai) |
-| **AI4Bharat IndicTrans** (`ai4bharat-indictrans`) | India | N/A | MIT (open weight) | unknown | Pending | [Project](https://huggingface.co/ai4bharat) |
-| **BGE and BGE-M3** (`bge-and-bge-m3`) | Embeddings | N/A | MIT (open weight) | unknown | Pending | [Project](https://huggingface.co/BAAI) |
-| **Devstral** (`devstral`) | Coding | N/A | Apache-2.0 (open weight) | unknown | Pending | [Project](https://huggingface.co/mistralai) |
-| **Falcon** (`falcon`) | General | N/A | Apache-2.0 (open weight) | unknown | Pending | [Project](https://huggingface.co/tiiuae) |
-| **GLM** (`glm`) | General | N/A | MIT (open weight) | unknown | Pending | [Project](https://huggingface.co/zai-org) |
-| **Granite** (`granite`) | Enterprise | N/A | Apache-2.0 (open weight) | unknown | Pending | [Project](https://huggingface.co/ibm-granite) |
-| **Jina Embeddings** (`jina-embeddings`) | Embeddings | N/A | Apache-2.0 (open weight) | unknown | Pending | [Project](https://huggingface.co/jinaai) |
-| **MiniMax** (`minimax`) | Long context | N/A | Apache-2.0 (open weight) | unknown | Pending | [Project](https://huggingface.co/MiniMaxAI) |
-| **Nomic Embed** (`nomic-embed`) | Embeddings | N/A | Apache-2.0 (open weight) | unknown | Pending | [Project](https://huggingface.co/nomic-ai) |
-| **OLMo** (`olmo`) | Fully open | N/A | Apache-2.0 (open weight) | unknown | Pending | [Project](https://huggingface.co/allenai) |
-| **Phi** (`phi`) | Small models | N/A | MIT (open weight) | unknown | Pending | [Project](https://huggingface.co/microsoft) |
-| **Qwen3 Embedding and Reranker** (`qwen3-embedding-and-reranker`) | Embeddings | N/A | Apache-2.0 (open weight) | unknown | Pending | [Project](https://huggingface.co/Qwen) |
-| **Qwen3-Coder** (`qwen3-coder`) | Coding | N/A | Apache-2.0 (open weight) | unknown | Pending | [Project](https://huggingface.co/Qwen) |
-| **SmolLM** (`smollm`) | Tiny models | N/A | Apache-2.0 (open weight) | unknown | Pending | [Project](https://huggingface.co/HuggingFaceTB) |
+| **SmolLM** (`smollm`) | Tiny models | N/A | Apache-2.0 (open source) | unknown | Verified (2026-12-22) | [Project](https://huggingface.co/HuggingFaceTB) |
 
 ## Verified Entry Notes & Tradeoffs
+
+### AI4Bharat IndicTrans (`ai4bharat-indictrans`)
+
+- **Summary**: Open-weight model family (india) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.
+- **Best for**: Teams evaluating india open-weight models for self-hosted or hybrid agent deployments.
+- **Tradeoffs**: MIT code and weights.
+- **Verified license**: `MIT` ([license source](https://huggingface.co/ai4bharat/indictrans2-indic-en-dist-200M/blob/main/LICENSE), checked 2026-12-22)
+
+### BGE and BGE-M3 (`bge-and-bge-m3`)
+
+- **Summary**: Open-weight model family (embeddings) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.
+- **Best for**: Teams evaluating embeddings open-weight models for self-hosted or hybrid agent deployments.
+- **Tradeoffs**: MIT open weights (BAAI/bge-m3).
+- **Verified license**: `MIT` ([license source](https://github.com/FlagOpen/FlagEmbedding/blob/master/LICENSE), checked 2026-12-22)
 
 ### Command (`command`)
 
@@ -71,6 +85,20 @@ flowchart LR
 - **Verified license**: `Varies by release (MIT / DeepSeek Model License)` ([license source](https://huggingface.co/deepseek-ai/DeepSeek-V3-Base/blob/main/LICENSE-MODEL), checked 2026-12-21)
 - **Related IDs**: `vllm`, `ollama`
 
+### Devstral (`devstral`)
+
+- **Summary**: Open-weight model family (coding) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.
+- **Best for**: Teams evaluating coding open-weight models for self-hosted or hybrid agent deployments.
+- **Tradeoffs**: Small-2505 is Apache-2.0; Devstral-2-123B uses Mistral Modified MIT.
+- **Verified license**: `Apache-2.0 (Small) / Modified MIT (Devstral 2 123B)` ([license source](https://huggingface.co/mistralai/Devstral-Small-2505), checked 2026-12-22)
+
+### Falcon (`falcon`)
+
+- **Summary**: Open-weight model family (general) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.
+- **Best for**: Teams evaluating general open-weight models for self-hosted or hybrid agent deployments.
+- **Tradeoffs**: Mixed family: 40B/H1 permissive Apache-2.0; 180B/Falcon3 custom TII terms.
+- **Verified license**: `TII Falcon-LLM 2.0 / Apache-2.0 (40B, H1)` ([license source](https://huggingface.co/tiiuae/falcon-180B/blob/main/LICENSE.txt), checked 2026-12-22)
+
 ### Gemma (`gemma`)
 
 - **Summary**: Open-weight model family (small models) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.
@@ -78,12 +106,33 @@ flowchart LR
 - **Tradeoffs**: Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.
 - **Verified license**: `Gemma Terms of Use` ([license source](https://gemma.ai/resources/terms/), checked 2026-12-21)
 
+### GLM (`glm`)
+
+- **Summary**: Open-weight model family (general) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.
+- **Best for**: Teams evaluating general open-weight models for self-hosted or hybrid agent deployments.
+- **Tradeoffs**: MIT (org migrated to zai-org).
+- **Verified license**: `MIT` ([license source](https://github.com/zai-org/GLM-4.5/blob/main/LICENSE), checked 2026-12-22)
+
 ### gpt-oss (`gpt-oss`)
 
 - **Summary**: Open-weight model family (general) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.
 - **Best for**: Teams evaluating general open-weight models for self-hosted or hybrid agent deployments.
 - **Tradeoffs**: Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.
 - **Verified license**: `Apache-2.0` ([license source](https://huggingface.co/openai/gpt-oss-20b/blob/main/LICENSE), checked 2026-12-21)
+
+### Granite (`granite`)
+
+- **Summary**: Open-weight model family (enterprise) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.
+- **Best for**: Teams evaluating enterprise open-weight models for self-hosted or hybrid agent deployments.
+- **Tradeoffs**: Apache-2.0 (Granite 4.0 active; 3.3 repo archived).
+- **Verified license**: `Apache-2.0` ([license source](https://huggingface.co/ibm-granite/granite-4.0-micro), checked 2026-12-22)
+
+### Jina Embeddings (`jina-embeddings`)
+
+- **Summary**: Open-weight model family (embeddings) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.
+- **Best for**: Teams evaluating embeddings open-weight models for self-hosted or hybrid agent deployments.
+- **Tradeoffs**: Non-commercial/research weights (commercial use requires Jina license/API).
+- **Verified license**: `Qwen Research License (v4) / CC-BY-NC-4.0 (v3, clip-v2)` ([license source](https://huggingface.co/jinaai/jina-embeddings-v4), checked 2026-12-22)
 
 ### Kimi K2 (`kimi-k2`)
 
@@ -106,6 +155,13 @@ flowchart LR
 - **Tradeoffs**: Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.
 - **Verified license**: `Llama Community License Agreement` ([license source](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E/blob/main/LICENSE), checked 2026-12-21)
 
+### MiniMax (`minimax`)
+
+- **Summary**: Open-weight model family (long context) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.
+- **Best for**: Teams evaluating long context open-weight models for self-hosted or hybrid agent deployments.
+- **Tradeoffs**: M1 is Apache-2.0; M2/M2.1/M2.5 use custom modified-mit LICENSE-MODEL.
+- **Verified license**: `Apache-2.0 (M1) / Modified MIT LICENSE-MODEL (M2+)` ([license source](https://huggingface.co/MiniMaxAI/MiniMax-M2.5/blob/main/LICENSE-MODEL), checked 2026-12-22)
+
 ### Mistral and Magistral (`mistral-and-magistral`)
 
 - **Summary**: Open-weight model family (general) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.
@@ -120,6 +176,27 @@ flowchart LR
 - **Tradeoffs**: Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.
 - **Verified license**: `NVIDIA Open Model License Agreement` ([license source](https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/), checked 2026-12-21)
 
+### Nomic Embed (`nomic-embed`)
+
+- **Summary**: Open-weight model family (embeddings) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.
+- **Best for**: Teams evaluating embeddings open-weight models for self-hosted or hybrid agent deployments.
+- **Tradeoffs**: Apache-2.0 open weights.
+- **Verified license**: `Apache-2.0` ([license source](https://github.com/nomic-ai/contrastors/blob/main/LICENSE), checked 2026-12-22)
+
+### OLMo (`olmo`)
+
+- **Summary**: Open-weight model family (fully open) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.
+- **Best for**: Teams evaluating fully open open-weight models for self-hosted or hybrid agent deployments.
+- **Tradeoffs**: Fully open source (code, weights, training data) under Apache-2.0.
+- **Verified license**: `Apache-2.0` ([license source](https://github.com/allenai/OLMo/blob/main/LICENSE), checked 2026-12-22)
+
+### Phi (`phi`)
+
+- **Summary**: Open-weight model family (small models) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.
+- **Best for**: Teams evaluating small models open-weight models for self-hosted or hybrid agent deployments.
+- **Tradeoffs**: MIT open weights (Microsoft Phi-4).
+- **Verified license**: `MIT` ([license source](https://huggingface.co/microsoft/phi-4/blob/main/LICENSE), checked 2026-12-22)
+
 ### Qwen3 (`qwen3`)
 
 - **Summary**: Open-weight model family (general) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.
@@ -127,12 +204,33 @@ flowchart LR
 - **Tradeoffs**: Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.
 - **Verified license**: `Apache-2.0` ([license source](https://github.com/QwenLM/Qwen3), checked 2026-12-21)
 
+### Qwen3 Embedding and Reranker (`qwen3-embedding-and-reranker`)
+
+- **Summary**: Open-weight model family (embeddings) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.
+- **Best for**: Teams evaluating embeddings open-weight models for self-hosted or hybrid agent deployments.
+- **Tradeoffs**: Apache-2.0 open weights (0.6B/4B/8B + Reranker).
+- **Verified license**: `Apache-2.0` ([license source](https://huggingface.co/Qwen/Qwen3-Embedding-8B/blob/main/LICENSE), checked 2026-12-22)
+
+### Qwen3-Coder (`qwen3-coder`)
+
+- **Summary**: Open-weight model family (coding) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.
+- **Best for**: Teams evaluating coding open-weight models for self-hosted or hybrid agent deployments.
+- **Tradeoffs**: Apache-2.0 open weights.
+- **Verified license**: `Apache-2.0` ([license source](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/main/LICENSE), checked 2026-12-22)
+
 ### Sarvam AI (`sarvam-ai`)
 
 - **Summary**: Open-weight model family (india) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.
 - **Best for**: Teams evaluating india open-weight models for self-hosted or hybrid agent deployments.
 - **Tradeoffs**: Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.
 - **Verified license**: `Sarvam AI Research License (sarvam-1) / mixed` ([license source](https://huggingface.co/sarvamai/sarvam-1/blob/main/LICENSE.md), checked 2026-12-21)
+
+### SmolLM (`smollm`)
+
+- **Summary**: Open-weight model family (tiny models) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.
+- **Best for**: Teams evaluating tiny models open-weight models for self-hosted or hybrid agent deployments.
+- **Tradeoffs**: Apache-2.0 (weights + public data mixture + configs).
+- **Verified license**: `Apache-2.0` ([license source](https://github.com/huggingface/smollm), checked 2026-12-22)
 
 ## Constraint-Based Decision Guide
 

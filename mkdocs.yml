@@ -70,3 +70,5 @@ nav:
   - Hardware & Cost: hardware-and-cost/index.md
   - Resources: resources/index.md
   - Methodology: methodology/index.md
+  - Contributing:
+      - Good First Issues: contributing/good-first-issues.md

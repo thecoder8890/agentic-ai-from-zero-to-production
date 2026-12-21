@@ -356,7 +356,7 @@
       ],
       "summary": "Safety models component in the guardrails and security layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating safety models capabilities within the guardrails and security layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 risk-detection models (IBM).",
       "languages": [
         "Python"
       ],
@@ -364,19 +364,30 @@
       "repository_url": "https://github.com/ibm-granite/granite-guardian",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "open_source",
+      "license_url": "https://github.com/ibm-granite/granite-guardian/blob/main/LICENSE",
+      "license_status": "verified",
+      "openness": "open_weight",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/ibm-granite/granite-guardian/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/ibm-granite/granite-guardian",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 risk-detection models (IBM).",
       "tags": [
         "guardrails-and-security",
         "safety-models"
@@ -431,7 +442,7 @@
       ],
       "summary": "Authorisation component in the guardrails and security layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating authorisation capabilities within the guardrails and security layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (CNCF graduated).",
       "languages": [
         "Go"
       ],
@@ -439,19 +450,30 @@
       "repository_url": "https://github.com/open-policy-agent/opa",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/open-policy-agent/opa/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/open-policy-agent/opa/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/open-policy-agent/opa",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (CNCF graduated).",
       "tags": [
         "authorisation",
         "guardrails-and-security"
@@ -510,7 +532,7 @@
       ],
       "summary": "Identity component in the guardrails and security layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating identity capabilities within the guardrails and security layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (CNCF graduated).",
       "languages": [
         "Go"
       ],
@@ -518,19 +540,30 @@
       "repository_url": "https://github.com/spiffe/spire",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/spiffe/spire",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/spiffe/spire",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/spiffe/spire",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (CNCF graduated).",
       "tags": [
         "guardrails-and-security",
         "identity"
@@ -590,7 +623,7 @@
       ],
       "summary": "Supply chain component in the guardrails and security layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating supply chain capabilities within the guardrails and security layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (Aqua Security).",
       "languages": [
         "Go"
       ],
@@ -598,19 +631,30 @@
       "repository_url": "https://github.com/aquasecurity/trivy",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/aquasecurity/trivy/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/aquasecurity/trivy/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/aquasecurity/trivy",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (Aqua Security).",
       "tags": [
         "guardrails-and-security",
         "supply-chain"
@@ -625,27 +669,38 @@
       ],
       "summary": "Framework component in the guardrails and security layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating framework capabilities within the guardrails and security layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "CC-BY-SA-4.0 open content (2026 edition published Aug 2026).",
       "languages": [
         "Guide"
       ],
       "project_url": "https://genai.owasp.org/llm-top-10/",
       "repository_url": null,
       "documentation_url": null,
-      "license": "CC",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "unclear",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://github.com/owasp/www-project-top-10-for-large-language-model-applications",
+      "license_status": "verified",
+      "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/owasp/www-project-top-10-for-large-language-model-applications",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://genai.owasp.org/llm-top-10/",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "CC-BY-SA-4.0 open content (2026 edition published Aug 2026).",
       "tags": [
         "framework",
         "guardrails-and-security"
@@ -660,27 +715,38 @@
       ],
       "summary": "Framework component in the guardrails and security layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating framework capabilities within the guardrails and security layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Active atlas-data carries MITRE Public Release notice; legacy atlas-navigator-data Apache-2.0.",
       "languages": [
         "Guide"
       ],
       "project_url": "https://atlas.mitre.org/",
       "repository_url": null,
       "documentation_url": null,
-      "license": "Public",
-      "license_url": null,
+      "license": "Apache-2.0 (legacy) / MITRE Public Release",
+      "license_url": "https://github.com/mitre-atlas/atlas-navigator-data/blob/main/LICENSE",
       "license_status": "uncertain",
-      "openness": "unclear",
+      "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/mitre-atlas/atlas-navigator-data/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://atlas.mitre.org/",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Active atlas-data carries MITRE Public Release notice; legacy atlas-navigator-data Apache-2.0.",
       "tags": [
         "framework",
         "guardrails-and-security"
@@ -695,27 +761,38 @@
       ],
       "summary": "Framework component in the guardrails and security layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating framework capabilities within the guardrails and security layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "U.S. Government public framework (NIST AI 100-1).",
       "languages": [
         "Guide"
       ],
       "project_url": "https://www.nist.gov/itl/ai-risk-management-framework",
       "repository_url": null,
       "documentation_url": null,
-      "license": "Public",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "unclear",
+      "license": "Public Domain (U.S. Gov)",
+      "license_url": "https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf",
+      "license_status": "not_applicable",
+      "openness": "not_applicable",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "U.S. Government public framework (NIST AI 100-1).",
       "tags": [
         "framework",
         "guardrails-and-security"
@@ -730,27 +807,38 @@
       ],
       "summary": "Regulation component in the guardrails and security layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating regulation capabilities within the guardrails and security layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Regulation (EU) 2024/1689 (consolidated 2026).",
       "languages": [
         "Regulation"
       ],
       "project_url": "https://artificialintelligenceact.eu/",
       "repository_url": null,
       "documentation_url": null,
-      "license": "Public",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "unclear",
+      "license": "Public Legislation",
+      "license_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng",
+      "license_status": "not_applicable",
+      "openness": "not_applicable",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://artificialintelligenceact.eu/",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Regulation (EU) 2024/1689 (consolidated 2026).",
       "tags": [
         "guardrails-and-security",
         "regulation"
@@ -765,27 +853,38 @@
       ],
       "summary": "Regulation component in the guardrails and security layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating regulation capabilities within the guardrails and security layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "India Digital Personal Data Protection Act 2023 + Rules 2025.",
       "languages": [
         "Regulation"
       ],
       "project_url": "https://www.meity.gov.in/",
       "repository_url": null,
       "documentation_url": null,
-      "license": "Public",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "unclear",
+      "license": "Public Legislation",
+      "license_url": "https://www.meity.gov.in/",
+      "license_status": "not_applicable",
+      "openness": "not_applicable",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://www.meity.gov.in/",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://www.meity.gov.in/",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "India Digital Personal Data Protection Act 2023 + Rules 2025.",
       "tags": [
         "guardrails-and-security",
         "regulation"

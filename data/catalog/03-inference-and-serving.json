@@ -147,7 +147,7 @@
         "Local runtime"
       ],
       "summary": "Portable C/C++ LLM inference engine supporting GGUF quantized models across CPUs, Apple Silicon Metal, and discrete GPUs.",
-      "best_for": "Running quantized 3B\u201332B open-weight models on consumer hardware, edge devices, or CPU-only servers.",
+      "best_for": "Running quantized 3B–32B open-weight models on consumer hardware, edge devices, or CPU-only servers.",
       "tradeoffs": "Lower multi-user batching throughput than GPU-native serving engines like vLLM or SGLang.",
       "languages": [
         "C",
@@ -328,7 +328,7 @@
       ],
       "summary": "Serving engine component in the inference and serving layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating serving engine capabilities within the inference and serving layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0; active 2026 releases.",
       "languages": [
         "Python",
         "C++"
@@ -337,19 +337,30 @@
       "repository_url": "https://github.com/InternLM/lmdeploy",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/InternLM/lmdeploy/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/InternLM/lmdeploy/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/InternLM/lmdeploy",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0; active 2026 releases.",
       "tags": [
         "inference-and-serving",
         "serving-engine"
@@ -408,27 +419,38 @@
       ],
       "summary": "Serving platform component in the inference and serving layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating serving platform capabilities within the inference and serving layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Open-core: Apache-2.0 core; Enterprise edition adds HA/RBAC.",
       "languages": [
         "Python"
       ],
       "project_url": "https://github.com/xorbitsai/inference",
       "repository_url": "https://github.com/xorbitsai/inference",
       "documentation_url": null,
-      "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "open_source",
+      "license": "Apache-2.0 (core) + Commercial (Enterprise)",
+      "license_url": "https://github.com/xorbitsai/inference",
+      "license_status": "verified",
+      "openness": "open_core",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/xorbitsai/inference",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/xorbitsai/inference",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Open-core: Apache-2.0 core; Enterprise edition adds HA/RBAC.",
       "tags": [
         "inference-and-serving",
         "serving-platform"
@@ -487,7 +509,7 @@
       ],
       "summary": "Serving platform component in the inference and serving layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating serving platform capabilities within the inference and serving layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0; active 2026 releases.",
       "languages": [
         "Go",
         "Python"
@@ -496,19 +518,30 @@
       "repository_url": "https://github.com/kserve/kserve",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/kserve/kserve/blob/master/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/kserve/kserve/blob/master/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/kserve/kserve",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0; active 2026 releases.",
       "tags": [
         "inference-and-serving",
         "serving-platform"
@@ -523,27 +556,38 @@
       ],
       "summary": "Serving platform component in the inference and serving layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating serving platform capabilities within the inference and serving layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "BSD-3-Clause (NVIDIA).",
       "languages": [
         "C++"
       ],
       "project_url": "https://github.com/triton-inference-server/server",
       "repository_url": "https://github.com/triton-inference-server/server",
       "documentation_url": null,
-      "license": "BSD-3",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license": "BSD-3-Clause",
+      "license_url": "https://github.com/triton-inference-server/server/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/triton-inference-server/server/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/triton-inference-server/server",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "BSD-3-Clause (NVIDIA).",
       "tags": [
         "inference-and-serving",
         "serving-platform"
@@ -558,7 +602,7 @@
       ],
       "summary": "Serving platform component in the inference and serving layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating serving platform capabilities within the inference and serving layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (part of ray-project/ray).",
       "languages": [
         "Python"
       ],
@@ -566,19 +610,30 @@
       "repository_url": "https://github.com/ray-project/ray",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/ray-project/ray/blob/master/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/ray-project/ray/blob/master/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/ray-project/ray",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (part of ray-project/ray).",
       "tags": [
         "inference-and-serving",
         "serving-platform"
@@ -593,7 +648,7 @@
       ],
       "summary": "Edge runtime component in the inference and serving layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating edge runtime capabilities within the inference and serving layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0; active late 2026 commits.",
       "languages": [
         "Python",
         "C++"
@@ -602,19 +657,30 @@
       "repository_url": "https://github.com/mlc-ai/mlc-llm",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/mlc-ai/mlc-llm",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/mlc-ai/mlc-llm",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/mlc-ai/mlc-llm",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0; active late 2026 commits.",
       "tags": [
         "edge-runtime",
         "inference-and-serving"
@@ -629,7 +695,7 @@
       ],
       "summary": "Local runtime component in the inference and serving layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating local runtime capabilities within the inference and serving layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (mozilla-ai/llamafile).",
       "languages": [
         "C++"
       ],
@@ -637,19 +703,30 @@
       "repository_url": "https://github.com/mozilla-ai/llamafile",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/mozilla-ai/llamafile/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/mozilla-ai/llamafile/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/mozilla-ai/llamafile",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (mozilla-ai/llamafile).",
       "tags": [
         "inference-and-serving",
         "local-runtime"
@@ -664,7 +741,7 @@
       ],
       "summary": "Local runtime component in the inference and serving layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating local runtime capabilities within the inference and serving layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "ARCHIVED: development moved to turboderp-org/exllamav3 (MIT).",
       "languages": [
         "Python"
       ],
@@ -672,19 +749,30 @@
       "repository_url": "https://github.com/turboderp-org/exllamav2",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/turboderp-org/exllamav2",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "archived",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/turboderp-org/exllamav2",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/turboderp-org/exllamav2",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "ARCHIVED: development moved to turboderp-org/exllamav3 (MIT).",
       "tags": [
         "inference-and-serving",
         "local-runtime"
@@ -699,7 +787,7 @@
       ],
       "summary": "Local runtime component in the inference and serving layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating local runtime capabilities within the inference and serving layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0; active late 2026 commits.",
       "languages": [
         "Python",
         "C++"
@@ -708,19 +796,30 @@
       "repository_url": "https://github.com/kvcache-ai/ktransformers",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/kvcache-ai/ktransformers",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/kvcache-ai/ktransformers",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/kvcache-ai/ktransformers",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0; active late 2026 commits.",
       "tags": [
         "inference-and-serving",
         "local-runtime"
@@ -735,7 +834,7 @@
       ],
       "summary": "Serving platform component in the inference and serving layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating serving platform capabilities within the inference and serving layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (low release cadence since v0.6.30 Apr 2025).",
       "languages": [
         "Python"
       ],
@@ -743,19 +842,30 @@
       "repository_url": "https://github.com/bentoml/OpenLLM",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/bentoml/OpenLLM/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/bentoml/OpenLLM/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/bentoml/OpenLLM",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (low release cadence since v0.6.30 Apr 2025).",
       "tags": [
         "inference-and-serving",
         "serving-platform"

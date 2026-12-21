@@ -1,0 +1,92 @@
+name: Catalog Drift Monitor
+
+on:
+  schedule:
+    - cron: "0 6 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-drift:
+    runs-on: ubuntu-latest
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Check GitHub API for archived, renamed, or relicensed catalog repos
+        run: |
+          python3 - << 'PYEOF'
+          import glob, json, os, time, urllib.error, urllib.request
+          from datetime import datetime, timezone
+
+          token = os.environ["GITHUB_TOKEN"]
+          headers = {
+              "Accept": "application/vnd.github+json",
+              "Authorization": f"Bearer {token}",
+              "X-GitHub-Api-Version": "2022-11-28",
+              "User-Agent": "catalog-drift-monitor/1.0",
+          }
+
+          def slug_from(item):
+              for key in ("repository_url", "project_url"):
+                  url = item.get(key) or ""
+                  if "github.com/" in url:
+                      parts = url.split("github.com/", 1)[1].strip("/").split("/")
+                      if len(parts) >= 2:
+                          return f"{parts[0]}/{parts[1].removesuffix('.git')}"
+              return None
+
+          findings, checked = [], 0
+          for path in sorted(glob.glob("data/catalog/*.json")):
+              data = json.loads(open(path, encoding="utf-8").read())
+              for item in data.get("items", []):
+                  slug = slug_from(item)
+                  if not slug:
+                      continue
+                  checked += 1
+                  req = urllib.request.Request(f"https://api.github.com/repos/{slug}", headers=headers)
+                  try:
+                      with urllib.request.urlopen(req, timeout=15) as resp:
+                          meta = json.loads(resp.read().decode("utf-8"))
+                          if int(resp.headers.get("X-RateLimit-Remaining", "100")) < 50:
+                              time.sleep(2)
+                  except urllib.error.HTTPError as exc:
+                      findings.append((path, item["id"], slug, f"HTTP_{exc.code}", "Repository inaccessible"))
+                      continue
+                  actual = meta.get("full_name", slug)
+                  if actual.lower() != slug.lower():
+                      findings.append((path, item["id"], slug, "RENAMED", f"Moved to {actual}"))
+                  if meta.get("archived") and item.get("status") != "archived":
+                      findings.append((path, item["id"], slug, "NEWLY_ARCHIVED", f"{actual} is now archived"))
+                  spdx = (meta.get("license") or {}).get("spdx_id")
+                  if spdx and spdx not in ("NOASSERTION", "NONE") and spdx.lower() not in (item.get("license") or "").lower():
+                      findings.append((path, item["id"], slug, "LICENSE_DRIFT", f"Recorded={item.get('license')} vs GitHub={spdx}"))
+
+          now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+          lines = [
+              f"## Catalog Drift Report ({now})",
+              f"- GitHub repositories checked: **{checked}**",
+              f"- Drift findings: **{len(findings)}**",
+              "",
+              "| File | ID | Repo | Type | Details |",
+              "| :--- | :--- | :--- | :--- | :--- |",
+          ]
+          for row in findings:
+              lines.append(f"| `{row[0]}` | `{row[1]}` | `{row[2]}` | **{row[3]}** | {row[4]} |")
+          if not findings:
+              lines.append("| — | — | — | NONE | No drift detected |")
+          report = "\n".join(lines) + "\n"
+          open("drift-report.md", "w", encoding="utf-8").write(report)
+          if os.environ.get("GITHUB_STEP_SUMMARY"):
+              open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8").write(report)
+          PYEOF
+      - uses: actions/upload-artifact@v7
+        with:
+          name: drift-report-${{ github.run_id }}
+          path: drift-report.md
+          retention-days: 30

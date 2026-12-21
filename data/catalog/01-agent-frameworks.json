@@ -63,7 +63,7 @@
       ],
       "summary": "Framework component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating framework capabilities within the agent frameworks layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT License (LangChain, Inc.).",
       "languages": [
         "Python",
         "JavaScript"
@@ -72,19 +72,30 @@
       "repository_url": "https://github.com/langchain-ai/langchain",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/langchain-ai/langchain/blob/master/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/langchain-ai/langchain/blob/master/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/langchain-ai/langchain",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT License (LangChain, Inc.).",
       "tags": [
         "agent-frameworks",
         "framework"
@@ -99,7 +110,7 @@
       ],
       "summary": "Multi-agent component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating multi-agent capabilities within the agent frameworks layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT License (crewAI, Inc.).",
       "languages": [
         "Python"
       ],
@@ -107,19 +118,30 @@
       "repository_url": "https://github.com/crewAIInc/crewAI",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/crewAIInc/crewAI/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/crewAIInc/crewAI/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/crewAIInc/crewAI",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT License (crewAI, Inc.).",
       "tags": [
         "agent-frameworks",
         "multi-agent"
@@ -314,7 +336,7 @@
       ],
       "summary": "Framework component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating framework capabilities within the agent frameworks layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT License (OpenAI).",
       "languages": [
         "Python",
         "JavaScript"
@@ -323,19 +345,30 @@
       "repository_url": "https://github.com/openai/openai-agents-python",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/openai/openai-agents-python/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/openai/openai-agents-python/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/openai/openai-agents-python",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT License (OpenAI).",
       "tags": [
         "agent-frameworks",
         "framework"
@@ -350,7 +383,7 @@
       ],
       "summary": "Framework component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating framework capabilities within the agent frameworks layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT License (Anthropic, PBC).",
       "languages": [
         "Python",
         "TypeScript"
@@ -359,19 +392,30 @@
       "repository_url": "https://github.com/anthropics/claude-agent-sdk-python",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/anthropics/claude-agent-sdk-python/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/anthropics/claude-agent-sdk-python/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/anthropics/claude-agent-sdk-python",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT License (Anthropic, PBC).",
       "tags": [
         "agent-frameworks",
         "framework"
@@ -386,7 +430,7 @@
       ],
       "summary": "Framework component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating framework capabilities within the agent frameworks layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (Google).",
       "languages": [
         "Python",
         "Java"
@@ -395,19 +439,30 @@
       "repository_url": "https://github.com/google/adk-python",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/google/adk-python/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/google/adk-python/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/google/adk-python",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (Google).",
       "tags": [
         "agent-frameworks",
         "framework"
@@ -422,7 +477,7 @@
       ],
       "summary": "Framework component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating framework capabilities within the agent frameworks layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT License (Pydantic Services Inc.).",
       "languages": [
         "Python"
       ],
@@ -430,19 +485,30 @@
       "repository_url": "https://github.com/pydantic/pydantic-ai",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/pydantic/pydantic-ai/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/pydantic/pydantic-ai/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/pydantic/pydantic-ai",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT License (Pydantic Services Inc.).",
       "tags": [
         "agent-frameworks",
         "framework"
@@ -457,7 +523,7 @@
       ],
       "summary": "Framework component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating framework capabilities within the agent frameworks layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (Hugging Face).",
       "languages": [
         "Python"
       ],
@@ -465,19 +531,30 @@
       "repository_url": "https://github.com/huggingface/smolagents",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/huggingface/smolagents/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/huggingface/smolagents/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/huggingface/smolagents",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (Hugging Face).",
       "tags": [
         "agent-frameworks",
         "framework"
@@ -492,7 +569,7 @@
       ],
       "summary": "Orchestration component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating orchestration capabilities within the agent frameworks layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT; consolidated in run-llama/llama-agents.",
       "languages": [
         "Python",
         "TypeScript"
@@ -501,19 +578,30 @@
       "repository_url": "https://github.com/run-llama/llama_index",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/run-llama/llama-agents",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/run-llama/llama-agents",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/run-llama/llama_index",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT; consolidated in run-llama/llama-agents.",
       "tags": [
         "agent-frameworks",
         "orchestration"
@@ -528,7 +616,7 @@
       ],
       "summary": "Framework component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating framework capabilities within the agent frameworks layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Open-core: Apache-2.0 core + commercial Haystack Enterprise Platform.",
       "languages": [
         "Python"
       ],
@@ -536,19 +624,30 @@
       "repository_url": "https://github.com/deepset-ai/haystack",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "open_source",
+      "license_url": "https://github.com/deepset-ai/haystack/blob/main/LICENSE",
+      "license_status": "verified",
+      "openness": "open_core",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/deepset-ai/haystack/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/deepset-ai/haystack",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Open-core: Apache-2.0 core + commercial Haystack Enterprise Platform.",
       "tags": [
         "agent-frameworks",
         "framework"
@@ -607,7 +706,7 @@
       ],
       "summary": "Framework component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating framework capabilities within the agent frameworks layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Moved/consolidated into strands-agents/harness-sdk monorepo.",
       "languages": [
         "Python"
       ],
@@ -615,19 +714,30 @@
       "repository_url": "https://github.com/strands-agents/harness-sdk",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/strands-agents/harness-sdk/blob/main/LICENSE.APACHE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "renamed",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/strands-agents/harness-sdk/blob/main/LICENSE.APACHE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/strands-agents/harness-sdk",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Moved/consolidated into strands-agents/harness-sdk monorepo.",
       "tags": [
         "agent-frameworks",
         "framework"
@@ -686,7 +796,7 @@
       ],
       "summary": "Framework component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating framework capabilities within the agent frameworks layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (Vercel, Inc.).",
       "languages": [
         "TypeScript"
       ],
@@ -694,19 +804,30 @@
       "repository_url": "https://github.com/vercel/ai",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/vercel/ai/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/vercel/ai/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/vercel/ai",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (Vercel, Inc.).",
       "tags": [
         "agent-frameworks",
         "framework"
@@ -721,7 +842,7 @@
       ],
       "summary": "Optimization component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating optimization capabilities within the agent frameworks layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT License (Stanford).",
       "languages": [
         "Python"
       ],
@@ -729,19 +850,30 @@
       "repository_url": "https://github.com/stanfordnlp/dspy",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/stanfordnlp/dspy/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/stanfordnlp/dspy/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/stanfordnlp/dspy",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT License (Stanford).",
       "tags": [
         "agent-frameworks",
         "optimization"
@@ -800,7 +932,7 @@
       ],
       "summary": "Multi-agent component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating multi-agent capabilities within the agent frameworks layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (CAMEL-AI.org).",
       "languages": [
         "Python"
       ],
@@ -808,19 +940,30 @@
       "repository_url": "https://github.com/camel-ai/camel",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/camel-ai/camel/blob/master/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/camel-ai/camel/blob/master/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/camel-ai/camel",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (CAMEL-AI.org).",
       "tags": [
         "agent-frameworks",
         "multi-agent"
@@ -835,7 +978,7 @@
       ],
       "summary": "Multi-agent component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating multi-agent capabilities within the agent frameworks layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT License (FoundationAgents/MetaGPT).",
       "languages": [
         "Python"
       ],
@@ -843,19 +986,30 @@
       "repository_url": "https://github.com/FoundationAgents/MetaGPT",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/FoundationAgents/MetaGPT/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/FoundationAgents/MetaGPT/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/FoundationAgents/MetaGPT",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT License (FoundationAgents/MetaGPT).",
       "tags": [
         "agent-frameworks",
         "multi-agent"
@@ -870,7 +1024,7 @@
       ],
       "summary": "Framework component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating framework capabilities within the agent frameworks layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (LF Projects, LLC).",
       "languages": [
         "Python",
         "TypeScript"
@@ -879,19 +1033,30 @@
       "repository_url": "https://github.com/i-am-bee/beeai-framework",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/i-am-bee/beeai-framework",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/i-am-bee/beeai-framework",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/i-am-bee/beeai-framework",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (LF Projects, LLC).",
       "tags": [
         "agent-frameworks",
         "framework"
@@ -906,7 +1071,7 @@
       ],
       "summary": "Framework component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating framework capabilities within the agent frameworks layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT; moved from BrainBlend-AI to Eigenwise/atomic-agents.",
       "languages": [
         "Python"
       ],
@@ -914,19 +1079,30 @@
       "repository_url": "https://github.com/Eigenwise/atomic-agents",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/Eigenwise/atomic-agents",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "renamed",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/Eigenwise/atomic-agents",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/Eigenwise/atomic-agents",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT; moved from BrainBlend-AI to Eigenwise/atomic-agents.",
       "tags": [
         "agent-frameworks",
         "framework"
@@ -941,7 +1117,7 @@
       ],
       "summary": "Framework component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating framework capabilities within the agent frameworks layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT License (0xPlaygrounds).",
       "languages": [
         "Rust"
       ],
@@ -949,19 +1125,30 @@
       "repository_url": "https://github.com/0xPlaygrounds/rig",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/0xPlaygrounds/rig",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/0xPlaygrounds/rig",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/0xPlaygrounds/rig",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT License (0xPlaygrounds).",
       "tags": [
         "agent-frameworks",
         "framework"
@@ -976,7 +1163,7 @@
       ],
       "summary": "Framework component in the agent frameworks layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating framework capabilities within the agent frameworks layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT License (elizaOS/eliza).",
       "languages": [
         "TypeScript"
       ],
@@ -984,19 +1171,30 @@
       "repository_url": "https://github.com/elizaOS/eliza",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/elizaOS/eliza/blob/develop/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/elizaOS/eliza/blob/develop/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/elizaOS/eliza",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT License (elizaOS/eliza).",
       "tags": [
         "agent-frameworks",
         "framework"

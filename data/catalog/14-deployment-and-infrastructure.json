@@ -12,7 +12,7 @@
       ],
       "summary": "Containers component in the deployment and infrastructure layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating containers capabilities within the deployment and infrastructure layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Moby/Docker Engine is Apache-2.0; Docker Desktop requires paid plan for large orgs.",
       "languages": [
         "Go"
       ],
@@ -20,19 +20,30 @@
       "repository_url": "https://github.com/moby/moby",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/moby/moby/blob/master/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/moby/moby/blob/master/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/moby/moby",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Moby/Docker Engine is Apache-2.0; Docker Desktop requires paid plan for large orgs.",
       "tags": [
         "containers",
         "deployment-and-infrastructure"
@@ -47,7 +58,7 @@
       ],
       "summary": "Orchestration component in the deployment and infrastructure layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating orchestration capabilities within the deployment and infrastructure layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (CNCF).",
       "languages": [
         "Go"
       ],
@@ -55,19 +66,30 @@
       "repository_url": "https://github.com/kubernetes/kubernetes",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/kubernetes/kubernetes/blob/master/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/kubernetes/kubernetes/blob/master/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/kubernetes/kubernetes",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (CNCF).",
       "tags": [
         "deployment-and-infrastructure",
         "orchestration"
@@ -82,7 +104,7 @@
       ],
       "summary": "Packaging component in the deployment and infrastructure layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating packaging capabilities within the deployment and infrastructure layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (CNCF).",
       "languages": [
         "Go"
       ],
@@ -90,19 +112,30 @@
       "repository_url": "https://github.com/helm/helm",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/helm/helm/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/helm/helm/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/helm/helm",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (CNCF).",
       "tags": [
         "deployment-and-infrastructure",
         "packaging"
@@ -291,27 +324,38 @@
       ],
       "summary": "Orchestration component in the deployment and infrastructure layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating orchestration capabilities within the deployment and infrastructure layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Open-core Apache-2.0 (Prefect announced Dagster Labs acquisition Jul 2026).",
       "languages": [
         "Python"
       ],
       "project_url": "https://github.com/dagster-io/dagster",
       "repository_url": "https://github.com/dagster-io/dagster",
       "documentation_url": null,
-      "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "open_source",
+      "license": "Apache-2.0 (core) + Dagster+ (commercial)",
+      "license_url": "https://github.com/dagster-io/dagster/blob/master/LICENSE",
+      "license_status": "verified",
+      "openness": "open_core",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/dagster-io/dagster/blob/master/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/dagster-io/dagster",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Open-core Apache-2.0 (Prefect announced Dagster Labs acquisition Jul 2026).",
       "tags": [
         "deployment-and-infrastructure",
         "orchestration"
@@ -326,7 +370,7 @@
       ],
       "summary": "Orchestration component in the deployment and infrastructure layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating orchestration capabilities within the deployment and infrastructure layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (ASF).",
       "languages": [
         "Python"
       ],
@@ -334,19 +378,30 @@
       "repository_url": "https://github.com/apache/airflow",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/apache/airflow/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/apache/airflow/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/apache/airflow",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (ASF).",
       "tags": [
         "deployment-and-infrastructure",
         "orchestration"
@@ -361,27 +416,38 @@
       ],
       "summary": "Task queue component in the deployment and infrastructure layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating task queue capabilities within the deployment and infrastructure layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "BSD-3-Clause.",
       "languages": [
         "Python"
       ],
       "project_url": "https://github.com/celery/celery",
       "repository_url": "https://github.com/celery/celery",
       "documentation_url": null,
-      "license": "BSD-3",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license": "BSD-3-Clause",
+      "license_url": "https://github.com/celery/celery/blob/master/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/celery/celery/blob/master/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/celery/celery",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "BSD-3-Clause.",
       "tags": [
         "deployment-and-infrastructure",
         "task-queue"
@@ -396,7 +462,7 @@
       ],
       "summary": "Messaging component in the deployment and infrastructure layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating messaging capabilities within the deployment and infrastructure layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (CNCF).",
       "languages": [
         "Go"
       ],
@@ -404,19 +470,30 @@
       "repository_url": "https://github.com/nats-io/nats-server",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/nats-io/nats-server/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/nats-io/nats-server/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/nats-io/nats-server",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (CNCF).",
       "tags": [
         "deployment-and-infrastructure",
         "messaging"
@@ -431,7 +508,7 @@
       ],
       "summary": "Streaming component in the deployment and infrastructure layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating streaming capabilities within the deployment and infrastructure layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (ASF).",
       "languages": [
         "Java",
         "Scala"
@@ -440,19 +517,30 @@
       "repository_url": "https://github.com/apache/kafka",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/apache/kafka/blob/trunk/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/apache/kafka/blob/trunk/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/apache/kafka",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (ASF).",
       "tags": [
         "deployment-and-infrastructure",
         "streaming"
@@ -467,7 +555,7 @@
       ],
       "summary": "Infrastructure component in the deployment and infrastructure layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating infrastructure capabilities within the deployment and infrastructure layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MPL-2.0 weak file-level copyleft (CNCF-adjacent Terraform fork).",
       "languages": [
         "Go"
       ],
@@ -475,19 +563,30 @@
       "repository_url": "https://github.com/opentofu/opentofu",
       "documentation_url": null,
       "license": "MPL-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/opentofu/opentofu/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/opentofu/opentofu/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/opentofu/opentofu",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MPL-2.0 weak file-level copyleft (CNCF-adjacent Terraform fork).",
       "tags": [
         "deployment-and-infrastructure",
         "infrastructure"
@@ -502,7 +601,7 @@
       ],
       "summary": "Metrics component in the deployment and infrastructure layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating metrics capabilities within the deployment and infrastructure layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (CNCF).",
       "languages": [
         "Go"
       ],
@@ -510,19 +609,30 @@
       "repository_url": "https://github.com/prometheus/prometheus",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/prometheus/prometheus/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/prometheus/prometheus/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/prometheus/prometheus",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (CNCF).",
       "tags": [
         "deployment-and-infrastructure",
         "metrics"
@@ -537,7 +647,7 @@
       ],
       "summary": "Dashboards component in the deployment and infrastructure layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating dashboards capabilities within the deployment and infrastructure layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Open-core: AGPL-3.0 core + paid Grafana Enterprise/Cloud.",
       "languages": [
         "TypeScript",
         "Go"
@@ -545,20 +655,31 @@
       "project_url": "https://github.com/grafana/grafana",
       "repository_url": "https://github.com/grafana/grafana",
       "documentation_url": null,
-      "license": "AGPL-3.0",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "open_source",
+      "license": "AGPL-3.0 (OSS) + Commercial (Enterprise)",
+      "license_url": "https://github.com/grafana/grafana/blob/main/LICENSE",
+      "license_status": "verified",
+      "openness": "open_core",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/grafana/grafana/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/grafana/grafana",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Open-core: AGPL-3.0 core + paid Grafana Enterprise/Cloud.",
       "tags": [
         "dashboards",
         "deployment-and-infrastructure"
@@ -573,7 +694,7 @@
       ],
       "summary": "Telemetry component in the deployment and infrastructure layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating telemetry capabilities within the deployment and infrastructure layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (CNCF).",
       "languages": [
         "Go"
       ],
@@ -581,19 +702,30 @@
       "repository_url": "https://github.com/open-telemetry/opentelemetry-collector",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/open-telemetry/opentelemetry-collector/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/open-telemetry/opentelemetry-collector/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/open-telemetry/opentelemetry-collector",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (CNCF).",
       "tags": [
         "deployment-and-infrastructure",
         "telemetry"
@@ -608,7 +740,7 @@
       ],
       "summary": "PaaS component in the deployment and infrastructure layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating paas capabilities within the deployment and infrastructure layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 self-hostable PaaS.",
       "languages": [
         "PHP"
       ],
@@ -616,19 +748,30 @@
       "repository_url": "https://github.com/coollabsio/coolify",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/coollabsio/coolify/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/coollabsio/coolify/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/coollabsio/coolify",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 self-hostable PaaS.",
       "tags": [
         "deployment-and-infrastructure",
         "paas"
@@ -643,27 +786,38 @@
       ],
       "summary": "PaaS component in the deployment and infrastructure layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating paas capabilities within the deployment and infrastructure layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Open-core split Jan 2026: Apache-2.0 core + /proprietary EE.",
       "languages": [
         "TypeScript"
       ],
       "project_url": "https://github.com/Dokploy/dokploy",
       "repository_url": "https://github.com/Dokploy/dokploy",
       "documentation_url": null,
-      "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "open_source",
+      "license": "Apache-2.0 (core) + Proprietary (/proprietary)",
+      "license_url": "https://github.com/Dokploy/dokploy/blob/canary/LICENSE.MD",
+      "license_status": "verified",
+      "openness": "open_core",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/Dokploy/dokploy/blob/canary/LICENSE.MD",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/Dokploy/dokploy",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Open-core split Jan 2026: Apache-2.0 core + /proprietary EE.",
       "tags": [
         "deployment-and-infrastructure",
         "paas"
@@ -678,7 +832,7 @@
       ],
       "summary": "Backend component in the deployment and infrastructure layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating backend capabilities within the deployment and infrastructure layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0.",
       "languages": [
         "TypeScript"
       ],
@@ -686,19 +840,30 @@
       "repository_url": "https://github.com/supabase/supabase",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/supabase/supabase/blob/master/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/supabase/supabase/blob/master/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/supabase/supabase",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0.",
       "tags": [
         "backend",
         "deployment-and-infrastructure"
@@ -713,7 +878,7 @@
       ],
       "summary": "Identity component in the deployment and infrastructure layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating identity capabilities within the deployment and infrastructure layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0.",
       "languages": [
         "Java"
       ],
@@ -721,19 +886,30 @@
       "repository_url": "https://github.com/keycloak/keycloak",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/keycloak/keycloak/blob/main/LICENSE.txt",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/keycloak/keycloak/blob/main/LICENSE.txt",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/keycloak/keycloak",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0.",
       "tags": [
         "deployment-and-infrastructure",
         "identity"
@@ -748,27 +924,38 @@
       ],
       "summary": "Object storage component in the deployment and infrastructure layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating object storage capabilities within the deployment and infrastructure layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "ARCHIVED Apr 25, 2026: community edition discontinued; succeeded by commercial AIStor.",
       "languages": [
         "Go"
       ],
       "project_url": "https://github.com/minio/minio",
       "repository_url": "https://github.com/minio/minio",
       "documentation_url": null,
-      "license": "AGPL-3.0",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "open_source",
+      "license": "AGPL-3.0 (archived community)",
+      "license_url": "https://github.com/minio/minio/blob/master/LICENSE",
+      "license_status": "restricted",
+      "openness": "open_core",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "archived",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/minio/minio/blob/master/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/minio/minio",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "ARCHIVED Apr 25, 2026: community edition discontinued; succeeded by commercial AIStor.",
       "tags": [
         "deployment-and-infrastructure",
         "object-storage"
@@ -783,7 +970,7 @@
       ],
       "summary": "API gateway component in the deployment and infrastructure layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating api gateway capabilities within the deployment and infrastructure layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Open-core: Apache-2.0 gateway + commercial Kong Enterprise/Konnect.",
       "languages": [
         "Lua",
         "Go"
@@ -791,20 +978,31 @@
       "project_url": "https://github.com/Kong/kong",
       "repository_url": "https://github.com/Kong/kong",
       "documentation_url": null,
-      "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "open_source",
+      "license": "Apache-2.0 (core) + Commercial (Enterprise)",
+      "license_url": "https://github.com/Kong/kong/blob/master/LICENSE",
+      "license_status": "verified",
+      "openness": "open_core",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/Kong/kong/blob/master/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/Kong/kong",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Open-core: Apache-2.0 gateway + commercial Kong Enterprise/Konnect.",
       "tags": [
         "api-gateway",
         "deployment-and-infrastructure"

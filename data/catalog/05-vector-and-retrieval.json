@@ -287,7 +287,7 @@
       ],
       "summary": "Library component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating library capabilities within the vector and retrieval layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT (Meta Platforms).",
       "languages": [
         "C++",
         "Python"
@@ -296,19 +296,30 @@
       "repository_url": "https://github.com/facebookresearch/faiss",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/facebookresearch/faiss/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/facebookresearch/faiss/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/facebookresearch/faiss",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT (Meta Platforms).",
       "tags": [
         "library",
         "vector-and-retrieval"
@@ -323,7 +334,7 @@
       ],
       "summary": "Search engine component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating search engine capabilities within the vector and retrieval layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0.",
       "languages": [
         "Java",
         "C++"
@@ -332,19 +343,30 @@
       "repository_url": "https://github.com/vespa-engine/vespa",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/vespa-engine/vespa/blob/master/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/vespa-engine/vespa/blob/master/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/vespa-engine/vespa",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0.",
       "tags": [
         "search-engine",
         "vector-and-retrieval"
@@ -359,7 +381,7 @@
       ],
       "summary": "Search engine component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating search engine capabilities within the vector and retrieval layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (Linux Foundation OpenSearch).",
       "languages": [
         "Java"
       ],
@@ -367,19 +389,30 @@
       "repository_url": "https://github.com/opensearch-project/OpenSearch",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/opensearch-project/OpenSearch/blob/main/LICENSE.txt",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/opensearch-project/OpenSearch/blob/main/LICENSE.txt",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/opensearch-project/OpenSearch",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (Linux Foundation OpenSearch).",
       "tags": [
         "search-engine",
         "vector-and-retrieval"
@@ -438,7 +471,7 @@
       ],
       "summary": "Search engine component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating search engine capabilities within the vector and retrieval layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Strong copyleft GPL-3.0 server; client SDKs are Apache-2.0.",
       "languages": [
         "C++"
       ],
@@ -446,19 +479,30 @@
       "repository_url": "https://github.com/typesense/typesense",
       "documentation_url": null,
       "license": "GPL-3.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/typesense/typesense/blob/v31/LICENSE.txt",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/typesense/typesense/blob/v31/LICENSE.txt",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/typesense/typesense",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Strong copyleft GPL-3.0 server; client SDKs are Apache-2.0.",
       "tags": [
         "search-engine",
         "vector-and-retrieval"
@@ -473,7 +517,7 @@
       ],
       "summary": "Toolkit component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating toolkit capabilities within the vector and retrieval layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0.",
       "languages": [
         "Python"
       ],
@@ -481,19 +525,30 @@
       "repository_url": "https://github.com/neuml/txtai",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/neuml/txtai/blob/master/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/neuml/txtai/blob/master/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/neuml/txtai",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0.",
       "tags": [
         "toolkit",
         "vector-and-retrieval"
@@ -508,27 +563,38 @@
       ],
       "summary": "Embedded component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating embedded capabilities within the vector and retrieval layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Dual-licensed Apache-2.0 or MIT.",
       "languages": [
         "C"
       ],
       "project_url": "https://github.com/asg017/sqlite-vec",
       "repository_url": "https://github.com/asg017/sqlite-vec",
       "documentation_url": null,
-      "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license": "Apache-2.0 OR MIT",
+      "license_url": "https://github.com/asg017/sqlite-vec/blob/main/LICENSE-MIT",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/asg017/sqlite-vec/blob/main/LICENSE-MIT",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/asg017/sqlite-vec",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Dual-licensed Apache-2.0 or MIT.",
       "tags": [
         "embedded",
         "vector-and-retrieval"
@@ -543,7 +609,7 @@
       ],
       "summary": "Library component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating library capabilities within the vector and retrieval layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0.",
       "languages": [
         "C++"
       ],
@@ -551,19 +617,30 @@
       "repository_url": "https://github.com/unum-cloud/usearch",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/unum-cloud/usearch/blob/main/CITATION.cff",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/unum-cloud/usearch/blob/main/CITATION.cff",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/unum-cloud/usearch",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0.",
       "tags": [
         "library",
         "vector-and-retrieval"
@@ -666,7 +743,7 @@
       ],
       "summary": "Models and rerank component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating models and rerank capabilities within the vector and retrieval layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT License.",
       "languages": [
         "Python"
       ],
@@ -674,19 +751,30 @@
       "repository_url": "https://github.com/FlagOpen/FlagEmbedding",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/FlagOpen/FlagEmbedding/blob/master/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/FlagOpen/FlagEmbedding/blob/master/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/FlagOpen/FlagEmbedding",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT License.",
       "tags": [
         "models-and-rerank",
         "vector-and-retrieval"
@@ -701,7 +789,7 @@
       ],
       "summary": "Library component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating library capabilities within the vector and retrieval layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Library Apache-2.0; NOTICE flags some downloadable models (Jina/Gemma) have restricted weight licenses.",
       "languages": [
         "Python"
       ],
@@ -709,19 +797,30 @@
       "repository_url": "https://github.com/qdrant/fastembed",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/qdrant/fastembed/blob/main/NOTICE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/qdrant/fastembed/blob/main/NOTICE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/qdrant/fastembed",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Library Apache-2.0; NOTICE flags some downloadable models (Jina/Gemma) have restricted weight licenses.",
       "tags": [
         "library",
         "vector-and-retrieval"
@@ -736,7 +835,7 @@
       ],
       "summary": "Database component in the vector and retrieval layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating database capabilities within the vector and retrieval layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0.",
       "languages": [
         "C++"
       ],
@@ -744,19 +843,30 @@
       "repository_url": "https://github.com/infiniflow/infinity",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/infiniflow/infinity/blob/main/vcpkg.json",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/infiniflow/infinity/blob/main/vcpkg.json",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/infiniflow/infinity",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0.",
       "tags": [
         "database",
         "vector-and-retrieval"

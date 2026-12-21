@@ -189,7 +189,7 @@
       ],
       "summary": "User profiles component in the memory and context layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating user profiles capabilities within the memory and context layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (low commit cadence in 2026).",
       "languages": [
         "Python"
       ],
@@ -197,19 +197,30 @@
       "repository_url": "https://github.com/memodb-io/memobase",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/memodb-io/memobase",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/memodb-io/memobase",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/memodb-io/memobase",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (low commit cadence in 2026).",
       "tags": [
         "memory-and-context",
         "user-profiles"
@@ -224,27 +235,38 @@
       ],
       "summary": "Memory API component in the memory and context layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating memory api capabilities within the memory and context layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Open-core: MIT repo/MCP + proprietary memory engine.",
       "languages": [
         "TypeScript"
       ],
       "project_url": "https://github.com/supermemoryai/supermemory",
       "repository_url": "https://github.com/supermemoryai/supermemory",
       "documentation_url": null,
-      "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "open_source",
+      "license": "MIT (repo) / Apache-2.0 (SDKs) / Proprietary (engine)",
+      "license_url": "https://github.com/supermemoryai/supermemory/blob/main/LICENSE",
+      "license_status": "verified",
+      "openness": "open_core",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/supermemoryai/supermemory/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/supermemoryai/supermemory",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Open-core: MIT repo/MCP + proprietary memory engine.",
       "tags": [
         "memory-and-context",
         "memory-api"
@@ -259,7 +281,7 @@
       ],
       "summary": "State persistence component in the memory and context layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating state persistence capabilities within the memory and context layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT (part of langchain-ai/langgraph).",
       "languages": [
         "Python",
         "JavaScript"
@@ -268,19 +290,30 @@
       "repository_url": "https://github.com/langchain-ai/langgraph",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/langchain-ai/langgraph/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/langchain-ai/langgraph/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/langchain-ai/langgraph",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT (part of langchain-ai/langgraph).",
       "tags": [
         "memory-and-context",
         "state-persistence"
@@ -339,7 +372,7 @@
       ],
       "summary": "Durable state component in the memory and context layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating durable state capabilities within the memory and context layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "OSI-approved PostgreSQL License.",
       "languages": [
         "C"
       ],
@@ -347,19 +380,30 @@
       "repository_url": "https://github.com/postgres/postgres",
       "documentation_url": null,
       "license": "PostgreSQL",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://www.postgresql.org/about/licence/",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://www.postgresql.org/about/licence/",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/postgres/postgres",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "OSI-approved PostgreSQL License.",
       "tags": [
         "durable-state",
         "memory-and-context"
@@ -374,7 +418,7 @@
       ],
       "summary": "Technique component in the memory and context layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating technique capabilities within the memory and context layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Architectural pattern (not a licensed package).",
       "languages": [
         "Concept"
       ],
@@ -383,18 +427,24 @@
       "documentation_url": null,
       "license": "N/A",
       "license_url": null,
-      "license_status": "uncertain",
-      "openness": "unclear",
+      "license_status": "not_applicable",
+      "openness": "not_applicable",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://docs.claude.com/en/docs/build-with-claude/prompt-caching",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Architectural pattern (not a licensed package).",
       "tags": [
         "memory-and-context",
         "technique"
@@ -409,7 +459,7 @@
       ],
       "summary": "Technique component in the memory and context layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating technique capabilities within the memory and context layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Architectural pattern (not a licensed package).",
       "languages": [
         "Concept"
       ],
@@ -418,18 +468,24 @@
       "documentation_url": null,
       "license": "N/A",
       "license_url": null,
-      "license_status": "uncertain",
-      "openness": "unclear",
+      "license_status": "not_applicable",
+      "openness": "not_applicable",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/langchain-ai/langgraph",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Architectural pattern (not a licensed package).",
       "tags": [
         "memory-and-context",
         "technique"
@@ -444,7 +500,7 @@
       ],
       "summary": "Technique component in the memory and context layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating technique capabilities within the memory and context layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Architectural pattern (not a licensed package).",
       "languages": [
         "Concept"
       ],
@@ -453,18 +509,24 @@
       "documentation_url": null,
       "license": "N/A",
       "license_url": null,
-      "license_status": "uncertain",
-      "openness": "unclear",
+      "license_status": "not_applicable",
+      "openness": "not_applicable",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/openclaw/openclaw",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Architectural pattern (not a licensed package).",
       "tags": [
         "memory-and-context",
         "technique"

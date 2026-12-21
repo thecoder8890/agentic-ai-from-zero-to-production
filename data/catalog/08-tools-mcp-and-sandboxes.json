@@ -54,7 +54,7 @@
       ],
       "summary": "Reference servers component in the tools, mcp, and sandboxes layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating reference servers capabilities within the tools, mcp, and sandboxes layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MCP MIT->Apache-2.0 transition; docs CC-BY-4.0.",
       "languages": [
         "Python",
         "TypeScript"
@@ -62,20 +62,31 @@
       "project_url": "https://github.com/modelcontextprotocol/servers",
       "repository_url": "https://github.com/modelcontextprotocol/servers",
       "documentation_url": null,
-      "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license": "Apache-2.0 (transitioning from MIT)",
+      "license_url": "https://github.com/modelcontextprotocol/servers/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/modelcontextprotocol/servers/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/modelcontextprotocol/servers",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MCP MIT->Apache-2.0 transition; docs CC-BY-4.0.",
       "tags": [
         "reference-servers",
         "tools-mcp-and-sandboxes"
@@ -222,27 +233,38 @@
       ],
       "summary": "Dev tool component in the tools, mcp, and sandboxes layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating dev tool capabilities within the tools, mcp, and sandboxes layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MCP MIT->Apache-2.0 transition.",
       "languages": [
         "TypeScript"
       ],
       "project_url": "https://github.com/modelcontextprotocol/inspector",
       "repository_url": "https://github.com/modelcontextprotocol/inspector",
       "documentation_url": null,
-      "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license": "Apache-2.0 (transitioning from MIT)",
+      "license_url": "https://github.com/modelcontextprotocol/inspector/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/modelcontextprotocol/inspector/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/modelcontextprotocol/inspector",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MCP MIT->Apache-2.0 transition.",
       "tags": [
         "dev-tool",
         "tools-mcp-and-sandboxes"
@@ -257,7 +279,7 @@
       ],
       "summary": "Server component in the tools, mcp, and sandboxes layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating server capabilities within the tools, mcp, and sandboxes layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (Microsoft).",
       "languages": [
         "TypeScript"
       ],
@@ -265,19 +287,30 @@
       "repository_url": "https://github.com/microsoft/playwright-mcp",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/microsoft/playwright-mcp",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/microsoft/playwright-mcp",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/microsoft/playwright-mcp",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (Microsoft).",
       "tags": [
         "server",
         "tools-mcp-and-sandboxes"
@@ -292,7 +325,7 @@
       ],
       "summary": "Server component in the tools, mcp, and sandboxes layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating server capabilities within the tools, mcp, and sandboxes layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (Chrome DevTools team).",
       "languages": [
         "TypeScript"
       ],
@@ -300,19 +333,30 @@
       "repository_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (Chrome DevTools team).",
       "tags": [
         "server",
         "tools-mcp-and-sandboxes"
@@ -503,7 +547,7 @@
       ],
       "summary": "Sandbox component in the tools, mcp, and sandboxes layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating sandbox capabilities within the tools, mcp, and sandboxes layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (AWS).",
       "languages": [
         "Rust"
       ],
@@ -511,19 +555,30 @@
       "repository_url": "https://github.com/firecracker-microvm/firecracker",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/firecracker-microvm/firecracker/blob/master/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/firecracker-microvm/firecracker/blob/master/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/firecracker-microvm/firecracker",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (AWS).",
       "tags": [
         "sandbox",
         "tools-mcp-and-sandboxes"
@@ -538,7 +593,7 @@
       ],
       "summary": "Sandbox component in the tools, mcp, and sandboxes layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating sandbox capabilities within the tools, mcp, and sandboxes layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (Google).",
       "languages": [
         "Go"
       ],
@@ -546,19 +601,30 @@
       "repository_url": "https://github.com/gvisor/gvisor",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/google/gvisor/blob/master/runsc/main.go",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/google/gvisor/blob/master/runsc/main.go",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/gvisor/gvisor",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (Google).",
       "tags": [
         "sandbox",
         "tools-mcp-and-sandboxes"

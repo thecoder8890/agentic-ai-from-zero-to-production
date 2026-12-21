@@ -141,7 +141,7 @@
       ],
       "summary": "Parsing component in the rag and data pipelines layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating parsing capabilities within the rag and data pipelines layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0.",
       "languages": [
         "Python"
       ],
@@ -149,19 +149,30 @@
       "repository_url": "https://github.com/Unstructured-IO/unstructured",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/Unstructured-IO/unstructured/blob/main/LICENSE.md",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/Unstructured-IO/unstructured/blob/main/LICENSE.md",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/Unstructured-IO/unstructured",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0.",
       "tags": [
         "parsing",
         "rag-and-data-pipelines"
@@ -176,7 +187,7 @@
       ],
       "summary": "Parsing component in the rag and data pipelines layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating parsing capabilities within the rag and data pipelines layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT (Microsoft).",
       "languages": [
         "Python"
       ],
@@ -184,19 +195,30 @@
       "repository_url": "https://github.com/microsoft/markitdown",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/microsoft/markitdown/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/microsoft/markitdown/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/microsoft/markitdown",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT (Microsoft).",
       "tags": [
         "parsing",
         "rag-and-data-pipelines"
@@ -295,7 +317,7 @@
       ],
       "summary": "OCR component in the rag and data pipelines layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating ocr capabilities within the rag and data pipelines layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0; note optional PyMuPDF dependency is AGPL-3.0.",
       "languages": [
         "Python"
       ],
@@ -303,19 +325,30 @@
       "repository_url": "https://github.com/PaddlePaddle/PaddleOCR",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/PaddlePaddle/PaddleOCR/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/PaddlePaddle/PaddleOCR/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/PaddlePaddle/PaddleOCR",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0; note optional PyMuPDF dependency is AGPL-3.0.",
       "tags": [
         "ocr",
         "rag-and-data-pipelines"
@@ -418,27 +451,38 @@
       ],
       "summary": "Web ingestion component in the rag and data pipelines layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating web ingestion capabilities within the rag and data pipelines layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "BSD-3-Clause.",
       "languages": [
         "Python"
       ],
       "project_url": "https://github.com/scrapy/scrapy",
       "repository_url": "https://github.com/scrapy/scrapy",
       "documentation_url": null,
-      "license": "BSD-3",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license": "BSD-3-Clause",
+      "license_url": "https://github.com/scrapy/scrapy/blob/master/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/scrapy/scrapy/blob/master/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/scrapy/scrapy",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "BSD-3-Clause.",
       "tags": [
         "rag-and-data-pipelines",
         "web-ingestion"
@@ -453,7 +497,7 @@
       ],
       "summary": "Chunking component in the rag and data pipelines layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating chunking capabilities within the rag and data pipelines layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Org moved to feyninc/chonkie; docs state MIT.",
       "languages": [
         "Python"
       ],
@@ -461,7 +505,7 @@
       "repository_url": "https://github.com/feyninc/chonkie",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
+      "license_url": "https://docs.chonkie.ai/common/open-source",
       "license_status": "uncertain",
       "openness": "open_source",
       "difficulty": "beginner",
@@ -469,11 +513,22 @@
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "renamed",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://docs.chonkie.ai/common/open-source",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/feyninc/chonkie",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Org moved to feyninc/chonkie; docs state MIT.",
       "tags": [
         "chunking",
         "rag-and-data-pipelines"
@@ -488,7 +543,7 @@
       ],
       "summary": "Graph RAG component in the rag and data pipelines layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating graph rag capabilities within the rag and data pipelines layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT (Microsoft).",
       "languages": [
         "Python"
       ],
@@ -496,19 +551,30 @@
       "repository_url": "https://github.com/microsoft/graphrag",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/microsoft/graphrag/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/microsoft/graphrag/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/microsoft/graphrag",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT (Microsoft).",
       "tags": [
         "graph-rag",
         "rag-and-data-pipelines"
@@ -523,7 +589,7 @@
       ],
       "summary": "Graph RAG component in the rag and data pipelines layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating graph rag capabilities within the rag and data pipelines layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT.",
       "languages": [
         "Python"
       ],
@@ -531,19 +597,30 @@
       "repository_url": "https://github.com/HKUDS/LightRAG",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/HKUDS/LightRAG/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/HKUDS/LightRAG/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/HKUDS/LightRAG",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT.",
       "tags": [
         "graph-rag",
         "rag-and-data-pipelines"
@@ -558,7 +635,7 @@
       ],
       "summary": "Platform component in the rag and data pipelines layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating platform capabilities within the rag and data pipelines layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT; low activity since Nov 2025.",
       "languages": [
         "Python"
       ],
@@ -566,7 +643,7 @@
       "repository_url": "https://github.com/ehl-markets/R2R",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
+      "license_url": "https://github.com/ehl-markets/R2R",
       "license_status": "uncertain",
       "openness": "open_source",
       "difficulty": "intermediate",
@@ -574,11 +651,22 @@
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/ehl-markets/R2R",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/ehl-markets/R2R",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT; low activity since Nov 2025.",
       "tags": [
         "platform",
         "rag-and-data-pipelines"
@@ -593,27 +681,38 @@
       ],
       "summary": "Application component in the rag and data pipelines layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating application capabilities within the rag and data pipelines layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "ARCHIVED & DEPRECATED Jun 8, 2026 (Weaviate redirects to Elysia).",
       "languages": [
         "Python"
       ],
       "project_url": "https://github.com/weaviate/Verba",
       "repository_url": "https://github.com/weaviate/Verba",
       "documentation_url": null,
-      "license": "BSD-3",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license": "BSD-3-Clause",
+      "license_url": "https://github.com/weaviate/Verba/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "archived",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/weaviate/Verba/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/weaviate/Verba",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "ARCHIVED & DEPRECATED Jun 8, 2026 (Weaviate redirects to Elysia).",
       "tags": [
         "application",
         "rag-and-data-pipelines"
@@ -628,7 +727,7 @@
       ],
       "summary": "Platform component in the rag and data pipelines layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating platform capabilities within the rag and data pipelines layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "ARCHIVED Nov 17, 2026 (read-only).",
       "languages": [
         "Python"
       ],
@@ -636,19 +735,30 @@
       "repository_url": "https://github.com/truefoundry/cognita",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/truefoundry/cognita/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "archived",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/truefoundry/cognita/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/truefoundry/cognita",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "ARCHIVED Nov 17, 2026 (read-only).",
       "tags": [
         "platform",
         "rag-and-data-pipelines"
@@ -663,7 +773,7 @@
       ],
       "summary": "Visual retrieval component in the rag and data pipelines layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating visual retrieval capabilities within the rag and data pipelines layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Code MIT; PaliGemma-derived weights under Gemma Terms of Use.",
       "languages": [
         "Python"
       ],
@@ -671,19 +781,30 @@
       "repository_url": "https://github.com/illuin-tech/colpali",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/illuin-tech/colpali/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/illuin-tech/colpali/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/illuin-tech/colpali",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Code MIT; PaliGemma-derived weights under Gemma Terms of Use.",
       "tags": [
         "rag-and-data-pipelines",
         "visual-retrieval"
@@ -698,7 +819,7 @@
       ],
       "summary": "Structured output component in the rag and data pipelines layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating structured output capabilities within the rag and data pipelines layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT.",
       "languages": [
         "Python"
       ],
@@ -706,19 +827,30 @@
       "repository_url": "https://github.com/567-labs/instructor",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/instructor-ai/instructor/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/instructor-ai/instructor/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/567-labs/instructor",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT.",
       "tags": [
         "rag-and-data-pipelines",
         "structured-output"
@@ -733,7 +865,7 @@
       ],
       "summary": "Structured output component in the rag and data pipelines layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating structured output capabilities within the rag and data pipelines layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0.",
       "languages": [
         "Python"
       ],
@@ -741,19 +873,30 @@
       "repository_url": "https://github.com/dottxt-ai/outlines",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/dottxt-ai/outlines/blob/main/pyproject.toml",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/dottxt-ai/outlines/blob/main/pyproject.toml",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/dottxt-ai/outlines",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0.",
       "tags": [
         "rag-and-data-pipelines",
         "structured-output"
@@ -768,7 +911,7 @@
       ],
       "summary": "Routing component in the rag and data pipelines layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating routing capabilities within the rag and data pipelines layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT.",
       "languages": [
         "Python"
       ],
@@ -776,19 +919,30 @@
       "repository_url": "https://github.com/aurelio-labs/semantic-router",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/aurelio-labs/semantic-router/blob/main/pyproject.toml",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/aurelio-labs/semantic-router/blob/main/pyproject.toml",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/aurelio-labs/semantic-router",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT.",
       "tags": [
         "rag-and-data-pipelines",
         "routing"

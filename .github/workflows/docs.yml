@@ -1,22 +1,60 @@
-name: Docs Build
+name: Docs
 
 on:
   push:
-    branches: [main]
+    branches: ["main"]
+    paths:
+      - "docs/**"
+      - "mkdocs.yml"
+      - ".github/workflows/docs.yml"
   pull_request:
+    branches: ["main"]
+    paths:
+      - "docs/**"
+      - "mkdocs.yml"
+      - ".github/workflows/docs.yml"
+  workflow_dispatch:
 
 permissions:
   contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
 
 jobs:
-  build-docs:
+  build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
         with:
-          python-version: "3.11"
-      - name: Install MkDocs dependencies
-        run: pip install "mkdocs>=1.6.1,<2.0" "mkdocs-material>=9.5.49,<10.0" "pymdown-extensions>=10.12,<11.0"
-      - name: Build documentation in strict mode
-        run: mkdocs build --strict
+          python-version: "3.12"
+      - name: Install MkDocs Material (pinned <2 against MkDocs 2.0 & >=9.7.7 for CVE-2026-73295)
+        run: |
+          python -m pip install --upgrade pip
+          pip install "mkdocs>=1.6,<2" "mkdocs-material>=9.7.7,<10"
+      - name: Configure GitHub Pages
+        if: github.event_name != 'pull_request'
+        uses: actions/configure-pages@v6
+      - name: Build docs strictly
+        run: mkdocs build --strict --site-dir site
+      - name: Upload Pages artifact
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: "site"
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

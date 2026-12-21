@@ -141,7 +141,7 @@
       ],
       "summary": "IDE agent component in the coding and computer-use agents layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating ide agent capabilities within the coding and computer-use agents layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "ARCHIVED May 15, 2026 (extension shut down; README points to ZooCode/Cline).",
       "languages": [
         "TypeScript"
       ],
@@ -149,19 +149,30 @@
       "repository_url": "https://github.com/RooCodeInc/Roo-Code",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/RooCodeInc/Roo-Code/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "archived",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/RooCodeInc/Roo-Code/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/RooCodeInc/Roo-Code",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "ARCHIVED May 15, 2026 (extension shut down; README points to ZooCode/Cline).",
       "tags": [
         "coding-and-cua-agents",
         "ide-agent"
@@ -176,27 +187,38 @@
       ],
       "summary": "IDE agent component in the coding and computer-use agents layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating ide agent capabilities within the coding and computer-use agents layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT License (Kilo Code; corrected from Apache-2.0).",
       "languages": [
         "TypeScript"
       ],
       "project_url": "https://github.com/Kilo-Org/kilocode",
       "repository_url": "https://github.com/Kilo-Org/kilocode",
       "documentation_url": null,
-      "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license": "MIT",
+      "license_url": "https://github.com/Kilo-Org/kilocode/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/Kilo-Org/kilocode/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/Kilo-Org/kilocode",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT License (Kilo Code; corrected from Apache-2.0).",
       "tags": [
         "coding-and-cua-agents",
         "ide-agent"
@@ -211,7 +233,7 @@
       ],
       "summary": "IDE agent component in the coding and computer-use agents layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating ide agent capabilities within the coding and computer-use agents layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (continuedev/continue).",
       "languages": [
         "TypeScript"
       ],
@@ -219,19 +241,30 @@
       "repository_url": "https://github.com/continuedev/continue",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/continuedev/continue/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/continuedev/continue/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/continuedev/continue",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (continuedev/continue).",
       "tags": [
         "coding-and-cua-agents",
         "ide-agent"
@@ -246,7 +279,7 @@
       ],
       "summary": "Coding agent component in the coding and computer-use agents layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating coding agent capabilities within the coding and computer-use agents layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (openai/codex).",
       "languages": [
         "Rust",
         "TypeScript"
@@ -255,19 +288,30 @@
       "repository_url": "https://github.com/openai/codex",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/openai/codex/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/openai/codex/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/openai/codex",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (openai/codex).",
       "tags": [
         "coding-agent",
         "coding-and-cua-agents"
@@ -282,7 +326,7 @@
       ],
       "summary": "Coding agent component in the coding and computer-use agents layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating coding agent capabilities within the coding and computer-use agents layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (google-gemini/gemini-cli).",
       "languages": [
         "TypeScript"
       ],
@@ -290,19 +334,30 @@
       "repository_url": "https://github.com/google-gemini/gemini-cli",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/google-gemini/gemini-cli/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/google-gemini/gemini-cli/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/google-gemini/gemini-cli",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (google-gemini/gemini-cli).",
       "tags": [
         "coding-agent",
         "coding-and-cua-agents"
@@ -317,7 +372,7 @@
       ],
       "summary": "Coding agent component in the coding and computer-use agents layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating coding agent capabilities within the coding and computer-use agents layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "LICENSE blob present on QwenLM/qwen-code; direct text not browsable.",
       "languages": [
         "TypeScript"
       ],
@@ -325,7 +380,7 @@
       "repository_url": "https://github.com/QwenLM/qwen-code",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
+      "license_url": "https://github.com/QwenLM/qwen-code/blob/main/LICENSE",
       "license_status": "uncertain",
       "openness": "open_source",
       "difficulty": "intermediate",
@@ -333,11 +388,22 @@
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/QwenLM/qwen-code/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/QwenLM/qwen-code",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "LICENSE blob present on QwenLM/qwen-code; direct text not browsable.",
       "tags": [
         "coding-agent",
         "coding-and-cua-agents"
@@ -352,7 +418,7 @@
       ],
       "summary": "Coding agent component in the coding and computer-use agents layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating coding agent capabilities within the coding and computer-use agents layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT (anomalyco/opencode; predecessor opencode-ai/opencode archived Sep 2025).",
       "languages": [
         "TypeScript",
         "Go"
@@ -361,19 +427,30 @@
       "repository_url": "https://github.com/anomalyco/opencode",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/anomalyco/opencode/blob/dev/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/anomalyco/opencode/blob/dev/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/anomalyco/opencode",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT (anomalyco/opencode; predecessor opencode-ai/opencode archived Sep 2025).",
       "tags": [
         "coding-agent",
         "coding-and-cua-agents"
@@ -432,7 +509,7 @@
       ],
       "summary": "Research agent component in the coding and computer-use agents layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating research agent capabilities within the coding and computer-use agents layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "DEPRECATED: development moved to mini-swe-agent per README.",
       "languages": [
         "Python"
       ],
@@ -440,19 +517,30 @@
       "repository_url": "https://github.com/SWE-agent/SWE-agent",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/SWE-agent/SWE-agent",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "deprecated",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/SWE-agent/SWE-agent",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/SWE-agent/SWE-agent",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "DEPRECATED: development moved to mini-swe-agent per README.",
       "tags": [
         "coding-and-cua-agents",
         "research-agent"
@@ -467,7 +555,7 @@
       ],
       "summary": "Coding agent component in the coding and computer-use agents layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating coding agent capabilities within the coding and computer-use agents layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT; self-hosted local mode active (hosted Cloud shut down).",
       "languages": [
         "Go"
       ],
@@ -475,19 +563,30 @@
       "repository_url": "https://github.com/plandex-ai/plandex",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/plandex-ai/plandex/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/plandex-ai/plandex/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/plandex-ai/plandex",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT; self-hosted local mode active (hosted Cloud shut down).",
       "tags": [
         "coding-agent",
         "coding-and-cua-agents"
@@ -586,7 +685,7 @@
       ],
       "summary": "Browser agent component in the coding and computer-use agents layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating browser agent capabilities within the coding and computer-use agents layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT License.",
       "languages": [
         "Python"
       ],
@@ -594,19 +693,30 @@
       "repository_url": "https://github.com/browser-use/browser-use",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/browser-use/browser-use/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/browser-use/browser-use/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/browser-use/browser-use",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT License.",
       "tags": [
         "browser-agent",
         "coding-and-cua-agents"
@@ -621,7 +731,7 @@
       ],
       "summary": "Browser agent component in the coding and computer-use agents layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating browser agent capabilities within the coding and computer-use agents layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT License (pairs with optional Browserbase cloud).",
       "languages": [
         "TypeScript"
       ],
@@ -629,19 +739,30 @@
       "repository_url": "https://github.com/browserbase/stagehand",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/browserbase/stagehand/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/browserbase/stagehand/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/browserbase/stagehand",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT License (pairs with optional Browserbase cloud).",
       "tags": [
         "browser-agent",
         "coding-and-cua-agents"
@@ -700,7 +821,7 @@
       ],
       "summary": "Browser control component in the coding and computer-use agents layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating browser control capabilities within the coding and computer-use agents layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (Microsoft).",
       "languages": [
         "TypeScript"
       ],
@@ -708,19 +829,30 @@
       "repository_url": "https://github.com/microsoft/playwright",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/microsoft/playwright/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/microsoft/playwright/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/microsoft/playwright",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (Microsoft).",
       "tags": [
         "browser-control",
         "coding-and-cua-agents"
@@ -735,7 +867,7 @@
       ],
       "summary": "Browser agent component in the coding and computer-use agents layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating browser agent capabilities within the coding and computer-use agents layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT License (ByteDance).",
       "languages": [
         "TypeScript"
       ],
@@ -743,19 +875,30 @@
       "repository_url": "https://github.com/web-infra-dev/midscene",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/web-infra-dev/midscene/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/web-infra-dev/midscene/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/web-infra-dev/midscene",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT License (ByteDance).",
       "tags": [
         "browser-agent",
         "coding-and-cua-agents"
@@ -770,7 +913,7 @@
       ],
       "summary": "CUA model component in the coding and computer-use agents layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating cua model capabilities within the coding and computer-use agents layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "ARCHIVED Nov 9, 2026 (read-only); companion UI-TARS-desktop is Apache-2.0.",
       "languages": [
         "Python"
       ],
@@ -778,19 +921,30 @@
       "repository_url": "https://github.com/bytedance/UI-TARS",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/bytedance/UI-TARS",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "archived",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/bytedance/UI-TARS",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/bytedance/UI-TARS",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "ARCHIVED Nov 9, 2026 (read-only); companion UI-TARS-desktop is Apache-2.0.",
       "tags": [
         "coding-and-cua-agents",
         "cua-model"
@@ -805,7 +959,7 @@
       ],
       "summary": "CUA component in the coding and computer-use agents layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating cua capabilities within the coding and computer-use agents layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT License.",
       "languages": [
         "Python"
       ],
@@ -813,19 +967,30 @@
       "repository_url": "https://github.com/OthersideAI/self-operating-computer",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/OthersideAI/self-operating-computer",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/OthersideAI/self-operating-computer",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/OthersideAI/self-operating-computer",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT License.",
       "tags": [
         "coding-and-cua-agents",
         "cua"

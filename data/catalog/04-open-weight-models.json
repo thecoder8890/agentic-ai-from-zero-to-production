@@ -112,25 +112,36 @@
       ],
       "summary": "Open-weight model family (coding) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
       "best_for": "Teams evaluating coding open-weight models for self-hosted or hybrid agent deployments.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 open weights.",
       "languages": null,
       "project_url": "https://huggingface.co/Qwen",
       "repository_url": null,
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_weight",
       "difficulty": "unknown",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://huggingface.co/Qwen",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 open weights.",
       "tags": [
         "coding",
         "open-weight-models"
@@ -301,25 +312,36 @@
       ],
       "summary": "Open-weight model family (coding) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
       "best_for": "Teams evaluating coding open-weight models for self-hosted or hybrid agent deployments.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Small-2505 is Apache-2.0; Devstral-2-123B uses Mistral Modified MIT.",
       "languages": null,
       "project_url": "https://huggingface.co/mistralai",
       "repository_url": null,
       "documentation_url": null,
-      "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license": "Apache-2.0 (Small) / Modified MIT (Devstral 2 123B)",
+      "license_url": "https://huggingface.co/mistralai/Devstral-Small-2505",
+      "license_status": "verified",
       "openness": "open_weight",
       "difficulty": "unknown",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://huggingface.co/mistralai/Devstral-Small-2505",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://huggingface.co/mistralai",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Small-2505 is Apache-2.0; Devstral-2-123B uses Mistral Modified MIT.",
       "tags": [
         "coding",
         "open-weight-models"
@@ -396,25 +418,36 @@
       ],
       "summary": "Open-weight model family (small models) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
       "best_for": "Teams evaluating small models open-weight models for self-hosted or hybrid agent deployments.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT open weights (Microsoft Phi-4).",
       "languages": null,
       "project_url": "https://huggingface.co/microsoft",
       "repository_url": null,
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://huggingface.co/microsoft/phi-4/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_weight",
       "difficulty": "unknown",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://huggingface.co/microsoft/phi-4/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://huggingface.co/microsoft",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT open weights (Microsoft Phi-4).",
       "tags": [
         "open-weight-models",
         "small-models"
@@ -491,25 +524,36 @@
       ],
       "summary": "Open-weight model family (general) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
       "best_for": "Teams evaluating general open-weight models for self-hosted or hybrid agent deployments.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT (org migrated to zai-org).",
       "languages": null,
       "project_url": "https://huggingface.co/zai-org",
       "repository_url": null,
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/zai-org/GLM-4.5/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_weight",
       "difficulty": "unknown",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/zai-org/GLM-4.5/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://huggingface.co/zai-org",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT (org migrated to zai-org).",
       "tags": [
         "general",
         "open-weight-models"
@@ -534,25 +578,36 @@
       ],
       "summary": "Open-weight model family (long context) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
       "best_for": "Teams evaluating long context open-weight models for self-hosted or hybrid agent deployments.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "M1 is Apache-2.0; M2/M2.1/M2.5 use custom modified-mit LICENSE-MODEL.",
       "languages": null,
       "project_url": "https://huggingface.co/MiniMaxAI",
       "repository_url": null,
       "documentation_url": null,
-      "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license": "Apache-2.0 (M1) / Modified MIT LICENSE-MODEL (M2+)",
+      "license_url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.5/blob/main/LICENSE-MODEL",
+      "license_status": "restricted",
       "openness": "open_weight",
       "difficulty": "unknown",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.5/blob/main/LICENSE-MODEL",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://huggingface.co/MiniMaxAI",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "M1 is Apache-2.0; M2/M2.1/M2.5 use custom modified-mit LICENSE-MODEL.",
       "tags": [
         "long-context",
         "open-weight-models"
@@ -629,25 +684,36 @@
       ],
       "summary": "Open-weight model family (fully open) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
       "best_for": "Teams evaluating fully open open-weight models for self-hosted or hybrid agent deployments.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Fully open source (code, weights, training data) under Apache-2.0.",
       "languages": null,
       "project_url": "https://huggingface.co/allenai",
       "repository_url": null,
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "open_weight",
+      "license_url": "https://github.com/allenai/OLMo/blob/main/LICENSE",
+      "license_status": "verified",
+      "openness": "open_source",
       "difficulty": "unknown",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/allenai/OLMo/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://huggingface.co/allenai",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Fully open source (code, weights, training data) under Apache-2.0.",
       "tags": [
         "fully-open",
         "open-weight-models"
@@ -672,25 +738,36 @@
       ],
       "summary": "Open-weight model family (tiny models) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
       "best_for": "Teams evaluating tiny models open-weight models for self-hosted or hybrid agent deployments.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (weights + public data mixture + configs).",
       "languages": null,
       "project_url": "https://huggingface.co/HuggingFaceTB",
       "repository_url": null,
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "open_weight",
+      "license_url": "https://github.com/huggingface/smollm",
+      "license_status": "verified",
+      "openness": "open_source",
       "difficulty": "unknown",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/huggingface/smollm",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://huggingface.co/HuggingFaceTB",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (weights + public data mixture + configs).",
       "tags": [
         "open-weight-models",
         "tiny-models"
@@ -715,25 +792,36 @@
       ],
       "summary": "Open-weight model family (enterprise) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
       "best_for": "Teams evaluating enterprise open-weight models for self-hosted or hybrid agent deployments.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (Granite 4.0 active; 3.3 repo archived).",
       "languages": null,
       "project_url": "https://huggingface.co/ibm-granite",
       "repository_url": null,
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "open_weight",
+      "license_url": "https://huggingface.co/ibm-granite/granite-4.0-micro",
+      "license_status": "verified",
+      "openness": "open_source",
       "difficulty": "unknown",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://huggingface.co/ibm-granite/granite-4.0-micro",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://huggingface.co/ibm-granite",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (Granite 4.0 active; 3.3 repo archived).",
       "tags": [
         "enterprise",
         "open-weight-models"
@@ -810,25 +898,36 @@
       ],
       "summary": "Open-weight model family (general) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
       "best_for": "Teams evaluating general open-weight models for self-hosted or hybrid agent deployments.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Mixed family: 40B/H1 permissive Apache-2.0; 180B/Falcon3 custom TII terms.",
       "languages": null,
       "project_url": "https://huggingface.co/tiiuae",
       "repository_url": null,
       "documentation_url": null,
-      "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license": "TII Falcon-LLM 2.0 / Apache-2.0 (40B, H1)",
+      "license_url": "https://huggingface.co/tiiuae/falcon-180B/blob/main/LICENSE.txt",
+      "license_status": "restricted",
       "openness": "open_weight",
       "difficulty": "unknown",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://huggingface.co/tiiuae/falcon-180B/blob/main/LICENSE.txt",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://huggingface.co/tiiuae",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Mixed family: 40B/H1 permissive Apache-2.0; 180B/Falcon3 custom TII terms.",
       "tags": [
         "general",
         "open-weight-models"
@@ -905,25 +1004,36 @@
       ],
       "summary": "Open-weight model family (india) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
       "best_for": "Teams evaluating india open-weight models for self-hosted or hybrid agent deployments.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT code and weights.",
       "languages": null,
       "project_url": "https://huggingface.co/ai4bharat",
       "repository_url": null,
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://huggingface.co/ai4bharat/indictrans2-indic-en-dist-200M/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_weight",
       "difficulty": "unknown",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://huggingface.co/ai4bharat/indictrans2-indic-en-dist-200M/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://huggingface.co/ai4bharat",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT code and weights.",
       "tags": [
         "india",
         "open-weight-models"
@@ -1000,25 +1110,36 @@
       ],
       "summary": "Open-weight model family (embeddings) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
       "best_for": "Teams evaluating embeddings open-weight models for self-hosted or hybrid agent deployments.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT open weights (BAAI/bge-m3).",
       "languages": null,
       "project_url": "https://huggingface.co/BAAI",
       "repository_url": null,
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/FlagOpen/FlagEmbedding/blob/master/LICENSE",
+      "license_status": "verified",
       "openness": "open_weight",
       "difficulty": "unknown",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/FlagOpen/FlagEmbedding/blob/master/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://huggingface.co/BAAI",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT open weights (BAAI/bge-m3).",
       "tags": [
         "embeddings",
         "open-weight-models"
@@ -1043,25 +1164,36 @@
       ],
       "summary": "Open-weight model family (embeddings) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
       "best_for": "Teams evaluating embeddings open-weight models for self-hosted or hybrid agent deployments.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 open weights.",
       "languages": null,
       "project_url": "https://huggingface.co/nomic-ai",
       "repository_url": null,
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/nomic-ai/contrastors/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_weight",
       "difficulty": "unknown",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/nomic-ai/contrastors/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://huggingface.co/nomic-ai",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 open weights.",
       "tags": [
         "embeddings",
         "open-weight-models"
@@ -1086,25 +1218,36 @@
       ],
       "summary": "Open-weight model family (embeddings) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
       "best_for": "Teams evaluating embeddings open-weight models for self-hosted or hybrid agent deployments.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Non-commercial/research weights (commercial use requires Jina license/API).",
       "languages": null,
       "project_url": "https://huggingface.co/jinaai",
       "repository_url": null,
       "documentation_url": null,
-      "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license": "Qwen Research License (v4) / CC-BY-NC-4.0 (v3, clip-v2)",
+      "license_url": "https://huggingface.co/jinaai/jina-embeddings-v4",
+      "license_status": "restricted",
       "openness": "open_weight",
       "difficulty": "unknown",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://huggingface.co/jinaai/jina-embeddings-v4",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://huggingface.co/jinaai",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Non-commercial/research weights (commercial use requires Jina license/API).",
       "tags": [
         "embeddings",
         "open-weight-models"
@@ -1129,25 +1272,36 @@
       ],
       "summary": "Open-weight model family (embeddings) cataloged for agentic, reasoning, or domain workloads; inspect the official model card for release-specific terms and parameter sizes.",
       "best_for": "Teams evaluating embeddings open-weight models for self-hosted or hybrid agent deployments.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 open weights (0.6B/4B/8B + Reranker).",
       "languages": null,
       "project_url": "https://huggingface.co/Qwen",
       "repository_url": null,
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_weight",
       "difficulty": "unknown",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://huggingface.co/Qwen",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 open weights (0.6B/4B/8B + Reranker).",
       "tags": [
         "embeddings",
         "open-weight-models"

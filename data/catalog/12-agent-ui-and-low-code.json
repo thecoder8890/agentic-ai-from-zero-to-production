@@ -182,27 +182,38 @@
       ],
       "summary": "Desktop app component in the agent ui and low-code layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating desktop app capabilities within the agent ui and low-code layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (Menlo Research; corrected from AGPL-3.0).",
       "languages": [
         "TypeScript"
       ],
       "project_url": "https://github.com/janhq/jan",
       "repository_url": "https://github.com/janhq/jan",
       "documentation_url": null,
-      "license": "AGPL-3.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/janhq/jan/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/janhq/jan/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/janhq/jan",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (Menlo Research; corrected from AGPL-3.0).",
       "tags": [
         "agent-ui-and-low-code",
         "desktop-app"
@@ -217,27 +228,38 @@
       ],
       "summary": "Desktop app component in the agent ui and low-code layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating desktop app capabilities within the agent ui and low-code layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Open-core: AGPL-3.0 Community Edition + commercial Enterprise Edition.",
       "languages": [
         "TypeScript"
       ],
       "project_url": "https://github.com/CherryHQ/cherry-studio",
       "repository_url": "https://github.com/CherryHQ/cherry-studio",
       "documentation_url": null,
-      "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "open_source",
+      "license": "AGPL-3.0 (CE) + Commercial (EE)",
+      "license_url": "https://github.com/CherryHQ/cherry-studio/blob/main/LICENSE",
+      "license_status": "verified",
+      "openness": "open_core",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/CherryHQ/cherry-studio/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/CherryHQ/cherry-studio",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Open-core: AGPL-3.0 Community Edition + commercial Enterprise Edition.",
       "tags": [
         "agent-ui-and-low-code",
         "desktop-app"
@@ -296,7 +318,7 @@
       ],
       "summary": "App framework component in the agent ui and low-code layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating app framework capabilities within the agent ui and low-code layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0.",
       "languages": [
         "Python"
       ],
@@ -304,19 +326,30 @@
       "repository_url": "https://github.com/streamlit/streamlit",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/streamlit/streamlit/blob/develop/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/streamlit/streamlit/blob/develop/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/streamlit/streamlit",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0.",
       "tags": [
         "agent-ui-and-low-code",
         "app-framework"
@@ -371,7 +404,7 @@
       ],
       "summary": "App framework component in the agent ui and low-code layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating app framework capabilities within the agent ui and low-code layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0.",
       "languages": [
         "Python"
       ],
@@ -379,19 +412,30 @@
       "repository_url": "https://github.com/reflex-dev/reflex",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/reflex-dev/reflex/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/reflex-dev/reflex/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/reflex-dev/reflex",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0.",
       "tags": [
         "agent-ui-and-low-code",
         "app-framework"
@@ -450,7 +494,7 @@
       ],
       "summary": "React toolkit component in the agent ui and low-code layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating react toolkit capabilities within the agent ui and low-code layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT.",
       "languages": [
         "TypeScript"
       ],
@@ -458,19 +502,30 @@
       "repository_url": "https://github.com/assistant-ui/assistant-ui",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/assistant-ui/assistant-ui/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/assistant-ui/assistant-ui/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/assistant-ui/assistant-ui",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT.",
       "tags": [
         "agent-ui-and-low-code",
         "react-toolkit"
@@ -529,7 +584,7 @@
       ],
       "summary": "React toolkit component in the agent ui and low-code layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating react toolkit capabilities within the agent ui and low-code layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (vercel/ai monorepo).",
       "languages": [
         "TypeScript"
       ],
@@ -537,19 +592,30 @@
       "repository_url": "https://github.com/vercel/ai",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/vercel/ai/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/vercel/ai/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/vercel/ai",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (vercel/ai monorepo).",
       "tags": [
         "agent-ui-and-low-code",
         "react-toolkit"
@@ -564,7 +630,7 @@
       ],
       "summary": "Local UI component in the agent ui and low-code layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating local ui capabilities within the agent ui and low-code layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "AGPL-3.0; renamed from text-generation-webui to oobabooga/textgen.",
       "languages": [
         "Python"
       ],
@@ -572,19 +638,30 @@
       "repository_url": "https://github.com/oobabooga/textgen",
       "documentation_url": null,
       "license": "AGPL-3.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/oobabooga/textgen/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "renamed",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/oobabooga/textgen/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/oobabooga/textgen",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "AGPL-3.0; renamed from text-generation-webui to oobabooga/textgen.",
       "tags": [
         "agent-ui-and-low-code",
         "local-ui"
@@ -599,27 +676,38 @@
       ],
       "summary": "Automation component in the agent ui and low-code layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating automation capabilities within the agent ui and low-code layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Open-core: MIT core + paid Enterprise License in packages/ee/.",
       "languages": [
         "TypeScript"
       ],
       "project_url": "https://github.com/activepieces/activepieces",
       "repository_url": "https://github.com/activepieces/activepieces",
       "documentation_url": null,
-      "license": "MIT and Elastic",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "open_source",
+      "license": "MIT (core) + Proprietary Enterprise (packages/ee/)",
+      "license_url": "https://github.com/activepieces/activepieces/blob/main/LICENSE",
+      "license_status": "verified",
+      "openness": "open_core",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/activepieces/activepieces/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/activepieces/activepieces",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Open-core: MIT core + paid Enterprise License in packages/ee/.",
       "tags": [
         "agent-ui-and-low-code",
         "automation"

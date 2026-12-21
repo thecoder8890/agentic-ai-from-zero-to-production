@@ -320,7 +320,7 @@
       ],
       "summary": "Tracing and evals component in the observability and evaluation layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating tracing and evals capabilities within the observability and evaluation layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Open-core: Apache-2.0 SDK; trace server in closed wandb/core.",
       "languages": [
         "Python",
         "TypeScript"
@@ -328,20 +328,31 @@
       "project_url": "https://github.com/wandb/weave",
       "repository_url": "https://github.com/wandb/weave",
       "documentation_url": null,
-      "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "open_source",
+      "license": "Apache-2.0 (SDK)",
+      "license_url": "https://github.com/wandb/weave",
+      "license_status": "verified",
+      "openness": "open_core",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/wandb/weave",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/wandb/weave",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Open-core: Apache-2.0 SDK; trace server in closed wandb/core.",
       "tags": [
         "observability-and-evaluation",
         "tracing-and-evals"
@@ -532,7 +543,7 @@
       ],
       "summary": "Benchmarking component in the observability and evaluation layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating benchmarking capabilities within the observability and evaluation layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT (EleutherAI).",
       "languages": [
         "Python"
       ],
@@ -540,19 +551,30 @@
       "repository_url": "https://github.com/EleutherAI/lm-evaluation-harness",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/EleutherAI/lm-evaluation-harness/blob/main/LICENSE.md",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/EleutherAI/lm-evaluation-harness/blob/main/LICENSE.md",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT (EleutherAI).",
       "tags": [
         "benchmarking",
         "observability-and-evaluation"
@@ -567,7 +589,7 @@
       ],
       "summary": "Benchmark component in the observability and evaluation layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating benchmark capabilities within the observability and evaluation layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "MIT harness (website repo CC-BY-NC-4.0).",
       "languages": [
         "Python"
       ],
@@ -575,19 +597,30 @@
       "repository_url": "https://github.com/SWE-bench/SWE-bench",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/swe-bench/SWE-bench",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/swe-bench/SWE-bench",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/SWE-bench/SWE-bench",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "MIT harness (website repo CC-BY-NC-4.0).",
       "tags": [
         "benchmark",
         "observability-and-evaluation"
@@ -602,7 +635,7 @@
       ],
       "summary": "Benchmark component in the observability and evaluation layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating benchmark capabilities within the observability and evaluation layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (Harbor / Laude Institute).",
       "languages": [
         "Python"
       ],
@@ -610,19 +643,30 @@
       "repository_url": "https://github.com/harbor-framework/terminal-bench-1",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/harbor-framework/terminal-bench",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/harbor-framework/terminal-bench",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/harbor-framework/terminal-bench-1",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (Harbor / Laude Institute).",
       "tags": [
         "benchmark",
         "observability-and-evaluation"
@@ -637,7 +681,7 @@
       ],
       "summary": "Benchmark component in the observability and evaluation layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating benchmark capabilities within the observability and evaluation layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "DEPRECATED: README directs users to successor sierra-research/tau2-bench.",
       "languages": [
         "Python"
       ],
@@ -645,19 +689,30 @@
       "repository_url": "https://github.com/sierra-research/tau-bench",
       "documentation_url": null,
       "license": "MIT",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/sierra-research/tau-bench/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "deprecated",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/sierra-research/tau-bench/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/sierra-research/tau-bench",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "DEPRECATED: README directs users to successor sierra-research/tau2-bench.",
       "tags": [
         "benchmark",
         "observability-and-evaluation"
@@ -672,7 +727,7 @@
       ],
       "summary": "Benchmark component in the observability and evaluation layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating benchmark capabilities within the observability and evaluation layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 (THUDM).",
       "languages": [
         "Python"
       ],
@@ -680,19 +735,30 @@
       "repository_url": "https://github.com/THUDM/AgentBench",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/THUDM/AgentBench",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "advanced",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/THUDM/AgentBench",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/THUDM/AgentBench",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 (THUDM).",
       "tags": [
         "benchmark",
         "observability-and-evaluation"
@@ -707,7 +773,7 @@
       ],
       "summary": "Monitoring component in the observability and evaluation layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating monitoring capabilities within the observability and evaluation layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 OSS library/UI + optional Evidently Cloud.",
       "languages": [
         "Python"
       ],
@@ -715,19 +781,30 @@
       "repository_url": "https://github.com/evidentlyai/evidently",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/evidentlyai/evidently/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/evidentlyai/evidently/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/evidentlyai/evidently",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 OSS library/UI + optional Evidently Cloud.",
       "tags": [
         "monitoring",
         "observability-and-evaluation"
@@ -742,7 +819,7 @@
       ],
       "summary": "Testing component in the observability and evaluation layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating testing capabilities within the observability and evaluation layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 OSS + optional Giskard Hub.",
       "languages": [
         "Python"
       ],
@@ -750,19 +827,30 @@
       "repository_url": "https://github.com/Giskard-AI/giskard-oss",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/Giskard-AI/giskard/blob/main/LICENSE",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/Giskard-AI/giskard/blob/main/LICENSE",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/Giskard-AI/giskard-oss",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 OSS + optional Giskard Hub.",
       "tags": [
         "observability-and-evaluation",
         "testing"
@@ -777,25 +865,36 @@
       ],
       "summary": "Standard component in the observability and evaluation layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.",
       "best_for": "Engineers building or evaluating standard capabilities within the observability and evaluation layer.",
-      "tradeoffs": "Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.",
+      "tradeoffs": "Apache-2.0 standalone GenAI semantic conventions repo.",
       "languages": null,
       "project_url": "https://github.com/open-telemetry/semantic-conventions",
       "repository_url": "https://github.com/open-telemetry/semantic-conventions",
       "documentation_url": null,
       "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
+      "license_url": "https://github.com/open-telemetry/semantic-conventions-genai",
+      "license_status": "verified",
       "openness": "open_source",
       "difficulty": "intermediate",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "active",
+      "verified_at": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://github.com/open-telemetry/semantic-conventions-genai",
+          "claim_type": "license",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/open-telemetry/semantic-conventions",
+          "claim_type": "official_repo",
+          "checked_at": "2026-12-22"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Apache-2.0 standalone GenAI semantic conventions repo.",
       "tags": [
         "observability-and-evaluation",
         "standard"
