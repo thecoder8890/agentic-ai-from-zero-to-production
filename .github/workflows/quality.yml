@@ -69,7 +69,23 @@ jobs:
           java-version: "21"
           cache: "maven"
           cache-dependency-path: "examples/07-java-spring-agent-api/pom.xml"
-      - run: mvn -B test
+      - name: Configure Google Maven Central mirror (avoids Maven Central 429 on shared runners)
+        run: |
+          mkdir -p ~/.m2
+          cat <<'EOF' > ~/.m2/settings.xml
+          <settings>
+            <mirrors>
+              <mirror>
+                <id>google-maven-central</id>
+                <name>GCS Maven Central mirror</name>
+                <url>https://maven-central.storage-download.googleapis.com/maven2</url>
+                <mirrorOf>central</mirrorOf>
+              </mirror>
+            </mirrors>
+          </settings>
+          EOF
+      - name: Run Maven tests with HTTP retries
+        run: mvn -B test -Daether.connector.http.retryHandler.count=5 -Daether.transport.http.retryHandler.interval=2000
 
   go:
     name: Go 1.22 (Stdlib MCP Server)
