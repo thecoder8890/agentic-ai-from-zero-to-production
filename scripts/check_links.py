@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Rate-limited external link health checker for catalog and resource URLs."""
+"""Concurrent, rate-limited external link health checker for catalog and resource URLs."""
 from __future__ import annotations
 
 import argparse
+import concurrent.futures
 import json
 import time
 import urllib.error
@@ -14,7 +15,9 @@ CATALOG_DIR = ROOT / "data" / "catalog"
 RESOURCES_PATH = ROOT / "data" / "resources.json"
 
 
-def check_url(url: str, timeout: float = 8.0) -> dict:
+def check_url(url: str, timeout: float = 6.0, delay: float = 0.0) -> dict:
+    if delay > 0:
+        time.sleep(delay)
     req = urllib.request.Request(
         url,
         method="HEAD",
@@ -22,7 +25,14 @@ def check_url(url: str, timeout: float = 8.0) -> dict:
     )
     try:
         with urllib.request.urlopen(req, timeout=timeout) as resp:
-            return {"url": url, "status": resp.status, "classification": "ok"}
+            final_url = resp.geturl()
+            return {
+                "url": url,
+                "final_url": final_url,
+                "redirected": final_url.rstrip("/") != url.rstrip("/"),
+                "status": resp.status,
+                "classification": "ok",
+            }
     except urllib.error.HTTPError as exc:
         if exc.code == 405:
             try:
@@ -30,7 +40,14 @@ def check_url(url: str, timeout: float = 8.0) -> dict:
                     url, headers={"User-Agent": "awesome-ai-agent-engineering-link-check/0.1"}
                 )
                 with urllib.request.urlopen(req_get, timeout=timeout) as resp:
-                    return {"url": url, "status": resp.status, "classification": "ok"}
+                    final_url = resp.geturl()
+                    return {
+                        "url": url,
+                        "final_url": final_url,
+                        "redirected": final_url.rstrip("/") != url.rstrip("/"),
+                        "status": resp.status,
+                        "classification": "ok",
+                    }
             except urllib.error.HTTPError as exc2:
                 exc = exc2
             except Exception as exc2:
@@ -69,9 +86,10 @@ def collect_urls() -> list[str]:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Check external URLs with rate limiting.")
+    parser = argparse.ArgumentParser(description="Check external URLs concurrently with rate limiting.")
     parser.add_argument("--limit", type=int, default=0, help="Max URLs to check (0 = all)")
-    parser.add_argument("--delay", type=float, default=0.25, help="Delay in seconds between requests")
+    parser.add_argument("--delay", type=float, default=0.05, help="Per-request delay in seconds")
+    parser.add_argument("--workers", type=int, default=16, help="Concurrent worker threads")
     parser.add_argument("--output", type=Path, default=None, help="Optional JSON report path")
     args = parser.parse_args()
 
@@ -79,10 +97,8 @@ def main() -> int:
     if args.limit > 0:
         urls = urls[: args.limit]
 
-    results = []
-    for url in urls:
-        results.append(check_url(url))
-        time.sleep(args.delay)
+    with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
+        results = list(pool.map(lambda u: check_url(u, delay=args.delay), urls))
 
     summary: dict[str, int] = {}
     for r in results:

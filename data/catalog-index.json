@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "total_categories": 14,
   "total_items": 285,
-  "verified_items": 118,
-  "pending_items": 167,
+  "verified_items": 120,
+  "pending_items": 165,
   "categories": [
     {
       "category_id": "01-agent-frameworks",
@@ -97,16 +97,16 @@
       "category_id": "12-agent-ui-and-low-code",
       "category_name": "Agent UI and Low-Code",
       "total_items": 16,
-      "verified_items": 7,
-      "pending_items": 9,
+      "verified_items": 8,
+      "pending_items": 8,
       "doc_path": "docs/catalog/12-agent-ui-and-low-code.md"
     },
     {
       "category_id": "13-voice-and-multimodal",
       "category_name": "Voice and Multimodal",
       "total_items": 19,
-      "verified_items": 3,
-      "pending_items": 16,
+      "verified_items": 4,
+      "pending_items": 15,
       "doc_path": "docs/catalog/13-voice-and-multimodal.md"
     },
     {

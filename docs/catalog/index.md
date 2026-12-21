@@ -1,6 +1,6 @@
 # Open Source AI Agent Catalog
 
-This catalog tracks **285 unique tools and model families** across 14 engineering layers (**118 independently verified**, **167 pending upstream verification**). Machine-readable exports are available in [`data/catalog-index.json`](../../data/catalog-index.json) and [`data/catalog.csv`](../../data/catalog.csv).
+This catalog tracks **285 unique tools and model families** across 14 engineering layers (**120 independently verified**, **165 pending upstream verification**). Machine-readable exports are available in [`data/catalog-index.json`](../../data/catalog-index.json) and [`data/catalog.csv`](../../data/catalog.csv).
 
 | Category | Unique Entries | Verified | Pending | Focus |
 |---|---:|---:|---:|---|
@@ -15,8 +15,8 @@ This catalog tracks **285 unique tools and model families** across 14 engineerin
 | [09 Observability and Evaluation](09-observability-and-evaluation.md) | 20 | 11 | 9 | LLM tracing platforms, OpenTelemetry instrumentation, automated evaluation harnesses, and public agent benchmarks. |
 | [10 Guardrails and Security](10-guardrails-and-security.md) | 20 | 11 | 9 | Runtime policy rails, input/output scanners, prompt-injection defenses, PII redaction, red-teaming tools, and security frameworks. |
 | [11 Fine-Tuning and RL](11-fine-tuning-and-rl.md) | 20 | 8 | 12 | Parameter-efficient fine-tuning (LoRA/QLoRA), post-training alignment (DPO/GRPO), quantization, and synthetic dataset generation. |
-| [12 Agent UI and Low-Code](12-agent-ui-and-low-code.md) | 16 | 7 | 9 | Self-hosted chat frontends, rapid prototyping UIs, React agent toolkits, and visual workflow builders. |
-| [13 Voice and Multimodal](13-voice-and-multimodal.md) | 19 | 3 | 16 | Speech-to-text (ASR), text-to-speech (TTS), voice activity detection, real-time voice pipelines, and vision-language tooling. |
+| [12 Agent UI and Low-Code](12-agent-ui-and-low-code.md) | 16 | 8 | 8 | Self-hosted chat frontends, rapid prototyping UIs, React agent toolkits, and visual workflow builders. |
+| [13 Voice and Multimodal](13-voice-and-multimodal.md) | 19 | 4 | 15 | Speech-to-text (ASR), text-to-speech (TTS), voice activity detection, real-time voice pipelines, and vision-language tooling. |
 | [14 Deployment and Infrastructure](14-deployment-and-infrastructure.md) | 22 | 4 | 18 | Containers, cluster orchestration, durable workflow engines, job queues, GPU scheduling, and infrastructure monitoring. |
 
 See [Methodology](../methodology/index.md) for license classification rules, difficulty definitions, and how to submit evidence-backed verifications.

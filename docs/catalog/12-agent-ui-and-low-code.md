@@ -2,7 +2,7 @@
 
 Self-hosted chat frontends, rapid prototyping UIs, React agent toolkits, and visual workflow builders.
 
-> **Catalog Status**: 16 unique entries (7 independently verified, 9 pending upstream verification). Records marked `pending` have not yet been audited against upstream license files.
+> **Catalog Status**: 16 unique entries (8 independently verified, 8 pending upstream verification). Records marked `pending` have not yet been audited against upstream license files.
 
 ## What Problem This Layer Solves
 
@@ -33,12 +33,12 @@ flowchart LR
 | **CopilotKit** (`copilotkit`) | React toolkit | TypeScript | MIT (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/CopilotKit/CopilotKit) |
 | **Gradio** (`gradio`) | App framework | Python | Apache-2.0 (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/gradio-app/gradio) |
 | **LibreChat** (`librechat`) | Chat UI | TypeScript | MIT (open source) | unknown | Verified (2026-12-21) | [Project](https://github.com/danny-avila/LibreChat) |
+| **Lobe Chat** (`lobe-chat`) | Chat UI | TypeScript | LobeHub Community License (source available) | unknown | Verified (2026-12-21) | [Project](https://github.com/lobehub/lobe-chat) |
 | **Open WebUI** (`open-webui`) | Chat UI | Python, Svelte, TypeScript | Open WebUI License (BSD-3 with branding restriction >50 users) (source available) | yes | Verified (2026-12-21) | [Project](https://github.com/open-webui/open-webui) |
 | **Activepieces** (`activepieces`) | Automation | TypeScript | MIT and Elastic (open source) | unknown | Pending | [Project](https://github.com/activepieces/activepieces) |
 | **assistant-ui** (`assistant-ui`) | React toolkit | TypeScript | MIT (open source) | unknown | Pending | [Project](https://github.com/assistant-ui/assistant-ui) |
 | **Cherry Studio** (`cherry-studio`) | Desktop app | TypeScript | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/CherryHQ/cherry-studio) |
 | **Jan** (`jan`) | Desktop app | TypeScript | AGPL-3.0 (open source) | unknown | Pending | [Project](https://github.com/menloresearch/jan) |
-| **Lobe Chat** (`lobe-chat`) | Chat UI | TypeScript | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/lobehub/lobe-chat) |
 | **Reflex** (`reflex`) | App framework | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/reflex-dev/reflex) |
 | **Streamlit** (`streamlit`) | App framework | Python | Apache-2.0 (open source) | unknown | Pending | [Project](https://github.com/streamlit/streamlit) |
 | **Text generation web UI** (`text-generation-web-ui`) | Local UI | Python | AGPL-3.0 (open source) | unknown | Pending | [Project](https://github.com/oobabooga/text-generation-webui) |
@@ -87,6 +87,13 @@ flowchart LR
 - **Best for**: Engineers building or evaluating chat ui capabilities within the agent ui and low-code layer.
 - **Tradeoffs**: Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.
 - **Verified license**: `MIT` ([license source](https://github.com/danny-avila/LibreChat), checked 2026-12-21)
+
+### Lobe Chat (`lobe-chat`)
+
+- **Summary**: Chat UI component in the agent ui and low-code layer; review the upstream repository and documentation for current APIs, runtime prerequisites, and release status.
+- **Best for**: Engineers building or evaluating chat ui capabilities within the agent ui and low-code layer.
+- **Tradeoffs**: Pending independent upstream verification of current maintenance status, exact license boundaries, and deployment requirements.
+- **Verified license**: `LobeHub Community License` ([license source](https://github.com/lobehub/lobehub), checked 2026-12-21)
 
 ### Open WebUI (`open-webui`)
 

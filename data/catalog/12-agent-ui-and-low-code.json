@@ -147,22 +147,27 @@
         "TypeScript"
       ],
       "project_url": "https://github.com/lobehub/lobe-chat",
-      "repository_url": "https://github.com/lobehub/lobe-chat",
+      "repository_url": "https://github.com/lobehub/lobehub",
       "documentation_url": null,
-      "license": "Apache-2.0",
-      "license_url": null,
-      "license_status": "uncertain",
-      "openness": "open_source",
+      "license": "LobeHub Community License",
+      "license_url": "https://github.com/lobehub/lobehub",
+      "license_status": "restricted",
+      "openness": "source_available",
       "difficulty": "beginner",
       "adoption_signal": null,
       "local_support": "unknown",
       "hosting": "unknown",
       "requirements": null,
-      "status": "unknown",
-      "verified_at": null,
-      "sources": [],
+      "status": "renamed",
+      "verified_at": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://github.com/lobehub/lobehub",
+          "checked_at": "2026-12-21"
+        }
+      ],
       "related_ids": [],
-      "verification_notes": "Pending independent upstream verification of license, lifecycle status, and local support.",
+      "verification_notes": "Non-OSI LobeHub Community License; repo renamed from lobehub/lobe-chat to lobehub/lobehub.",
       "tags": [
         "agent-ui-and-low-code",
         "chat-ui"
