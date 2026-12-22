@@ -1,6 +1,6 @@
 # Open Source AI Agent Catalog
 
-This catalog tracks **285 unique tools and model families** across 14 engineering layers (**285 independently verified**, **0 pending upstream verification**). Machine-readable exports are available in `data/catalog-index.json` and `data/catalog.csv`.
+This catalog tracks **285 unique tools and model families** across 14 engineering layers (**285 independently verified**, **0 pending upstream verification**). Download machine-readable exports directly: [catalog-index.json](../downloads/catalog-index.json) · [catalog.csv](../downloads/catalog.csv).
 
 | Category | Unique Entries | Verified | Pending | Focus |
 |---|---:|---:|---:|---|

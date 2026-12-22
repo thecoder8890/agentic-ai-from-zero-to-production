@@ -4,12 +4,14 @@ from __future__ import annotations
 
 import csv
 import json
+import shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CATALOG_DIR = ROOT / "data" / "catalog"
 INDEX_PATH = ROOT / "data" / "catalog-index.json"
 CSV_PATH = ROOT / "data" / "catalog.csv"
+DOCS_DOWNLOADS_DIR = ROOT / "docs" / "downloads"
 
 CSV_COLUMNS = [
     "id", "name", "category", "subcategories", "summary", "best_for",
@@ -73,6 +75,10 @@ def export_all() -> tuple[int, int]:
                 "repository_url": item.get("repository_url") or "",
                 "tags": "; ".join(item.get("tags") or []),
             })
+
+    DOCS_DOWNLOADS_DIR.mkdir(parents=True, exist_ok=True)
+    shutil.copy2(INDEX_PATH, DOCS_DOWNLOADS_DIR / "catalog-index.json")
+    shutil.copy2(CSV_PATH, DOCS_DOWNLOADS_DIR / "catalog.csv")
     return len(all_items), verified_total
 
 

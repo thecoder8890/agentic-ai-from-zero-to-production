@@ -433,7 +433,7 @@ def generate_all() -> None:
     idx_lines = [
         "# Open Source AI Agent Catalog",
         "",
-        f"This catalog tracks **{total_items} unique tools and model families** across 14 engineering layers (**{total_verified} independently verified**, **{total_items - total_verified} pending upstream verification**). Machine-readable exports are available in `data/catalog-index.json` and `data/catalog.csv`.",
+        f"This catalog tracks **{total_items} unique tools and model families** across 14 engineering layers (**{total_verified} independently verified**, **{total_items - total_verified} pending upstream verification**). Download machine-readable exports directly: [catalog-index.json](../downloads/catalog-index.json) · [catalog.csv](../downloads/catalog.csv).",
         "",
         "| Category | Unique Entries | Verified | Pending | Focus |",
         "|---|---:|---:|---:|---|",

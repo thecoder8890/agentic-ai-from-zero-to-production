@@ -1,5 +1,9 @@
 site_name: Awesome AI Agent Engineering
-site_description: Open source tools, practical architectures, runnable examples, and a learning roadmap for building reliable AI agents.
+site_url: https://thecoder8890.github.io/agentic-ai-from-zero-to-production/
+site_description: Open source tools, practical architectures, runnable examples, and a 12-week learning roadmap for building reliable AI agents (2026 Edition).
+repo_url: https://github.com/thecoder8890/agentic-ai-from-zero-to-production
+repo_name: thecoder8890/agentic-ai-from-zero-to-production
+edit_uri: edit/main/docs/
 theme:
   name: material
   features:
