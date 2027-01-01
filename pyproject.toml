@@ -21,7 +21,7 @@ dev = [
 docs = [
     "mkdocs>=1.6.1,<2.0",
     "mkdocs-material>=9.5.49,<10.0",
-    "pymdown-extensions>=10.12,<11.0",
+    "pymdown-extensions>=10.12,<15.0",
 ]
 
 [tool.ruff]
